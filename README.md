@@ -24,6 +24,7 @@ npm run dev
 ## Where the numbers come from
 
 - **Built-in foods** (`src/data/foods.txt`) are hand-written estimates for typical recipes, not laboratory values. A test checks that calories agree with the macros. To change or add a food, edit a line in that file.
+- **Suggested calorie goals** follow the ICMR-National Institute of Nutrition 2020 method for Indian adults ([official note](https://www.nin.res.in/rdabook/brief_note.pdf)): FAO/WHO/UNU resting energy, lowered twice by 5%, times an activity level of 1.4, 1.8 or 2.3. The ±400 kcal for losing or gaining, the minimums and the 50/20/30 split are this app's own choices.
 - **Packaged foods** come from [Open Food Facts](https://world.openfoodfacts.org), a volunteer-run database under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Looking up a barcode sends that number to Open Food Facts.
 
 The diary is stored only in the browser (`localStorage`). It does not sync between devices.

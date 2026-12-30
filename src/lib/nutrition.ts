@@ -34,9 +34,8 @@ export function sum(entries: Entry[]): Nutrients {
 export interface Profile {
   sex: 'female' | 'male'
   age: number
-  heightCm: number
   weightKg: number
-  activity: number
+  activity: keyof typeof ACTIVITY
   aim: 'lose' | 'maintain' | 'gain'
 }
 
@@ -50,12 +49,24 @@ export function macrosFor(kcal: number): Goals {
   }
 }
 
-/** Mifflin-St Jeor resting energy × activity, ±400 kcal for the aim, never below a safe floor. */
+/** Resting kcal a day from body weight (FAO/WHO/UNU 2004), as [per kg, fixed]: 18-29, 30-59, 60 and over. */
+const RESTING = {
+  male: [[15.057, 692.2], [11.472, 873.1], [11.711, 587.7]],
+  female: [[14.818, 486.6], [8.126, 845.6], [9.082, 658.5]],
+}
+/** ICMR-NIN lowers those for Indian adults: 5% in 2010 and another 5% in 2020. */
+const INDIAN_ADULT = 0.95 * 0.95
+
+/** ICMR-NIN 2020 activity levels, as multiples of resting energy. */
+export const ACTIVITY = { sedentary: 1.4, moderate: 1.8, heavy: 2.3 }
+
+/** ICMR-NIN 2020 energy requirement, ±400 kcal for the aim, never below a safe floor. */
 export function suggestGoal(p: Profile): Goals {
-  const bmr = 10 * p.weightKg + 6.25 * p.heightCm - 5 * p.age + (p.sex === 'male' ? 5 : -161)
+  const [perKg, fixed] = RESTING[p.sex][p.age < 30 ? 0 : p.age < 60 ? 1 : 2]
+  const need = (perKg * p.weightKg + fixed) * INDIAN_ADULT * ACTIVITY[p.activity]
   const shift = p.aim === 'lose' ? -400 : p.aim === 'gain' ? 400 : 0
   const floor = p.sex === 'male' ? 1500 : 1200
-  return macrosFor(Math.max(floor, Math.round((bmr * p.activity + shift) / 10) * 10))
+  return macrosFor(Math.max(floor, Math.round((need + shift) / 10) * 10))
 }
 
 export function dateKey(d = new Date()): string {
