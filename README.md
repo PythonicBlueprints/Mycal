@@ -4,6 +4,7 @@ A calorie and macro diary for Indian and world food. It runs in the browser, wor
 
 - **Indian food first:** more than 300 foods in household measures (roti, katori, plate, glass). Search accepts Hindi and regional names and loose spelling: `dahi`, `chhole`, `bindi`, `idly`.
 - **Barcode scanner:** reads a pack with the camera, a photo or a typed number and shows calories, protein, carbs, fat and fibre. If a product is not listed, photograph its nutrition table (or type it in) once and the app remembers it. The photo is read on the phone and never uploaded; always compare the numbers with the pack.
+- **Grams or millilitres:** follows the pack. Drinks labelled per 100 ml are logged in ml or litres, everything else in g or kg.
 - **Extra ghee, oil or butter** can be added to any dish by the teaspoon.
 - **Goals, a weekly view, and backup and restore.**
 - **Installable and works offline**, apart from looking up a new barcode.
