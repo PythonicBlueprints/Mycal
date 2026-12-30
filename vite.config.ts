@@ -30,7 +30,8 @@ self.addEventListener('fetch', (e) => {
   const { request } = e
   if (request.method !== 'GET' || new URL(request.url).origin !== location.origin) return
   e.respondWith(request.mode === 'navigate'
-    ? fetch(request).catch(() => caches.match('./', { ignoreVary: true }))
+    // Hosts let browsers reuse the page for minutes; always ask for the current one.
+    ? fetch(request, { cache: 'no-cache' }).catch(() => caches.match('./', { ignoreVary: true }))
     : caches.match(request, { ignoreVary: true }).then((hit) => hit || fetch(request)))
 })
 `,
