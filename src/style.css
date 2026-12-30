@@ -28,6 +28,8 @@
     --danger: #ff9a90;
   }
 }
+/* Scrolling only: no pinch or double-tap zoom. */
+html { touch-action: pan-x pan-y; }
 * { box-sizing: border-box; margin: 0; }
 body { background: var(--bg); color: var(--ink); font: 400 17px/1.4 Mukta, system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
 button, input, select { font: inherit; color: inherit; }

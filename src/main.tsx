@@ -6,6 +6,9 @@ import { createRoot } from 'react-dom/client'
 import { App } from './App'
 import './style.css'
 
+// iPhone Safari ignores user-scalable=no; cancelling its gesture event stops pinch zoom.
+document.addEventListener('gesturestart', (e) => e.preventDefault())
+
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>)
 
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
