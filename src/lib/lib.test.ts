@@ -91,6 +91,11 @@ describe('barcode', () => {
     })
     expect(r.kind === 'found' && r.food.per100).toMatchObject({ kcal: 384, protein: 8.2, carbs: 59.6, fat: 12.5 })
   })
+  it('refuses calories that contradict the macros', () => {
+    const wrong = { 'energy-kcal_100g': 3.4, proteins_100g: 6.9, carbohydrates_100g: 77.3, fat_100g: 13 }
+    const r = parseProduct('1', { product_name: 'Parle-G', nutriments: wrong })
+    expect(r.kind === 'doubtful' && r.per100).toMatchObject({ kcal: undefined, protein: 6.9 })
+  })
   it('never treats missing values as zero', () => {
     const r = parseProduct('1', { product_name: 'X', nutriments: { ...nutriments, fat_100g: undefined } })
     expect(r.kind).toBe('incomplete')

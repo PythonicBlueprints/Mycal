@@ -16,6 +16,8 @@ export type Lookup =
   | { kind: 'found'; food: Food }
   /** The product exists but its nutrition table is missing or unusable. */
   | { kind: 'incomplete'; name: string; brand: string; per100: Partial<Nutrients> }
+  /** Listed calories contradict the macros, so they are left out for the user to fill in. */
+  | { kind: 'doubtful'; name: string; brand: string; per100: Partial<Nutrients> }
   | { kind: 'missing' }
 
 const FIELDS =
@@ -50,6 +52,13 @@ export function parseProduct(barcode: string, product: Record<string, any>): Loo
     kcal > 910 || protein + carbs + fat > 105
   ) {
     return { kind: 'incomplete', name, brand, per100 }
+  }
+
+  // Volunteers mistype: Parle-G was once listed at 3.4 kcal per 100 g. The bounds are loose
+  // because sweeteners lower and alcohol raises calories relative to the macros.
+  const expected = 4 * protein + 4 * carbs + 9 * fat
+  if (kcal < expected * 0.6 - 15 || kcal > expected * 1.5 + 80) {
+    return { kind: 'doubtful', name, brand, per100: { ...per100, kcal: undefined } }
   }
 
   const servings: Serving[] = []

@@ -60,11 +60,13 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
     try {
       const r = await lookupBarcode(code, ctl.signal)
       if (r.kind === 'found') setView({ name: 'portion', food: r.food })
-      else if (r.kind === 'incomplete') {
+      else if (r.kind !== 'missing') {
         setView({
           name: 'form',
           draft: { name: r.name, brand: r.brand, per100: r.per100, barcode: code },
-          note: 'This product is listed, but its nutrition table is incomplete. Fill in the rest from the pack.',
+          note: r.kind === 'incomplete'
+            ? 'This product is listed, but its nutrition table is incomplete. Fill in the rest from the pack.'
+            : 'The calories listed for this product do not match its protein, carbs and fat. Copy the calories from the pack and check the other values.',
         })
       } else {
         setView({
