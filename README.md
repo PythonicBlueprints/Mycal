@@ -26,3 +26,7 @@ npm run dev
 - **Packaged foods** come from [Open Food Facts](https://world.openfoodfacts.org), a volunteer-run database under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Looking up a barcode sends that number to Open Food Facts.
 
 The diary is stored only in the browser (`localStorage`). It does not sync between devices.
+
+## Hosting
+
+Every push to `main` tests, builds and publishes the app to GitHub Pages (`.github/workflows/deploy.yml`). This needs **Settings → Pages → Source** set to **GitHub Actions** once.
