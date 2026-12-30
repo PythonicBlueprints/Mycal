@@ -1,0 +1,405 @@
+# name | other names people search | group | v=veg e=egg n=non-veg | kcal protein carbs fat fibre (per 100 g, as eaten) | servings (label=grams), first is the default
+## Breads
+Roti (phulka, no ghee) | chapati, chapatti, fulka, poli, whole wheat roti, atta | Breads | v | 264 9 52 2.2 7 | roti=35; small roti=25; large roti=50
+Roti with ghee | chapati ghee, ghee roti | Breads | v | 317 8.3 48 10 6.5 | roti=38; large roti=54
+Tandoori roti | tandoor | Breads | v | 270 9 55 1.5 6 | roti=60
+Butter naan | nan | Breads | v | 318 8.5 49 9.8 2 | naan=100; half naan=50
+Naan (plain) | naan, nan | Breads | v | 285 9 52 4.5 2 | naan=90
+Garlic naan | nan | Breads | v | 310 8.6 49 8.8 2 | naan=105
+Rumali roti | roomali | Breads | v | 280 8.5 54 3.3 2.3 | roti=65
+Missi roti | besan roti | Breads | v | 290 11.5 46 6.8 8 | roti=60
+Makki ki roti | corn roti, maize roti | Breads | v | 262 5.5 46 6.3 5 | roti=70
+Bajra roti | bajre ki roti, pearl millet, bhakri, rotla | Breads | v | 250 7.4 47 3.7 7.5 | roti=60
+Jowar roti | jolada rotti, bhakri, sorghum | Breads | v | 235 7 48 1.7 7 | roti=60
+Ragi roti | nachni, finger millet, ragi rotti | Breads | v | 240 5 48 3.2 7.5 | roti=60
+Paratha (plain) | paratha, parantha, laccha, tawa paratha | Breads | v | 326 7.5 45 13 5.5 | paratha=70; large paratha=100
+Aloo paratha | potato parantha, alu | Breads | v | 253 5.6 36 9.6 4 | paratha=130; small paratha=90
+Gobi paratha | cauliflower parantha, gobhi | Breads | v | 240 6 33 9.5 4.5 | paratha=130
+Paneer paratha | parantha | Breads | v | 286 10 32 13 3.5 | paratha=130
+Methi thepla | gujarati thepla | Breads | v | 316 8 42 13 6 | thepla=40
+Lachha paratha | layered paratha | Breads | v | 354 7 47 15.5 2.5 | paratha=90
+Malabar parotta | kerala porotta, barotta | Breads | v | 352 7 48 15 2 | parotta=80
+Kulcha | amritsari kulcha, plain kulcha | Breads | v | 290 8 52 5.5 2.3 | kulcha=90
+Amritsari aloo kulcha | stuffed kulcha | Breads | v | 262 6.5 40 8.5 3 | kulcha=150
+Puri | poori, luchi | Breads | v | 372 7 45 18.5 5 | puri=25; large puri=40
+Bhatura | bhature | Breads | v | 345 7.5 47 14 2 | bhatura=80
+Pav | pao, dinner roll, bun | Breads | v | 280 8.5 52 4 2.4 | pav=40
+White bread | bread, double roti, slice, toast | Breads | v | 265 8.5 50 3.2 2.5 | slice=28
+Brown bread | bread, whole wheat bread, slice, toast | Breads | v | 250 10.5 44 3.5 6 | slice=30
+Multigrain bread | slice, toast | Breads | v | 262 11 45 4.2 6.5 | slice=35
+## Rice
+Steamed white rice | rice, chawal, cooked rice, plain rice, bhat, basmati, sadam | Rice & grains | v | 130 2.7 28.5 0.3 0.4 | katori=150; plate=300; ladle=75
+Brown rice (cooked) | chawal | Rice & grains | v | 122 2.7 25.5 1 1.6 | katori=150; plate=300
+Jeera rice | cumin rice, zeera | Rice & grains | v | 158 2.9 28 3.8 0.6 | katori=150; plate=300
+Ghee rice | neychoru | Rice & grains | v | 184 2.8 28 6.8 0.5 | katori=150; plate=300
+Veg pulao | pulav, vegetable pilaf | Rice & grains | v | 148 3.2 24 4.4 1.7 | katori=150; plate=300
+Veg biryani | biryani, vegetable biriyani | Rice & grains | v | 160 3.8 24 5.4 1.8 | katori=160; plate=350
+Chicken biryani | biryani, biriyani, hyderabadi biryani, dum | Rice & grains | n | 176 9.5 19.5 6.7 0.8 | plate=350; katori=170; half plate=220
+Mutton biryani | biriyani, lamb, gosht | Rice & grains | n | 192 9.5 19 8.7 0.8 | plate=350; katori=170; half plate=220
+Egg biryani | anda biriyani | Rice & grains | e | 170 6.3 21 6.8 0.8 | plate=350; katori=170
+Moong dal khichdi | khichri, kichadi | Rice & grains | v | 118 4.2 19 2.8 1.8 | katori=170; bowl=300
+Sabudana khichdi | sago, sabu dana, vrat, upvas | Rice & grains | v | 214 2.8 32 8.3 1.2 | katori=130; plate=200
+Curd rice | dahi chawal, thayir sadam, dahi bhat | Rice & grains | v | 112 3.1 16.5 3.7 0.4 | katori=170; plate=300
+Lemon rice | chitranna, nimmakaya pulihora | Rice & grains | v | 176 3.4 27 6 1.2 | katori=150; plate=250
+Tamarind rice | pulihora, puliyogare, puliyodarai, imli | Rice & grains | v | 186 3.5 28.5 6.4 1.4 | katori=150; plate=250
+Bisi bele bath | bisibelebath, sambar rice | Rice & grains | v | 132 3.8 19.5 4.3 2.2 | katori=170; plate=300
+Ven pongal | khara pongal | Rice & grains | v | 152 4 20 6.2 1.2 | katori=160; plate=250
+Rajma chawal | kidney beans rice | Rice & grains | v | 128 4.4 21.5 2.7 2.8 | plate=350; bowl=250
+Dal chawal | dal rice, varan bhat, pappu annam | Rice & grains | v | 116 3.9 20.3 2.1 1.6 | plate=350; bowl=250
+Dalia (salted) | daliya, broken wheat upma, lapsi | Rice & grains | v | 105 3.2 17 2.7 2.7 | katori=170; bowl=250
+Ragi mudde | ragi ball, sangati, kali | Rice & grains | v | 118 2.6 25.5 0.6 3.8 | ball=200
+Quinoa (cooked) |  | Rice & grains | v | 120 4.4 21.3 1.9 2.8 | katori=140
+## Dal
+Dal tadka | dal, yellow dal, toor dal, arhar, tuvar, dal fry | Dal & legumes | v | 98 5.2 12.3 3 2.8 | katori=150; bowl=250
+Plain dal (boiled, no tadka) | toor dal, arhar, varan, sada dal | Dal & legumes | v | 75 5 12.7 0.4 2.8 | katori=150; bowl=250
+Moong dal | mung dal, yellow moong, pesara pappu | Dal & legumes | v | 90 5.5 11.8 2.3 2.5 | katori=150; bowl=250
+Masoor dal | red lentil, musur | Dal & legumes | v | 94 5.6 12.3 2.5 2.7 | katori=150; bowl=250
+Chana dal | bengal gram, cholar dal | Dal & legumes | v | 116 6 15.5 3.3 4 | katori=150; bowl=250
+Dal makhani | makhni, maa ki dal, black urad | Dal & legumes | v | 142 5.5 12.7 7.6 3.5 | katori=160; bowl=250
+Panchmel dal | panchratna, rajasthani dal | Dal & legumes | v | 105 5.8 13 3.4 3 | katori=150
+Gujarati dal | khatti meethi dal | Dal & legumes | v | 84 3.6 12.5 2.2 2 | katori=150
+Palak dal | spinach dal, dal palak, keerai kootu | Dal & legumes | v | 86 5 10.3 2.7 3 | katori=150
+Rajma masala | kidney bean curry | Dal & legumes | v | 122 6.2 16 3.7 5 | katori=160; bowl=250
+Chole masala | chhole, chana masala, chickpea curry, kabuli chana | Dal & legumes | v | 145 6.3 18 5.3 5.3 | katori=160; bowl=250
+Kala chana curry | black chickpea, kadala curry | Dal & legumes | v | 130 6.4 16 4.5 5.5 | katori=160
+Lobia masala | black eyed peas, chawli, rongi | Dal & legumes | v | 112 6 14.5 3.4 4.3 | katori=160
+Kadhi pakora | kadhi pakoda, punjabi kadhi | Dal & legumes | v | 118 4 9.5 7.1 1 | katori=160; bowl=250
+Gujarati kadhi | kadhi, dahi kadhi, mor kuzhambu | Dal & legumes | v | 63 2.4 7 2.8 0.3 | katori=150
+Sambar | sambhar, sambaar | Dal & legumes | v | 66 2.9 9 2 2.2 | katori=150; bowl=250
+Rasam | chaaru, saaru, tomato rasam | Dal & legumes | v | 32 1.1 4.7 1 0.7 | katori=150; glass=200
+Sprouted moong | sprouts, ankurit, sprout salad | Dal & legumes | v | 62 5.4 9 0.4 3 | katori=100
+Boiled chana | kala chana, chickpeas boiled, chole boiled | Dal & legumes | v | 164 8.9 26 2.6 7.6 | katori=130
+Usal | misal usal, matki usal, moth bean | Dal & legumes | v | 118 6.2 14 4.2 4 | katori=150
+Soya chunks curry | nutri nugget, meal maker, soyabean badi, nutrela | Dal & legumes | v | 122 11 9 4.7 3.3 | katori=160
+Soya chunks (dry) | nutri nugget, meal maker, nutrela | Dal & legumes | v | 345 52 33 0.5 13 | small bowl=30; 100 g=100
+## Sabzi
+Aloo gobi | alu gobhi, potato cauliflower | Sabzi | v | 98 2.4 11.3 4.8 2.7 | katori=150
+Aloo matar | alu mutter, potato peas | Sabzi | v | 102 2.7 13.3 4.2 2.9 | katori=150
+Jeera aloo | zeera alu, dry potato, aloo fry | Sabzi | v | 134 2.1 18.5 5.7 2.2 | katori=130
+Dum aloo | alur dom, kashmiri dum alu | Sabzi | v | 138 2.6 14.5 7.7 2.2 | katori=160
+Aloo curry (gravy) | alu rasedar, batata rassa, potato curry | Sabzi | v | 92 1.8 12.2 4 1.8 | katori=160
+Bhindi masala | okra, ladyfinger, vendakkai, bhendi | Sabzi | v | 106 2.2 8.5 7 3.6 | katori=120
+Baingan bharta | eggplant, brinjal, vangyacha bharit | Sabzi | v | 88 1.8 7.8 5.5 3.2 | katori=150
+Baingan masala | brinjal curry, gutti vankaya, bagara baingan, aloo baingan | Sabzi | v | 114 2.1 8.2 8.1 3.3 | katori=150
+Palak paneer | spinach cottage cheese, saag paneer | Paneer & dairy | v | 148 7.4 5.2 10.9 2 | katori=160; bowl=250
+Sarson ka saag | mustard greens | Sabzi | v | 92 3.3 6.7 5.8 3.4 | katori=160
+Lauki sabzi | bottle gourd, doodhi, ghiya, sorakaya | Sabzi | v | 58 1.1 5.4 3.6 1.6 | katori=150
+Tori sabzi | ridge gourd, turai, beerakaya, peerkangai | Sabzi | v | 62 1.2 5.5 4 1.6 | katori=150
+Karela sabzi | bitter gourd, pavakkai | Sabzi | v | 102 1.8 7.6 7.2 3 | katori=100
+Tinda masala | apple gourd | Sabzi | v | 68 1.4 6.2 4.2 1.8 | katori=150
+Cabbage sabzi | patta gobhi, band gobi, cabbage poriyal, thoran | Sabzi | v | 78 1.8 7 4.9 2.6 | katori=120
+Beans poriyal | green beans, french beans, thoran, palya | Sabzi | v | 86 2.3 7.5 5.2 3.4 | katori=120
+Gajar matar | carrot peas | Sabzi | v | 88 2.5 10.2 4.2 3.5 | katori=130
+Mixed veg curry | mix vegetable sabzi, veg kurma, korma, subzi | Sabzi | v | 104 2.6 9.8 6 2.8 | katori=150; bowl=250
+Veg kolhapuri | vegetable kolhapuri | Sabzi | v | 124 2.8 9.6 8.3 2.8 | katori=160
+Navratan korma | kurma | Sabzi | v | 152 3.6 11.5 10.2 2 | katori=160
+Malai kofta | paneer kofta | Sabzi | v | 200 5 13.5 14 1.8 | katori=180
+Lauki kofta | bottle gourd kofta | Sabzi | v | 138 3.2 11 9 2.2 | katori=170
+Mushroom masala | khumb, matar mushroom | Sabzi | v | 94 3 6.8 6.1 1.8 | katori=150
+Kaddu sabzi | pumpkin, bhopla, sitaphal sabzi | Sabzi | v | 76 1.2 9.5 3.7 1.8 | katori=150
+Avial | aviyal, kerala mixed veg | Sabzi | v | 112 2.3 8.8 7.5 3 | katori=150
+Undhiyu | undhiu, gujarati | Sabzi | v | 158 3.7 14.5 9.5 4.5 | katori=150
+Sev tamatar | sev tameta | Sabzi | v | 148 3.4 11 10 2 | katori=160
+Gatte ki sabzi | besan gatta, rajasthani | Sabzi | v | 152 5.5 13 8.7 2.4 | katori=160
+Shukto | bengali mixed veg | Sabzi | v | 84 2 8.6 4.6 2.4 | katori=150
+Veg salad (no dressing) | kachumber, cucumber tomato onion, kheera, green salad | Sabzi | v | 26 1 5 0.2 1.5 | katori=100; plate=200
+## Paneer & dairy
+Paneer butter masala | paneer makhani, pbm | Paneer & dairy | v | 212 7.5 8 16.7 1.2 | katori=160; bowl=250
+Shahi paneer | | Paneer & dairy | v | 208 7.6 7.5 16.4 1 | katori=160; bowl=250
+Kadai paneer | karahi paneer | Paneer & dairy | v | 176 8 6.7 13 1.5 | katori=160; bowl=250
+Matar paneer | mutter paneer | Paneer & dairy | v | 146 7 8.6 9.3 2.2 | katori=160; bowl=250
+Paneer bhurji | scrambled paneer | Paneer & dairy | v | 224 13 5.5 16.7 1 | katori=130
+Paneer tikka | grilled paneer | Paneer & dairy | v | 226 14 6 16.2 1 | piece=35; plate (6 pc)=210
+Chilli paneer | chili paneer | Paneer & dairy | v | 216 9.8 12 14.3 1.2 | katori=150; plate=220
+Paneer (raw) | paneer, cottage cheese, chhena | Paneer & dairy | v | 296 18.5 3.5 23 0 | cube=15; 100 g=100; 50 g=50
+Low fat paneer (raw) | light paneer | Paneer & dairy | v | 198 23 6 9 0 | cube=15; 100 g=100
+Tofu | soya paneer, bean curd | Paneer & dairy | v | 124 13 3 6.7 1.5 | 100 g=100; cube=15
+Curd (full fat) | curd, dahi, yogurt, yoghurt, thayir, perugu | Paneer & dairy | v | 62 3.3 4.7 3.3 0 | katori=150; bowl=250; tbsp=15
+Curd (toned milk) | dahi, low fat yogurt | Paneer & dairy | v | 50 3.5 5 1.7 0 | katori=150; bowl=250
+Greek yogurt (plain) | hung curd, yoghurt | Paneer & dairy | v | 88 8.5 4 4.2 0 | cup=100; katori=150
+Boondi raita | rayta | Paneer & dairy | v | 92 3 7.8 5.3 0.4 | katori=130
+Vegetable raita | cucumber raita, kheera, onion raita, pachadi | Paneer & dairy | v | 48 2.6 4.5 2.1 0.5 | katori=150
+Milk (full cream) | doodh, buffalo, paal | Paneer & dairy | v | 88 3.3 5 6 0 | glass=250; cup=150
+Milk (toned) | milk, doodh, taaza | Paneer & dairy | v | 58 3.1 4.7 3 0 | glass=250; cup=150
+Milk (skimmed) | doodh, fat free | Paneer & dairy | v | 35 3.4 5 0.1 0 | glass=250; cup=150
+Cheese slice | processed cheese, amul | Paneer & dairy | v | 311 19 3 25 0 | slice=20; cube=25
+Butter | makhan, makkhan | Oils & add-ons | v | 720 0.7 0.5 80 0 | tsp=5; tbsp=14
+White butter | makkhan, loni | Oils & add-ons | v | 725 1 1 80 0 | tbsp=14; tsp=5
+Ghee | clarified butter, neyyi, tup | Oils & add-ons | v | 897 0 0 99.7 0 | tsp=5; tbsp=14
+Cooking oil | tel, sunflower, mustard, groundnut, olive oil | Oils & add-ons | v | 900 0 0 100 0 | tsp=5; tbsp=14
+Fresh cream | malai | Paneer & dairy | v | 250 2.5 3.5 25 0 | tbsp=15
+Khoya | mawa, khoa | Paneer & dairy | v | 412 15 21 30 0 | tbsp=15; 50 g=50
+## Egg & meat
+Boiled egg | anda, ubla anda, egg | Egg | e | 147 12.6 1 10.3 0 | egg=50
+Egg white (boiled) | anda safedi | Egg | e | 52 11 0.9 0.2 0 | white=33
+Fried egg | half fry, sunny side up, bullseye | Egg | e | 196 13.6 0.8 15 0 | egg=48
+Masala omelette | omelet, anda | Egg | e | 178 11.3 2.5 13.7 0.5 | 1-egg omelette=65; 2-egg omelette=130
+Egg bhurji | anda bhurji, scrambled egg | Egg | e | 180 10.7 3.6 13.7 0.8 | katori=130
+Egg curry | anda curry, mutta curry | Egg | e | 138 7.8 5 9.7 1 | katori (1 egg)=140; bowl (2 eggs)=250
+Butter chicken | murgh makhani | Chicken, meat & fish | n | 172 11.8 5.5 11.4 0.8 | katori=170; bowl=250
+Chicken curry | chicken, murgh, home style chicken, tari, kozhi kuzhambu | Chicken, meat & fish | n | 138 13 4 7.8 0.9 | katori=170; bowl=250
+Kadai chicken | karahi, chicken masala | Chicken, meat & fish | n | 156 14 4.8 9 1.1 | katori=170; bowl=250
+Chicken tikka masala | | Chicken, meat & fish | n | 154 13 5.6 8.9 1 | katori=170; bowl=250
+Chicken korma | qorma, kurma | Chicken, meat & fish | n | 186 13 5 12.7 0.8 | katori=170; bowl=250
+Chicken chettinad | | Chicken, meat & fish | n | 164 13.5 5.2 10 1.5 | katori=170
+Tandoori chicken | | Chicken, meat & fish | n | 162 22.5 2.8 6.7 0.5 | leg piece=110; half chicken=300; breast piece=140
+Chicken tikka | grilled chicken | Chicken, meat & fish | n | 156 23 3 5.8 0.5 | piece=30; plate (6 pc)=180
+Chicken breast (cooked, plain) | chicken, boiled chicken, grilled | Chicken, meat & fish | n | 165 31 0 3.6 0 | 100 g=100; breast=170
+Chicken 65 | | Chicken, meat & fish | n | 238 18.5 10.5 13.6 0.7 | plate=180; piece=25
+Chilli chicken | chili chicken, indo chinese | Chicken, meat & fish | n | 204 14.5 10.3 11.6 0.8 | katori=150; plate=220
+Chicken seekh kebab | kabab | Chicken, meat & fish | n | 188 18.5 4.5 10.6 0.8 | seekh=70
+Mutton curry | mutton, goat, lamb, gosht, mutton masala | Chicken, meat & fish | n | 168 14 4 10.6 0.8 | katori=170; bowl=250
+Rogan josh | roganjosh, kashmiri mutton | Chicken, meat & fish | n | 184 14.5 3.8 12.3 0.7 | katori=170; bowl=250
+Mutton keema | kheema, minced meat, keema matar | Chicken, meat & fish | n | 212 15.5 5 14.4 1.3 | katori=150
+Mutton seekh kebab | kabab, lamb | Chicken, meat & fish | n | 238 16.5 5 16.9 0.8 | seekh=70
+Mutton nihari | nalli nihari | Chicken, meat & fish | n | 162 12.5 5 10.2 0.5 | bowl=300; katori=170
+Haleem | hyderabadi, daleem | Chicken, meat & fish | n | 158 10.5 12 7.6 2 | bowl=300; katori=170
+Fish curry | fish curry, fish, machli, macher jhol, meen curry, machher | Chicken, meat & fish | n | 118 12.5 3.6 6 0.7 | katori=170; bowl=250
+Goan fish curry | coconut fish curry | Chicken, meat & fish | n | 138 11.5 4.6 8.2 1 | katori=170
+Fish fry | fried fish, tawa fish, machli, amritsari fish | Chicken, meat & fish | n | 214 19 8 11.8 0.5 | piece=90
+Prawn masala | jhinga, shrimp, chemmeen, chingri | Chicken, meat & fish | n | 126 13.5 5 5.8 1 | katori=150
+Prawn malai curry | chingri malai | Chicken, meat & fish | n | 158 11 5 10.5 0.8 | katori=160
+Grilled salmon | fish | Chicken, meat & fish | n | 206 22 0 12.5 0 | fillet=150; 100 g=100
+Tuna (canned in water) | fish | Chicken, meat & fish | n | 112 25 0 1 0 | can=120; 100 g=100
+## South Indian and breakfast
+Idli | idly, steamed rice cake | Breakfast & tiffin | v | 142 4.4 29.5 0.6 1.5 | idli=40; mini idli=12
+Rava idli | suji idly | Breakfast & tiffin | v | 164 4.8 25 5 1.4 | idli=55
+Plain dosa | dosa, sada dosa, dosai, thosai | Breakfast & tiffin | v | 200 4.7 32.5 5.7 1.5 | dosa=85; large dosa=120
+Masala dosa | dosa, aloo dosa, dosai | Breakfast & tiffin | v | 184 4.1 27 6.6 2 | dosa=180; large dosa=240
+Mysore masala dosa | | Breakfast & tiffin | v | 204 4.2 27.5 8.6 2 | dosa=200
+Rava dosa | suji dosa, onion rava | Breakfast & tiffin | v | 236 4.6 32 10 1.3 | dosa=100
+Ghee roast dosa | | Breakfast & tiffin | v | 296 5.2 37 14 1.6 | dosa=100
+Set dosa | sponge dosa | Breakfast & tiffin | v | 178 4.4 31 4 1.4 | dosa=60
+Neer dosa | | Breakfast & tiffin | v | 156 2.6 29 3.2 0.8 | dosa=50
+Egg dosa | mutta dosai | Breakfast & tiffin | e | 202 7.5 24 8.4 1 | dosa=135
+Pesarattu | moong dal dosa, green gram | Breakfast & tiffin | v | 184 9 25 5.2 4 | pesarattu=100
+Adai | mixed dal dosa | Breakfast & tiffin | v | 212 8 30 6.6 4 | adai=100
+Uttapam | onion uttapam, uthappam, oothappam | Breakfast & tiffin | v | 178 4.6 28 5.2 1.8 | uttapam=130
+Appam | aappam, hoppers, palappam | Breakfast & tiffin | v | 164 2.8 30 3.5 1.1 | appam=70
+Puttu | kerala steamed rice coconut | Breakfast & tiffin | v | 192 3.5 34 4.6 2.5 | piece=120
+Idiyappam | string hoppers, noolputtu, shavige | Breakfast & tiffin | v | 146 2.5 33 0.5 1 | piece=50
+Medu vada | urad vada, ulundu vadai, garelu, wada | Breakfast & tiffin | v | 294 9.5 28 16 4 | vada=50
+Masala vada | paruppu vadai, chana dal vada | Breakfast & tiffin | v | 288 10 28.5 14.9 6 | vada=40
+Dahi vada | dahi bhalla, thayir vadai, bhalle | Snacks & street food | v | 168 5.7 19.5 7.5 1.7 | piece=85; plate (2 pc)=170
+Upma | rava upma, uppittu, suji, uppumavu | Breakfast & tiffin | v | 138 3.4 19 5.4 1.6 | katori=150; plate=220
+Poha | kanda poha, aval, chivda, flattened rice, avalakki, pohe | Breakfast & tiffin | v | 160 3 26 4.9 1.5 | katori=120; plate=200
+Vermicelli upma | semiya, sevai, seviyan namkeen | Breakfast & tiffin | v | 146 3.6 21.5 5 1.4 | katori=150; plate=220
+Besan chilla | cheela, besan puda, gram flour pancake | Breakfast & tiffin | v | 206 9 22 9 4 | chilla=70
+Moong dal chilla | cheela, puda | Breakfast & tiffin | v | 178 9.5 21 6.2 3.5 | chilla=75
+Sooji chilla | rava cheela, suji | Breakfast & tiffin | v | 174 4.8 24.5 6.3 1.6 | chilla=75
+Chole bhature | chhole bhatura | Breakfast & tiffin | v | 232 6.8 31 9 3.7 | plate (2 bhature)=360; plate (1 bhatura)=230
+Puri bhaji | poori aloo, puri sabzi, poori masala | Breakfast & tiffin | v | 214 4 27 10 3 | plate (4 puri)=250
+Pav bhaji | pao bhaji | Snacks & street food | v | 156 4 21.5 6 2.9 | plate (2 pav)=350; bhaji only (katori)=200
+Misal pav | | Snacks & street food | v | 186 6.6 23 7.5 4 | plate (2 pav)=350
+Bread omelette | bread omelet, anda bread | Breakfast & tiffin | e | 232 10.5 21.5 11.5 1.3 | plate (2 slices, 2 eggs)=185
+Bread butter toast | makhan toast | Breakfast & tiffin | v | 332 7.7 45 13.5 2.2 | slice=33
+Veg sandwich (Bombay) | grilled sandwich, vegetable sandwich | Breakfast & tiffin | v | 206 5.5 28 8 2.6 | sandwich=170
+Masala oats | oatmeal | Breakfast & tiffin | v | 92 2.8 13.5 3 2 | bowl=250
+Oats porridge with milk | oatmeal, dalia meetha | Breakfast & tiffin | v | 98 4 14.3 2.8 1.7 | bowl=250
+Oats (dry) | rolled oats, jai | Breakfast & tiffin | v | 380 13.5 60 8 10 | serving=40; tbsp=8
+Muesli | granola | Breakfast & tiffin | v | 386 10 68 8 8 | serving=45
+Cornflakes (dry) | corn flakes, cereal | Breakfast & tiffin | v | 372 7.5 84 0.9 3 | serving=30
+Pancakes | hotcake | Breakfast & tiffin | e | 227 6.4 28 9.7 1 | pancake=40
+## Snacks
+Samosa | aloo samosa, singara, shingara | Snacks & street food | v | 288 4.8 32 15.6 2.8 | samosa=90; mini samosa=30
+Kachori | pyaz kachori, dal kachori, khasta | Snacks & street food | v | 384 7.5 41 21 3.8 | kachori=65
+Vada pav | wada pao, batata vada | Snacks & street food | v | 264 6.4 38 9.6 3 | vada pav=140
+Batata vada | aloo bonda, potato vada | Snacks & street food | v | 216 4.3 25 11 2.6 | vada=70
+Pakora | pakoda, bhajiya, bhaji, onion pakoda, bajji | Snacks & street food | v | 304 7.4 29 17.6 4 | piece=20; plate=120
+Bread pakora | bread pakoda | Snacks & street food | v | 268 6.5 31 13.2 2.6 | piece=110
+Paneer pakora | pakoda | Snacks & street food | v | 304 12.5 16.5 21 1.8 | piece=35
+Pani puri | golgappa, puchka, gol gappe, phuchka | Snacks & street food | v | 152 2.8 22.5 5.7 2 | puri=25; plate (6 pc)=150
+Sev puri | | Snacks & street food | v | 236 5 31 10.3 3 | plate (6 pc)=160
+Dahi puri | dahi batata puri | Snacks & street food | v | 186 4.4 25 7.6 2 | plate (6 pc)=200
+Bhel puri | bhelpuri, jhalmuri | Snacks & street food | v | 206 5 33 6 3.2 | plate=150
+Papdi chaat | dahi papdi, papri chat | Snacks & street food | v | 206 4.9 26 9.2 2 | plate=200
+Aloo tikki | alu tikki, ragda pattice | Snacks & street food | v | 184 3 23.5 8.7 2.5 | tikki=70; chaat plate=220
+Samosa chaat | samosa chole | Snacks & street food | v | 190 5 25 7.8 3.3 | plate=250
+Dabeli | kutchi dabeli | Snacks & street food | v | 262 5.8 38.5 9.4 3.2 | dabeli=120
+Kathi roll (paneer) | frankie, paneer roll, wrap | Snacks & street food | v | 248 9 27 11.5 2 | roll=190
+Kathi roll (chicken) | frankie, chicken roll, wrap | Snacks & street food | n | 232 12.2 25 9.2 1.5 | roll=190
+Kathi roll (egg) | frankie, egg roll, anda roll | Snacks & street food | e | 254 8.5 28.5 11.7 1.6 | roll=160
+Veg momos (steamed) | dumplings, momo, dim sum | Snacks & street food | v | 148 4.4 24 3.7 1.6 | momo=25; plate (8 pc)=200
+Chicken momos (steamed) | dumplings, momo | Snacks & street food | n | 172 9.8 20.5 5.6 1 | momo=25; plate (8 pc)=200
+Fried momos | veg momo | Snacks & street food | v | 252 5 28.5 13 1.8 | momo=28; plate (8 pc)=224
+Dhokla | khaman, khaman dhokla | Snacks & street food | v | 164 6.5 21.5 5.6 2.5 | piece=40; plate (4 pc)=160
+Khandvi | patuli | Snacks & street food | v | 166 6 14 9.5 1.7 | piece=15; plate=100
+Handvo | | Snacks & street food | v | 198 6 25 8.2 3 | piece=100
+Fafda | | Snacks & street food | v | 482 14 45 27.5 7 | piece=15; plate=60
+Hara bhara kabab | veg kebab | Snacks & street food | v | 186 5.4 20 9.3 3.8 | piece=40
+Veg cutlet | vegetable cutlet | Snacks & street food | v | 206 4.2 24.5 10.2 3 | cutlet=65
+French fries | finger chips | Fast food | v | 312 3.4 40 15 3.8 | medium=115; small=75
+Bhutta (roasted corn) | makka, sweet corn, boiled corn | Snacks & street food | v | 104 3.4 20.5 1.4 2.6 | cob=130; katori kernels=120
+Roasted chana | bhuna chana, chivda chana | Snacks & street food | v | 380 21 55 6 17 | handful=30
+Roasted makhana | fox nuts, lotus seeds, phool makhana | Snacks & street food | v | 408 9 68 11 8 | bowl=25
+Murmura | puffed rice, kurmura, mudhi, pori | Snacks & street food | v | 385 7 87 0.8 1.5 | bowl=20
+Bhujia sev | namkeen, aloo bhujia, haldiram, bikaji | Snacks & street food | v | 575 12.5 41 40 6 | handful=30; tbsp=8
+Mixture namkeen | chivda, farsan, navratan mixture | Snacks & street food | v | 530 11 48 32.5 6 | handful=30; tbsp=8
+Murukku | chakli, chakri | Snacks & street food | v | 515 8 56 28.5 4 | piece=15
+Mathri | matthi | Snacks & street food | v | 510 8 54 29 3 | piece=18
+Banana chips | kerala chips, nendran | Snacks & street food | v | 528 2.3 55 33 6 | handful=30
+Potato chips | lays, crisps, wafers | Snacks & street food | v | 542 6.5 52 34 4 | small pack=28; handful=15
+Papad (roasted) | papadum, appalam | Snacks & street food | v | 338 23 55 2.8 12 | papad=10
+Papad (fried) | papadum, appalam | Snacks & street food | v | 478 19 47 23.8 10 | papad=13
+Khakhra | gujarati | Snacks & street food | v | 422 11.5 62 14 9 | khakhra=20
+Peanut chikki | groundnut, gajak, gur patti | Sweets | v | 494 13 57 24 4.5 | piece=25
+Rusk | toast biscuit, khari toast | Snacks & street food | v | 430 9.5 74 10.5 3 | rusk=12
+Marie biscuit | tea biscuit | Snacks & street food | v | 442 7.5 76 12 2.5 | biscuit=5.5
+Glucose biscuit (Parle-G type) | parle g, tiger biscuit | Snacks & street food | v | 454 6.8 77 13.2 2 | biscuit=5.5
+Cream biscuit | oreo, bourbon | Snacks & street food | v | 485 5.2 71 20 2 | biscuit=12
+Cookies | butter cookie, good day, nankhatai | Snacks & street food | v | 502 6.3 65 24 1.8 | cookie=12
+Instant noodles (prepared) | maggi, masala noodles, yippee | Snacks & street food | v | 132 2.9 18.5 5.1 0.9 | pack=230; bowl=230
+## Sweets
+Gulab jamun | jamun | Sweets | v | 308 5 49 10.2 0.5 | piece=50
+Rasgulla | rosogolla, roshogolla | Sweets | v | 186 4 40 1.2 0 | piece=50
+Rasmalai | ras malai, roshmalai | Sweets | v | 186 6.6 23 7.5 0 | piece with milk=80
+Jalebi | jilapi, jilebi, imarti | Sweets | v | 370 3.2 65 10.8 0.6 | piece=35; plate=100
+Besan ladoo | laddu, laddoo | Sweets | v | 498 9 54 27.3 5 | ladoo=40
+Motichoor ladoo | boondi laddu, laddoo | Sweets | v | 424 5.5 60 18 2 | ladoo=45
+Coconut ladoo | nariyal barfi, laddu | Sweets | v | 402 4.5 53 19 4 | ladoo=30
+Til ladoo | sesame, tilgul, ellu urundai | Sweets | v | 478 9.5 53 25.3 6 | ladoo=20
+Kaju katli | cashew barfi, kaju barfi | Sweets | v | 465 9.5 58 21.7 1.8 | piece=15
+Milk barfi | burfi, mawa barfi, peda, pedha | Sweets | v | 398 10 53 16.2 0 | piece=30
+Mysore pak | mysorepak | Sweets | v | 552 5.5 54 35 2 | piece=35
+Soan papdi | sohan, patisa | Sweets | v | 482 6 64 22.5 2 | piece=25
+Gajar halwa | carrot halwa, gajrela, gajar ka halwa | Sweets | v | 218 3.8 27 10.6 1.7 | katori=120
+Sooji halwa | suji, sheera, rava kesari, kesari bath | Sweets | v | 296 3.2 42 12.8 0.9 | katori=120
+Moong dal halwa | | Sweets | v | 376 6.8 43 19.5 2.5 | katori=100
+Rice kheer | kheer, payasam, payesh, chawal ki kheer | Sweets | v | 142 3.5 22 4.4 0.2 | katori=150
+Seviyan kheer | vermicelli, semiya payasam, sewai, sheer khurma | Sweets | v | 148 3.6 22.5 4.8 0.3 | katori=150
+Shrikhand | amrakhand | Sweets | v | 250 6 38 8.2 0 | katori=100
+Mishti doi | sweet curd, meethi dahi | Sweets | v | 146 4 23 4.2 0 | cup=100
+Puran poli | holige, obbattu, bobbatlu | Sweets | v | 312 7.2 53 7.9 5 | poli=80
+Modak | kozhukattai, ukadiche | Sweets | v | 232 2.8 40 6.7 2.5 | piece=45
+Sandesh | sondesh, shondesh | Sweets | v | 324 12 42 12 0 | piece=30
+Kulfi | malai kulfi | Sweets | v | 206 5.2 23 10.4 0 | kulfi=70
+Malpua | malpoa | Sweets | v | 334 5 48 13.6 1 | piece=60
+Ice cream | vanilla, icecream | Sweets | v | 206 3.6 24 10.7 0.5 | scoop=65; cup=100
+Milk chocolate | dairy milk, chocolate bar | Sweets | v | 535 7.6 59 30 2 | small bar=25; square=5
+Dark chocolate (70%) | | Sweets | v | 580 7.8 42 42 11 | 2 squares=20
+Cake slice | pastry, chocolate cake, birthday cake | Sweets | e | 368 4.8 49 17 1.5 | slice=85
+Doughnut | donut | Sweets | v | 420 5.5 50 22 1.7 | doughnut=60
+Sugar | cheeni, shakkar, chini | Oils & add-ons | v | 398 0 99.5 0 0 | tsp=5; cube=4
+Jaggery | gur, gud, vellam, bellam | Oils & add-ons | v | 372 0.4 92 0.1 0 | piece=10; tsp=5
+Honey | shahad | Oils & add-ons | v | 315 0.3 78.5 0 0 | tsp=7; tbsp=20
+## Chutneys
+Coconut chutney | nariyal, thengai | Chutneys & sides | v | 198 3.4 7.5 17.2 4.5 | tbsp=20; katori=60
+Green chutney | pudina, hari chutney, coriander mint | Chutneys & sides | v | 42 2 6.5 0.8 2.5 | tbsp=15
+Imli chutney | tamarind, saunth, sweet chutney | Chutneys & sides | v | 232 1 56 0.3 2 | tbsp=15
+Peanut chutney | groundnut, palli, shengdana | Chutneys & sides | v | 292 11.5 13 21.5 4 | tbsp=20
+Mango pickle | achar, aam ka achaar, uragai | Chutneys & sides | v | 194 1.8 8 17.2 3 | tsp=8; tbsp=15
+Tomato ketchup | sauce | Chutneys & sides | v | 112 1.2 26.5 0.1 0.3 | tbsp=17; sachet=8
+Mayonnaise | mayo | Chutneys & sides | e | 682 1 1.5 74.5 0 | tbsp=14
+Peanut butter | groundnut butter | Chutneys & sides | v | 602 25 18 48 6 | tbsp=16
+Fruit jam | | Chutneys & sides | v | 276 0.4 68 0.1 1 | tbsp=20
+Hummus | | Chutneys & sides | v | 222 7.5 13 15.5 6 | tbsp=15; katori=60
+## Drinks
+Chai (milk and sugar) | chai, tea, masala chai, doodh wali chai | Drinks | v | 47 1.2 6.8 1.7 0 | cup=150; cutting=80; mug=250
+Chai (milk, no sugar) | tea, sugar free, feeki | Drinks | v | 27 1.4 2 1.5 0 | cup=150; cutting=80; mug=250
+Black tea / green tea (no sugar) | kali chai, lemon tea | Drinks | v | 1 0 0.2 0 0 | cup=200
+Filter coffee | kaapi, south indian coffee | Drinks | v | 62 2 7.6 2.6 0 | tumbler=150
+Coffee with milk and sugar | coffee, nescafe, instant coffee | Drinks | v | 50 1.5 7 1.8 0 | cup=150; mug=250
+Black coffee (no sugar) | americano, espresso | Drinks | v | 2 0.2 0.2 0 0 | cup=200
+Cappuccino (no sugar) | latte, cafe coffee | Drinks | v | 45 2.4 3.7 2.3 0 | regular=240; large=350
+Cold coffee | iced coffee, frappe | Drinks | v | 90 2.6 12.6 3.2 0 | glass=300
+Sweet lassi | meethi lassi, punjabi lassi | Drinks | v | 84 2.5 12.3 2.8 0 | glass=250; large glass=400
+Mango lassi | aam lassi | Drinks | v | 88 2.2 14.3 2.4 0.3 | glass=250
+Salted lassi | namkeen lassi | Drinks | v | 43 2.3 3.4 2.2 0 | glass=250
+Chaas | buttermilk, mattha, majjige, neer mor, chhachh | Drinks | v | 17 0.9 1.6 0.8 0 | glass=250
+Nimbu pani (sweet) | lemonade, shikanji, lime water | Drinks | v | 34 0.1 8.4 0 0 | glass=250
+Nimbu soda (salted) | fresh lime soda, lemon | Drinks | v | 5 0.1 1.2 0 0 | glass=250
+Jaljeera | jal jeera | Drinks | v | 10 0.3 2 0.1 0.2 | glass=200
+Aam panna | raw mango drink | Drinks | v | 52 0.2 12.8 0 0.3 | glass=250
+Coconut water | nariyal pani, elaneer, tender coconut | Drinks | v | 19 0.5 4 0.1 0.5 | glass=250; coconut=350
+Sugarcane juice | ganne ka ras | Drinks | v | 58 0.2 14.3 0 0 | glass=250
+Haldi doodh | turmeric milk, golden milk | Drinks | v | 74 3 7.8 3.5 0.1 | glass=200
+Badam milk | almond milkshake | Drinks | v | 98 3.6 12.5 3.8 0.3 | glass=200
+Thandai | | Drinks | v | 112 3.5 13.5 4.9 0.5 | glass=200
+Chocolate milk (Bournvita / Horlicks) | boost, complan, health drink | Drinks | v | 82 3.3 10.5 3 0.2 | glass=220
+Banana shake | milkshake, kela | Drinks | v | 88 2.6 14 2.4 0.7 | glass=300
+Mango shake | aam ras milkshake | Drinks | v | 92 2.4 15.3 2.3 0.5 | glass=300
+Fresh orange juice | santra, mosambi, sweet lime | Drinks | v | 45 0.7 10.3 0.2 0.2 | glass=250
+Packaged fruit juice | mango drink, frooti, maaza, real juice | Drinks | v | 57 0.2 14 0 0.1 | small pack=200; glass=250
+Cola | coke, pepsi, soft drink, thums up, cold drink, soda | Drinks | v | 42 0 10.6 0 0 | can=330; glass=250; bottle=600
+Diet cola | coke zero, sugar free | Drinks | v | 0 0 0 0 0 | can=330
+Beer | lager, kingfisher | Drinks | v | 43 0.5 3.6 0 0 | pint=330; can=500; bottle=650
+Whisky, rum or vodka | alcohol, gin, peg, brandy | Drinks | v | 231 0 0 0 0 | small peg (30 ml)=28; large peg (60 ml)=57
+Red wine | white wine, alcohol | Drinks | v | 84 0.1 2.6 0 0 | glass=150
+Whey protein (powder) | whey, protein shake, protein powder | Drinks | v | 395 78 8 5.5 1 | scoop=32
+Sattu (dry) | roasted gram flour, sattu sharbat | Drinks | v | 395 21 61 7 16 | 2 tbsp=30
+## Fruit
+Banana | kela, vazhapazham | Fruit | v | 95 1.1 22 0.3 2.6 | medium=110; small=80; large=140
+Apple | seb | Fruit | v | 54 0.3 13 0.2 2.4 | medium=170; small=120
+Mango | aam, alphonso, hapus | Fruit | v | 64 0.8 14.5 0.4 1.6 | medium (pulp)=200; katori=150
+Orange | santra, narangi, kinnow | Fruit | v | 48 0.9 11 0.1 2.4 | medium=130
+Papaya | papita | Fruit | v | 42 0.5 10 0.2 1.7 | katori=150
+Watermelon | tarbooz, tarbuj | Fruit | v | 31 0.6 7 0.2 0.4 | katori=150; slice=280
+Muskmelon | kharbuja | Fruit | v | 34 0.8 7.5 0.2 0.9 | katori=150
+Guava | amrud, peru | Fruit | v | 62 2 11 1 5.4 | medium=120
+Pomegranate | anar, dalimb | Fruit | v | 82 1.7 16.5 1.2 4 | katori=120
+Grapes | angoor | Fruit | v | 70 0.7 17 0.2 0.9 | katori=120
+Pineapple | ananas | Fruit | v | 50 0.5 11.8 0.1 1.4 | katori=150
+Chikoo | sapota, sapodilla | Fruit | v | 88 0.5 19 1.1 5.3 | piece=80
+Custard apple | sitaphal, sharifa, seetaphal | Fruit | v | 96 2 21.5 0.3 4 | medium (pulp)=120
+Lychee | litchi | Fruit | v | 66 0.8 15.5 0.4 1.3 | piece=12; katori=120
+Jackfruit | kathal, chakka, fanas | Fruit | v | 96 1.7 21.5 0.6 1.5 | katori=130
+Pear | nashpati | Fruit | v | 53 0.4 12.5 0.1 3.1 | medium=170
+Kiwi | | Fruit | v | 58 1.1 12 0.5 3 | kiwi=70
+Strawberries | | Fruit | v | 31 0.7 6 0.3 2 | katori=130
+Avocado | butter fruit, makhanphal | Fruit | v | 160 2 4 14.7 6.7 | half=80
+Mixed fruit bowl | fruit chaat, fruit salad | Fruit | v | 58 0.8 13 0.3 2 | katori=150; bowl=250
+## Nuts
+Almonds | badam | Nuts & seeds | v | 598 21 13 51 12 | 5 almonds=6; handful=30
+Cashews | kaju | Nuts & seeds | v | 575 18 28 44 3.3 | 5 cashews=8; handful=30
+Walnuts | akhrot | Nuts & seeds | v | 668 15 8 64 6.7 | 2 halves=8; handful=30
+Pistachios | pista | Nuts & seeds | v | 568 20.5 18 46 10 | handful=30
+Peanuts (roasted) | moongphali, groundnut, mungfali, singdana | Nuts & seeds | v | 588 25 15 48 8.5 | handful=30
+Raisins | kishmish | Nuts & seeds | v | 302 3 72 0.4 4 | tbsp=10
+Dates | khajoor, khajur | Nuts & seeds | v | 284 2.2 68 0.3 7 | date=8; large date=20
+Dried figs | anjeer | Nuts & seeds | v | 258 3.3 57 1 9.8 | fig=10
+Flax seeds | alsi | Nuts & seeds | v | 446 18 3 42 27 | tbsp=10
+Chia seeds | sabja | Nuts & seeds | v | 368 17 8 31 34 | tbsp=12
+## World
+Hakka noodles (veg) | noodles, chow mein, chowmein, indo chinese | World | v | 164 4 24.5 5.6 1.8 | plate=300; bowl=200
+Chicken noodles | chow mein, chowmein | World | n | 170 8.2 21.5 5.8 1.4 | plate=300; bowl=200
+Veg fried rice | chinese rice, schezwan rice | World | v | 164 3.5 26 5.1 1.3 | plate=300; bowl=200
+Chicken fried rice | chinese rice, egg fried rice | World | n | 172 7.6 23 5.5 1 | plate=300; bowl=200
+Gobi manchurian | veg manchurian, cauliflower | World | v | 178 3.6 17.5 10.4 2.3 | plate=200; katori=150
+Manchow soup | hot and sour, veg soup | World | v | 42 1.4 5.5 1.6 0.6 | bowl=250
+Tomato soup | cream of tomato | World | v | 48 1 7.3 1.6 0.8 | bowl=250
+Sweet corn soup | chicken corn soup | World | v | 46 1.4 8 0.9 0.7 | bowl=250
+Spring roll | veg roll | World | v | 244 4.8 28 12.5 2.2 | roll=60
+Sushi roll | maki, japanese | World | n | 148 5.5 26 2.2 0.8 | piece=30; 8 pieces=240
+Ramen | japanese noodle soup | World | n | 92 5 10.8 3.2 0.6 | bowl=550
+Thai green curry (chicken) | red curry | World | n | 122 8 4.5 8 1 | bowl=250
+Thai green curry (veg) | red curry | World | v | 104 2.2 7 7.5 1.6 | bowl=250
+Pad thai | thai noodles | World | n | 172 7.5 22.5 5.8 1.3 | plate=320
+Pasta in tomato sauce | red sauce pasta, arrabbiata, penne, spaghetti | World | v | 132 4.2 21.5 3.2 1.8 | plate=280; bowl=200
+Pasta in white sauce | alfredo, creamy pasta, mac and cheese | World | v | 182 5.9 20.5 8.5 1.2 | plate=280; bowl=200
+Spaghetti bolognese | meat sauce pasta | World | n | 144 8 16.5 5.1 1.5 | plate=320
+Lasagne | lasagna | World | n | 148 8.5 12.5 7.1 1.2 | piece=250
+Margherita pizza | pizza, cheese pizza, dominos, pizza hut | Fast food | v | 262 11 33 9.6 2.3 | slice (medium)=80; slice (large)=110; personal pizza=250
+Veg loaded pizza | farmhouse, vegetable pizza, paneer pizza | Fast food | v | 242 9.8 30 9.2 2.4 | slice (medium)=95; slice (large)=125
+Chicken pizza | pepperoni | Fast food | n | 264 12.8 28.5 11 2 | slice (medium)=95; slice (large)=125
+Veg burger | burger, aloo tikki burger, mcaloo | Fast food | v | 232 5.6 33 8.5 3 | burger=150
+Chicken burger | mcchicken, zinger | Fast food | n | 256 12 25.5 11.8 1.6 | burger=170
+Beef burger | hamburger, cheeseburger | Fast food | n | 258 13.5 22.5 12.7 1.3 | burger=170
+Fried chicken | kfc, crispy chicken | Fast food | n | 268 20.5 9.5 16.4 0.5 | piece=110; strip=45
+Chicken nuggets | | Fast food | n | 286 14.5 16.5 18 1 | nugget=17; 6 pieces=100
+Garlic bread | cheese garlic bread | Fast food | v | 338 8.5 41 15.5 2 | slice=35
+Hot dog | sausage roll | Fast food | n | 268 10.3 20.5 16 1 | hot dog=110
+Chicken shawarma | doner, wrap | Fast food | n | 208 12.5 18.5 9.3 1.2 | roll=220
+Falafel wrap | falafel pita | World | v | 226 7 29.5 8.9 4 | wrap=220
+Falafel | | World | v | 326 13 32 17 6 | piece=20
+Burrito (bean and rice) | mexican wrap | World | v | 176 6 25.5 5.5 3.7 | burrito=350
+Burrito (chicken) | mexican wrap | World | n | 178 10 21 6 2.5 | burrito=350
+Tacos (chicken) | mexican | World | n | 204 12 18.5 9.1 2.3 | taco=90
+Nachos with cheese | tortilla chips | World | v | 348 6.8 37 19.2 3.2 | plate=150
+Quesadilla | mexican | World | v | 288 11.5 27 14.9 2 | quesadilla=180
+Caesar salad (chicken) | | World | n | 136 9.8 5.2 8.5 1.3 | bowl=250
+Greek salad | feta | World | v | 104 3.2 4.8 8 1.4 | bowl=250
+Croissant | | World | v | 408 8.2 46 21.3 2.6 | croissant=60
+Beef steak | grilled steak | World | n | 232 27 0 13.8 0 | steak=200; 100 g=100
+Boiled potato | aloo, alu, baked potato | Sabzi | v | 82 1.9 18.3 0.1 1.8 | medium=130
+Sweet potato (boiled) | shakarkandi, ratalu | Sabzi | v | 82 1.4 18.8 0.1 2.8 | medium=130
+Broccoli (steamed) | | Sabzi | v | 32 2.6 4.4 0.4 3 | katori=100
