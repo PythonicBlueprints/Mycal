@@ -64,9 +64,20 @@ describe('nutrition', () => {
     expect(n.fat).toBeCloseTo(2.2 * 0.7 + 5)
   })
   it('suggests a goal and respects the floor', () => {
-    const p = { sex: 'male', age: 30, heightCm: 175, weightKg: 75, activity: 1.55, aim: 'maintain' } as const
-    expect(suggestGoal(p).kcal).toBe(2630)
-    expect(suggestGoal({ ...p, sex: 'female', weightKg: 42, heightCm: 145, age: 60, activity: 1.2, aim: 'lose' }).kcal).toBe(1200)
+    const p = { sex: 'male', age: 30, weightKg: 70, activity: 'sedentary', aim: 'maintain' } as const
+    expect(suggestGoal(p).kcal).toBe(2120)
+    expect(suggestGoal({ ...p, sex: 'female', weightKg: 42, age: 60, aim: 'lose' }).kcal).toBe(1200)
+  })
+  it('agrees with the ICMR-NIN 2020 table for reference adults', () => {
+    const table = { male: [65, 2110, 2710, 3470], female: [55, 1660, 2130, 2720] } as const
+    for (const sex of ['male', 'female'] as const) {
+      const [weightKg, ...official] = table[sex]
+      ;(['sedentary', 'moderate', 'heavy'] as const).forEach((activity, i) => {
+        const { kcal } = suggestGoal({ sex, age: 25, weightKg, activity, aim: 'maintain' })
+        // The published equations land 10 to 20 kcal under the printed table for women.
+        expect(Math.abs(kcal - official[i]), `${sex} ${activity}: ${kcal}`).toBeLessThanOrEqual(20)
+      })
+    }
   })
   it('crosses month ends', () => expect(shiftDay('2027-03-01', -1)).toBe('2027-02-28'))
 })

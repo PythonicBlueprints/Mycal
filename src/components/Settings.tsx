@@ -10,10 +10,10 @@ export function Settings({ data, update }: { data: AppData; update: (fn: (d: App
   const [goals, setGoals] = useState(asText(data.goals))
   const [message, setMessage] = useState('')
   const [backupMessage, setBackupMessage] = useState('')
-  const [p, setP] = useState({ sex: 'female', age: '', heightCm: '', weightKg: '', activity: '1.375', aim: 'maintain' })
+  const [p, setP] = useState({ sex: 'female', age: '', weightKg: '', activity: 'sedentary', aim: 'maintain' })
 
-  const profile = { ...p, age: +p.age, heightCm: +p.heightCm, weightKg: +p.weightKg, activity: +p.activity } as Profile
-  const ready = profile.age >= 18 && profile.age <= 100 && profile.heightCm >= 120 && profile.heightCm <= 230 && profile.weightKg >= 30 && profile.weightKg <= 300
+  const profile = { ...p, age: +p.age, weightKg: +p.weightKg } as Profile
+  const ready = profile.age >= 18 && profile.age <= 100 && profile.weightKg >= 30 && profile.weightKg <= 300
   const suggestion = ready ? suggestGoal(profile) : null
 
   const save = (next: Goals) => {
@@ -45,7 +45,7 @@ export function Settings({ data, update }: { data: AppData; update: (fn: (d: App
     }
   }
 
-  const field = (k: 'age' | 'heightCm' | 'weightKg', title: string) => (
+  const field = (k: 'age' | 'weightKg', title: string) => (
     <label>{title}<input inputMode="decimal" value={p[k]} onChange={(e) => setP({ ...p, [k]: e.target.value })} /></label>
   )
 
@@ -73,14 +73,12 @@ export function Settings({ data, update }: { data: AppData; update: (fn: (d: App
         <div className="two">
           <label>Sex<select value={p.sex} onChange={(e) => setP({ ...p, sex: e.target.value })}><option value="female">Female</option><option value="male">Male</option></select></label>
           {field('age', 'Age')}
-          {field('heightCm', 'Height (cm)')}
           {field('weightKg', 'Weight (kg)')}
           <label>Activity
             <select value={p.activity} onChange={(e) => setP({ ...p, activity: e.target.value })}>
-              <option value="1.2">Mostly sitting</option>
-              <option value="1.375">Light, walks</option>
-              <option value="1.55">Exercise 3–5 days</option>
-              <option value="1.725">Hard exercise daily</option>
+              <option value="sedentary">Mostly sitting</option>
+              <option value="moderate">On your feet most of the day</option>
+              <option value="heavy">Heavy physical work</option>
             </select>
           </label>
           <label>Aim
@@ -91,7 +89,8 @@ export function Settings({ data, update }: { data: AppData; update: (fn: (d: App
         </div>
         {suggestion ? (
           <button className="secondary" onClick={() => save(suggestion)}>Use {fmt(suggestion.kcal)} kcal a day</button>
-        ) : <p className="muted">Fill in age (18 or over), height and weight.</p>}
+        ) : <p className="muted">Fill in age (18 or over) and weight.</p>}
+        <p className="muted">Based on the ICMR-National Institute of Nutrition 2020 method for Indian adults. If you exercise but sit for most of the day, choose “Mostly sitting”.</p>
         <p className="muted">A general estimate. If you are pregnant, diabetic or have another condition, ask your doctor or dietitian.</p>
       </section>
 
