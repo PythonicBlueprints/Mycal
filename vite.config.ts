@@ -9,8 +9,8 @@ function offline(): Plugin {
     generateBundle(_, bundle) {
       const files = ['./', './manifest.webmanifest', './icon.svg', ...Object.keys(bundle)
         // Browsers that can run this app all use the woff2 fonts.
-        // The label reader is about 7 MB, so it is stored only once someone uses it.
-        .filter((f) => f !== 'index.html' && !f.endsWith('.woff') && !/tesseract|traineddata|worker\.min/.test(f))
+        // The label reader is about 20 MB, so it is stored only once someone uses it.
+        .filter((f) => f !== 'index.html' && !f.endsWith('.woff') && !/onnx|ort-wasm|reader\.worker/.test(f))
         .map((f) => './' + f)]
       this.emitFile({
         type: 'asset',
@@ -48,4 +48,16 @@ self.addEventListener('fetch', (e) => {
 }
 
 // Relative base: the build works at a domain root or in a subfolder.
-export default defineConfig({ base: './', plugins: [react(), offline()] })
+export default defineConfig({
+  base: './',
+  plugins: [react(), offline()],
+  worker: { format: 'es' },
+  optimizeDeps: { exclude: ['onnxruntime-web'] },
+  // These packages do not export the files the label reader needs, so point at them directly.
+  resolve: {
+    alias: {
+      'ocr-models': new URL('./node_modules/@gutenye/ocr-models/assets', import.meta.url).pathname,
+      'ort-files': new URL('./node_modules/onnxruntime-web/dist', import.meta.url).pathname,
+    },
+  },
+})
