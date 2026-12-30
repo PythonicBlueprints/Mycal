@@ -7,6 +7,7 @@ import type { AppData, Food, Meal } from '../lib/types'
 import { FoodForm, type Draft } from './FoodForm'
 import { Portion, type PortionValue } from './Portion'
 import { Scanner } from './Scanner'
+import { unitOf } from '../lib/units'
 import { DietMark, Icon, Sheet } from './ui'
 
 type View =
@@ -52,7 +53,9 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
 
   const lookup = async (code: string) => {
     const known = data.foods.find((f) => f.barcode === code)
-    if (known) return setView({ name: 'portion', food: known })
+    // Products saved before the app knew about ml are looked up once more to learn their unit.
+    const stale = known?.source === 'off' && !known.unit ? known : undefined
+    if (known && !stale) return setView({ name: 'portion', food: known })
     setView({ name: 'lookup', code, failed: false })
     abort.current?.abort()
     const ctl = (abort.current = new AbortController())
@@ -60,10 +63,11 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
     try {
       const r = await lookupBarcode(code, ctl.signal)
       if (r.kind === 'found') setView({ name: 'portion', food: r.food })
+      else if (stale) setView({ name: 'portion', food: stale })
       else if (r.kind !== 'missing') {
         setView({
           name: 'form',
-          draft: { name: r.name, brand: r.brand, per100: r.per100, barcode: code },
+          draft: { name: r.name, brand: r.brand, unit: r.unit, per100: r.per100, barcode: code },
           note: r.kind === 'incomplete'
             ? 'This product is listed, but its nutrition table is incomplete. Fill in the rest from a photo of the pack, or type it in.'
             : 'The calories listed for this product do not match its protein, carbs and fat. Copy the calories from the pack and check the other values.',
@@ -78,7 +82,7 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
     } catch {
       // Aborted by closing the sheet or starting another lookup: nothing to report.
       if (ctl.signal.aborted && ctl.signal.reason !== 'timeout') return
-      setView({ name: 'lookup', code, failed: true })
+      setView(stale ? { name: 'portion', food: stale } : { name: 'lookup', code, failed: true })
     } finally {
       clearTimeout(timer)
     }
@@ -93,7 +97,7 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
 
   const startingPortion = (food: Food): PortionValue => {
     const last = data.entries.findLast((e) => e.food.id === food.id)
-    return last
+    return last && unitOf(last.food) === unitOf(food)
       ? { serving: last.serving, qty: last.qty, extraFatTsp: last.extraFatTsp, meal }
       : { serving: food.servings[0], qty: 1, extraFatTsp: 0, meal }
   }

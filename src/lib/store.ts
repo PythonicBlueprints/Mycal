@@ -17,6 +17,7 @@ const isNum = (v: unknown) => typeof v === 'number' && Number.isFinite(v)
 function isFood(f: any): boolean {
   return (
     !!f && typeof f.id === 'string' && typeof f.name === 'string' && typeof f.group === 'string' &&
+    (f.unit === undefined || f.unit === 'g' || f.unit === 'ml') &&
     Array.isArray(f.aliases) &&
     Array.isArray(f.servings) && f.servings.length > 0 &&
     f.servings.every((s: any) => typeof s?.label === 'string' && isNum(s.grams)) &&

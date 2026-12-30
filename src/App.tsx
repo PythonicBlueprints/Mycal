@@ -4,9 +4,10 @@ import { Portion, type PortionValue } from './components/Portion'
 import { Settings } from './components/Settings'
 import { Thali } from './components/Thali'
 import { Trends } from './components/Trends'
-import { DietMark, Icon, Sheet } from './components/ui'
+import { DietMark, Icon, Logo, Sheet } from './components/ui'
 import { dateKey, entryNutrients, fmt, g, parseKey, shiftDay, sum } from './lib/nutrition'
 import { useStore } from './lib/store'
+import { looseUnit } from './lib/units'
 import { MEALS, type Entry, type Food, type Meal } from './lib/types'
 
 function mealNow(): Meal {
@@ -21,7 +22,8 @@ function dayTitle(key: string, today: string) {
 }
 
 const amount = (e: Entry) => {
-  const base = e.serving.label === 'grams' ? `${e.qty} g` : `${e.qty} × ${e.serving.label}`
+  const loose = looseUnit(e.serving)
+  const base = loose ? `${e.qty} ${loose}` : `${e.qty} × ${e.serving.label}`
   return e.extraFatTsp ? `${base} + ${e.extraFatTsp} tsp ghee/oil` : base
 }
 
@@ -70,6 +72,7 @@ export function App() {
 
       {tab === 'day' && (
         <main className="day">
+          <Logo />
           <header className="day-nav">
             <button className="icon-btn" onClick={() => setDay(shiftDay(day, -1))} aria-label="Previous day"><Icon name="back" /></button>
             <h1>{dayTitle(day, today)}</h1>

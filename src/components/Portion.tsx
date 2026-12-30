@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { entryNutrients, fmt, g } from '../lib/nutrition'
 import { MEALS, type Food, type Meal, type Serving } from '../lib/types'
+import { looseServings, looseUnit, size, unitOf } from '../lib/units'
 import { DietMark, Stepper } from './ui'
 
 export interface PortionValue {
@@ -9,8 +10,6 @@ export interface PortionValue {
   extraFatTsp: number
   meal: Meal
 }
-
-const GRAMS: Serving = { label: 'grams', grams: 1 }
 
 export function Portion({ food, initial, submitLabel, onSubmit, onDelete, onEditFood }: {
   food: Food
@@ -25,7 +24,9 @@ export function Portion({ food, initial, submitLabel, onSubmit, onDelete, onEdit
   const [fat, setFat] = useState(String(initial.extraFatTsp))
   const [meal, setMeal] = useState(initial.meal)
 
-  const options = [...food.servings, GRAMS]
+  const unit = unitOf(food)
+  const loose = looseUnit(serving)
+  const options = [...food.servings, ...looseServings(unit)]
   // The food's servings may have been edited since this entry was logged.
   if (!options.some((s) => s.label === serving.label && s.grams === serving.grams)) options.unshift(serving)
 
@@ -36,9 +37,10 @@ export function Portion({ food, initial, submitLabel, onSubmit, onDelete, onEdit
 
   const pick = (s: Serving) => {
     if (s.label === serving.label && s.grams === serving.grams) return
-    // Keep the same amount of food when moving to or from grams.
-    if (s.label === GRAMS.label) setQty(String(Math.round((q || 1) * serving.grams)))
-    else if (serving.label === GRAMS.label) setQty('1')
+    // Keep the same amount of food when moving to an exact amount.
+    const total = Math.round((q || 1) * serving.grams)
+    if (looseUnit(s)) setQty(String(total / s.grams))
+    else if (loose) setQty('1')
     setServing(s)
   }
 
@@ -54,7 +56,7 @@ export function Portion({ food, initial, submitLabel, onSubmit, onDelete, onEdit
         <DietMark diet={food.diet} />
         <div>
           <h3>{food.name}</h3>
-          <p>{food.brand ? `${food.brand} · ` : ''}{fmt(food.per100.kcal)} kcal per 100 g</p>
+          <p>{food.brand ? `${food.brand} · ` : ''}{fmt(food.per100.kcal)} kcal per 100 {unit}</p>
         </div>
       </div>
 
@@ -78,15 +80,15 @@ export function Portion({ food, initial, submitLabel, onSubmit, onDelete, onEdit
               aria-pressed={s.label === serving.label && s.grams === serving.grams}
               onClick={() => pick(s)}
             >
-              {s.label}{s.grams !== 1 && !s.label.includes(`${s.grams} g`) && <small> {g(s.grams)} g</small>}
+              {s.label}{!looseUnit(s) && !s.label.includes(size(s.grams, unit)) && <small> {size(s.grams, unit)}</small>}
             </button>
           ))}
         </div>
       </fieldset>
 
       <div className="row">
-        <span>{serving.label === GRAMS.label ? 'Grams' : 'How many'}</span>
-        <Stepper label="quantity" value={qty} onChange={setQty} step={serving.label === GRAMS.label ? 10 : 0.5} />
+        <span>{loose ? `Amount in ${loose}` : 'How many'}</span>
+        <Stepper label="quantity" value={qty} onChange={setQty} step={!loose ? 0.5 : serving.grams === 1 ? 10 : 0.1} />
       </div>
       <div className="row">
         <span>Extra ghee, oil or butter<small>Teaspoons on top of a usual recipe</small></span>

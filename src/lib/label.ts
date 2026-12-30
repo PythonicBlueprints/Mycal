@@ -1,10 +1,13 @@
-import type { Nutrients } from './types'
+import type { Nutrients, Unit } from './types'
+import { parseUnit } from './units'
 
 /** What one attempt at a photo found, before any cross-checking. */
 export interface RawReading {
   values: Partial<Nutrients>
   basis: '100' | 'serving'
-  /** Serving size printed on the pack, in g or ml. */
+  /** Whether the table is per 100 g or per 100 ml, if the photo shows it. */
+  unit?: Unit
+  /** Serving size printed on the pack, in the same unit. */
   servingGrams?: number
 }
 
@@ -78,10 +81,14 @@ const agrees = (kcal: number, protein: number, carbs: number, fat: number, stric
 export function parseLabel(text: string): RawReading {
   const lines = text.split('\n').map((l) => l.replace(/[|\[\]{}_~]/g, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean)
 
+  const AMOUNT = '(\\d+(?:\\.\\d+)?)\\s*(kgs?|gms?|grams?|g|ml|lit(?:er|re)s?|ltrs?|l)(?![a-z])'
   const size =
-    text.match(/serv\w*\s*size\D{0,14}(\d+(?:\.\d+)?)\s*(g|ml)/i) ??
-    text.match(/(?:per\s*)?serv(?:e|ing)\s*[=(:]?\s*(\d+(?:\.\d+)?)\s*(g|ml)/i)
-  const servingGrams = size && Number(size[1]) > 0 ? Number(size[1]) : undefined
+    text.match(new RegExp('serv\\w*\\s*size\\D{0,14}' + AMOUNT, 'i')) ??
+    text.match(new RegExp('(?:per\\s*)?serv(?:e|ing)\\s*[=(:]?\\s*' + AMOUNT, 'i'))
+  const sizeUnit = size && Number(size[1]) > 0 ? parseUnit(size[2]) : undefined
+  // The column heading decides; "100 mg" further down is not a volume.
+  const HUNDRED = '[1l][0o]{2}\\s*(g|m[l1i|])'
+  const heading = text.match(new RegExp('per\\s*' + HUNDRED, 'i')) ?? text.match(new RegExp(HUNDRED, 'i'))
 
   // Which column holds the per-100 g values?
   const heads = lines.filter((l) => !/size|servings?\s*(per|in)/i.test(l))
@@ -106,7 +113,10 @@ export function parseLabel(text: string): RawReading {
       if (name === 'kcal' ? v > 0 && v <= 910 : v < 1000) values[name] = v
     }
   }
-  return { values, basis, servingGrams }
+  const unit = (basis === '100' ? parseUnit(heading?.[1])?.unit : undefined) ?? sizeUnit?.unit
+  // A serving in ml says nothing about a table per 100 g, and the reverse.
+  const servingGrams = size && sizeUnit && sizeUnit.unit === unit ? Number(size[1]) * sizeUnit.times : undefined
+  return { values, basis, unit, servingGrams }
 }
 
 /**
@@ -136,7 +146,8 @@ export function combine(readings: RawReading[]): LabelReading {
     })
     return found
   }
-  const servingGrams = readings.find((r) => r.servingGrams)?.servingGrams
+  const unit = readings.find((r) => r.unit)?.unit
+  const servingGrams = readings.find((r) => r.servingGrams && r.unit === unit)?.servingGrams
   // Per 100 g is the norm on Indian packs, so "per serving" needs every useful attempt to say so.
   const useful = readings.filter((r) => r.values.kcal !== undefined)
   const basis = useful.length && useful.every((r) => r.basis === 'serving') ? 'serving' : '100'
@@ -155,7 +166,7 @@ export function combine(readings: RawReading[]): LabelReading {
           }
         }
   const extra = fibre === undefined ? {} : { fibre }
-  if (best) return { values: { ...best.values, ...extra }, basis, servingGrams, verified: true, close: best.close, contradictory: false }
+  if (best) return { values: { ...best.values, ...extra }, basis, unit, servingGrams, verified: true, close: best.close, contradictory: false }
 
   const values: Partial<Nutrients> = extra
   for (const key of ['kcal', 'protein', 'carbs', 'fat'] as const) {
@@ -164,5 +175,5 @@ export function combine(readings: RawReading[]): LabelReading {
   }
   const { kcal, protein, carbs, fat } = values
   const contradictory = [kcal, protein, carbs, fat].every((v) => v !== undefined)
-  return { values, basis, servingGrams, verified: false, close: false, contradictory }
+  return { values, basis, unit, servingGrams, verified: false, close: false, contradictory }
 }

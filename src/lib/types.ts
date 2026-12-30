@@ -6,8 +6,11 @@ export interface Nutrients {
   fibre: number
 }
 
+export type Unit = 'g' | 'ml'
+
 export interface Serving {
   label: string
+  /** Amount in the food's unit, so millilitres for foods measured in ml. */
   grams: number
 }
 
@@ -19,6 +22,9 @@ export interface Food {
   aliases: string[]
   group: string
   diet: Diet
+  /** What the label measures in. Missing means grams. */
+  unit?: Unit
+  /** Per 100 g, or per 100 ml when the unit is ml. */
   per100: Nutrients
   servings: Serving[]
   /** builtin = curated estimate, custom = typed by the user, off = Open Food Facts */

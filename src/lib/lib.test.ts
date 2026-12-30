@@ -4,6 +4,7 @@ import { isValidBarcode, parseProduct } from './barcode'
 import { chooseRows, combine, parseLabel } from './label'
 import { entryNutrients, shiftDay, suggestGoal } from './nutrition'
 import { searchFoods } from './search'
+import { size } from './units'
 import { joinRows } from './textboxes'
 import { emptyData, parseData } from './store'
 
@@ -159,5 +160,33 @@ describe('nutrition label', () => {
   it('follows a sloping row', () => {
     const at = (text: string, x: number, y: number) => ({ text, x, y, w: 60, h: 20, angle: 0.1, tall: false })
     expect(joinRows([at('7 g', 300, 45), at('Protein', 50, 20), at('Carbs', 50, 50), at('60 g', 300, 75)])).toBe('Protein  7 g\nCarbs  60 g')
+  })
+})
+
+describe('grams and millilitres', () => {
+  const drink = { product_name: 'Cola', product_quantity: 400, product_quantity_unit: 'ml', serving_quantity: 200, serving_quantity_unit: 'ml', nutriments: { 'energy-kcal_100g': 43, proteins_100g: 0, carbohydrates_100g: 10.9, fat_100g: 0 } }
+  const found = (p: object) => {
+    const r = parseProduct('1', { ...drink, ...p })
+    if (r.kind !== 'found') throw new Error(r.kind)
+    return r.food
+  }
+  it('keeps drinks in ml', () => {
+    const f = found({})
+    expect(f.unit).toBe('ml')
+    expect(f.servings.map((s) => s.label)).toEqual(['serving', 'whole pack', '100 ml'])
+  })
+  it('keeps ice cream and powders in g and drops amounts in the other unit', () => {
+    expect(found({ serving_quantity: 47, serving_quantity_unit: 'g' })).toMatchObject({ unit: 'g', servings: [{ grams: 47 }, { grams: 100 }] })
+    expect(found({ product_quantity: 50, product_quantity_unit: 'g' })).toMatchObject({ unit: 'g', servings: [{ grams: 50 }, { grams: 100 }] })
+    expect(found({ quantity: '60ml / 47g', serving_quantity: undefined, serving_quantity_unit: undefined }).unit).toBe('g')
+  })
+  it('reads the unit from a label', () => {
+    expect(parseLabel('Serving size 200 ml\nPER100mI\nENERGY 40kcal\nSodium 100 mg')).toMatchObject({ unit: 'ml', servingGrams: 200 })
+    expect(parseLabel('Serving size 0.25 L\nPer 100 ml\nEnergy 40 kcal').servingGrams).toBe(250)
+    expect(parseLabel('Per 100 g\nEnergy 40 kcal\nServing size 200 ml')).toMatchObject({ unit: 'g', servingGrams: undefined })
+    expect(parseLabel('Energy 40 kcal\nSodium 100 mg').unit).toBeUndefined()
+  })
+  it('shows large amounts in kg and litres', () => {
+    expect([size(250, 'ml'), size(1500, 'ml'), size(1000, 'g')]).toEqual(['250 ml', '1.5 L', '1 kg'])
   })
 })
