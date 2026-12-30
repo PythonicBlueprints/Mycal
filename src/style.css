@@ -163,6 +163,14 @@ label > input:not([type=checkbox], [type=file], [type=search]), select { display
 .note { background: var(--surface); border-radius: 10px; padding: 12px 14px; }
 .error { color: var(--danger); font-weight: 600; }
 
+/* Label photo */
+.label-photo { display: grid; gap: 12px; }
+.label-photo .frame { position: relative; justify-self: center; max-width: 100%; touch-action: none; cursor: crosshair; border-radius: 10px; overflow: hidden; }
+.label-photo canvas { display: block; max-width: 100%; max-height: 56dvh; }
+.label-photo .box { position: absolute; border: 3px solid #fff; border-radius: 4px; box-shadow: 0 0 0 200vmax rgb(0 0 0 / .55); pointer-events: none; }
+.label-photo .buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.label-photo .buttons > * { flex: 1 1 auto; }
+
 /* Scanner */
 .scanner { display: grid; gap: 16px; }
 .viewfinder { position: relative; aspect-ratio: 4 / 3; background: #000; border-radius: 14px; overflow: hidden; }

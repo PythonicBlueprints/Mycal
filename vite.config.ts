@@ -9,7 +9,8 @@ function offline(): Plugin {
     generateBundle(_, bundle) {
       const files = ['./', './manifest.webmanifest', './icon.svg', ...Object.keys(bundle)
         // Browsers that can run this app all use the woff2 fonts.
-        .filter((f) => f !== 'index.html' && !f.endsWith('.woff'))
+        // The label reader is about 7 MB, so it is stored only once someone uses it.
+        .filter((f) => f !== 'index.html' && !f.endsWith('.woff') && !/tesseract|traineddata|worker\.min/.test(f))
         .map((f) => './' + f)]
       this.emitFile({
         type: 'asset',
@@ -32,7 +33,13 @@ self.addEventListener('fetch', (e) => {
   e.respondWith(request.mode === 'navigate'
     // Hosts let browsers reuse the page for minutes; always ask for the current one.
     ? fetch(request, { cache: 'no-cache' }).catch(() => caches.match('./', { ignoreVary: true }))
-    : caches.match(request, { ignoreVary: true }).then((hit) => hit || fetch(request)))
+    : caches.match(request, { ignoreVary: true }).then((hit) => hit || fetch(request).then((res) => {
+      if (res.ok && request.url.includes('/assets/')) {
+        const copy = res.clone()
+        caches.open(CACHE).then((c) => c.put(request, copy)).catch(() => {})
+      }
+      return res
+    })))
 })
 `,
       })

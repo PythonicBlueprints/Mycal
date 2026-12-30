@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { FOODS } from '../data/foods'
 import { isValidBarcode, parseProduct } from './barcode'
+import { combine, parseLabel } from './label'
 import { entryNutrients, shiftDay, suggestGoal } from './nutrition'
 import { searchFoods } from './search'
 import { emptyData, parseData } from './store'
@@ -106,5 +107,33 @@ describe('backup', () => {
   it('round-trips and rejects junk', () => {
     expect(parseData(JSON.stringify(emptyData()))).toEqual(emptyData())
     expect(() => parseData('{"version":1}')).toThrow()
+  })
+})
+
+// Text below is what the reader really returned for photos of Indian packs.
+describe('nutrition label', () => {
+  it('reads a drink label and skips %RDA', () => {
+    const r = combine([parseLabel('PER 100ml | %RDA* PER SERVE\nEnergy 63 kcal 6.3%\nCarbohydrate 15.8g -\nTotal sugars 14.9g\nAdded sugars 13.3g 53.2%\nTotal fat 0g 0%\nProtein 0g .')])
+    expect(r).toMatchObject({ verified: true, basis: '100', values: { kcal: 63, protein: 0, carbs: 15.8, fat: 0 } })
+  })
+  it('restores lost decimal points using the calories', () => {
+    const r = combine([parseLabel('Per 100g serve\nEnergy (kcal) 384 269 13%\nProtein (g) 82 57 11%\nCarbohydrate (g) 59.6 41.7 16%\nTotal Fat (g) 125 8.8 13%\n-Saturated Fat (g) 8.2 5.8')])
+    expect(r).toMatchObject({ verified: true, values: { kcal: 384, protein: 8.2, carbs: 59.6, fat: 12.5 } })
+  })
+  it('reads a label printed as a paragraph', () => {
+    const r = combine([parseLabel('NUTRITIONAL INFORMATION (APPROX. VALUES): PER 100g (% RDA PER SERVE - 11.5g): ENERGY 507 kcal (2.9%),\nPROTEIN 7.3 g, CARBOHYDRATE 61.1 g, TOTAL SUGARS 33.7 g, TOTAL FAT 27.3 g\n(4.6%), SATURATED FAT 12.7 g')])
+    expect(r).toMatchObject({ verified: true, values: { kcal: 507, protein: 7.3, carbs: 61.1, fat: 27.3 } })
+  })
+  it('uses the per-100 g column when it comes second', () => {
+    const r = combine([parseLabel('Per serving 30 g   Per 100 g\nEnergy (kcal) 150 500\nProtein (g) 2.1 7\nCarbohydrate (g) 20.4 68\nFat (g) 6.7 22.2')])
+    expect(r).toMatchObject({ verified: true, basis: '100', servingGrams: 30, values: { kcal: 500, carbs: 68, fat: 22.2 } })
+  })
+  it('says so when the numbers contradict each other', () => {
+    const r = combine([parseLabel('Per 100g\nEnergy 500 kcal\nProtein 5g\nCarbohydrate 79.2g\nTotal Fat 7g')])
+    expect(r).toMatchObject({ verified: false, contradictory: true })
+  })
+  it('converts kJ and leaves unread values empty', () => {
+    const r = combine([parseLabel('Energy 2100 kJ / 502 kcal\nProtein 7 g')])
+    expect(r.values).toEqual({ kcal: 502, protein: 7 })
   })
 })

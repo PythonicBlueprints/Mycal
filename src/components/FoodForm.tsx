@@ -1,5 +1,7 @@
 import { useState } from 'react'
+import type { LabelReading } from '../lib/label'
 import type { Food, Nutrients } from '../lib/types'
+import { LabelPhoto } from './LabelPhoto'
 
 export interface Draft {
   id?: string
@@ -29,6 +31,13 @@ export function FoodForm({ draft, note, onSave }: { draft: Draft; note?: string;
     Object.fromEntries(FIELDS.map(([k]) => [k, show(draft.per100?.[k])])),
   )
   const [error, setError] = useState('')
+
+  const useReading = (r: LabelReading) => {
+    setError('')
+    setValues((old) => ({ ...old, ...Object.fromEntries(Object.entries(r.values).map(([k, v]) => [k, show(v)])) }))
+    setBasis(r.basis)
+    if (r.servingGrams) setGrams(String(r.servingGrams))
+  }
 
   const save = () => {
     const size = Number(grams)
@@ -64,6 +73,7 @@ export function FoodForm({ draft, note, onSave }: { draft: Draft; note?: string;
   return (
     <form className="food-form" noValidate onSubmit={(e) => { e.preventDefault(); save() }}>
       {note && <p className="note">{note}</p>}
+      <LabelPhoto onRead={useReading} />
       <label>Name<input value={name} onChange={(e) => setName(e.target.value)} placeholder="Mummy's rajma" /></label>
       <div className="two">
         <label>Serving name<input value={label} onChange={(e) => setLabel(e.target.value)} placeholder="katori" /></label>
