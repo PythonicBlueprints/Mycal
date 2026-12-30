@@ -84,6 +84,13 @@ describe('barcode', () => {
     expect(r.food.brand).toBe('A')
     expect(r.food.servings[0]).toEqual({ label: 'serving', grams: 25 })
   })
+  it('falls back to values filed as prepared', () => {
+    const r = parseProduct('1', {
+      product_name: 'maggi',
+      nutriments: { 'energy-kcal_prepared_100g': 384, proteins_prepared_100g: 8.2, carbohydrates_prepared_100g: 59.6, fat_prepared_100g: 12.5 },
+    })
+    expect(r.kind === 'found' && r.food.per100).toMatchObject({ kcal: 384, protein: 8.2, carbs: 59.6, fat: 12.5 })
+  })
   it('never treats missing values as zero', () => {
     const r = parseProduct('1', { product_name: 'X', nutriments: { ...nutriments, fat_100g: undefined } })
     expect(r.kind).toBe('incomplete')

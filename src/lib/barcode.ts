@@ -29,13 +29,16 @@ const num = (v: unknown): number | undefined => {
 
 export function parseProduct(barcode: string, product: Record<string, any>): Lookup {
   const n = product.nutriments ?? {}
-  const kj = num(n['energy-kj_100g']) ?? num(n['energy_100g'])
+  // Packs such as instant noodles are often filed only under "prepared". Never mix the two sets.
+  const sold = ['energy-kcal_100g', 'energy-kj_100g', 'energy_100g'].some((k) => num(n[k]) !== undefined)
+  const per = sold ? '_100g' : '_prepared_100g'
+  const kj = num(n['energy-kj' + per]) ?? num(n['energy' + per])
   const per100: Partial<Nutrients> = {
-    kcal: num(n['energy-kcal_100g']) ?? (kj === undefined ? undefined : kj / 4.184),
-    protein: num(n['proteins_100g']),
-    carbs: num(n['carbohydrates_100g']),
-    fat: num(n['fat_100g']),
-    fibre: num(n['fiber_100g']),
+    kcal: num(n['energy-kcal' + per]) ?? (kj === undefined ? undefined : kj / 4.184),
+    protein: num(n['proteins' + per]),
+    carbs: num(n['carbohydrates' + per]),
+    fat: num(n['fat' + per]),
+    fibre: num(n['fiber' + per]),
   }
   const name = String(product.product_name || product.product_name_en || '').trim()
   const brand = String(product.brands || '').split(',')[0].trim()
