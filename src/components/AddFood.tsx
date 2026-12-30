@@ -65,14 +65,14 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
           name: 'form',
           draft: { name: r.name, brand: r.brand, per100: r.per100, barcode: code },
           note: r.kind === 'incomplete'
-            ? 'This product is listed, but its nutrition table is incomplete. Fill in the rest from the pack.'
+            ? 'This product is listed, but its nutrition table is incomplete. Fill in the rest from a photo of the pack, or type it in.'
             : 'The calories listed for this product do not match its protein, carbs and fat. Copy the calories from the pack and check the other values.',
         })
       } else {
         setView({
           name: 'form',
           draft: { barcode: code },
-          note: `Barcode ${code} is not in the product database yet. Copy the nutrition table from the pack once and MyCal will remember it for the next scan.`,
+          note: `Barcode ${code} is not in the product database yet. Take a photo of the nutrition table, or type it in. MyCal remembers it for the next scan.`,
         })
       }
     } catch {
