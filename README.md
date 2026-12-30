@@ -1,1 +1,32 @@
-# Mycal
+# MyCal
+
+A calorie and macro diary for Indian and world food. It runs in the browser, works on phones, and needs no account.
+
+- **Indian food first:** more than 300 foods in household measures (roti, katori, plate, glass). Search accepts Hindi and regional names and loose spelling: `dahi`, `chhole`, `bindi`, `idly`.
+- **Barcode scanner:** reads a pack with the camera, a photo or a typed number and shows calories, protein, carbs, fat and fibre. If a product is not listed, copy its label once and the app remembers it.
+- **Extra ghee, oil or butter** can be added to any dish by the teaspoon.
+- **Goals, a weekly view, and backup and restore.**
+- **Installable and works offline**, apart from looking up a new barcode.
+
+## Run it
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+`npm test` runs the tests. `npm run build` writes a static site to `dist/` that any web host can serve. Phones only allow the live camera on `https://` pages.
+
+## Where the numbers come from
+
+- **Built-in foods** (`src/data/foods.txt`) are hand-written estimates for typical recipes, not laboratory values. A test checks that calories agree with the macros. To change or add a food, edit a line in that file.
+- **Packaged foods** come from [Open Food Facts](https://world.openfoodfacts.org), a volunteer-run database under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Looking up a barcode sends that number to Open Food Facts.
+
+The diary is stored only in the browser (`localStorage`). It does not sync between devices.
+
+## Hosting
+
+Every push to `main` tests, builds and publishes the app to GitHub Pages (`.github/workflows/deploy.yml`). This needs **Settings → Pages → Source** set to **GitHub Actions** once.
