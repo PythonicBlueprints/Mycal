@@ -11,12 +11,11 @@
   },
   "dependencies": {
     "@fontsource/mukta": "^6.0.0",
-    "@tesseract.js-data/eng": "^1.0.0",
+    "@gutenye/ocr-models": "^1.4.2",
     "barcode-detector": "^3.2.6",
+    "onnxruntime-web": "1.18.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tesseract.js": "^7.0.0",
-    "tesseract.js-core": "^7.0.0",
     "zxing-wasm": "^3.1.9"
   },
   "devDependencies": {

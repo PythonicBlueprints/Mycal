@@ -11,46 +11,67 @@ export interface RawReading {
 export interface LabelReading extends RawReading {
   /** The calories agree with the macros. Good evidence, not proof. */
   verified: boolean
+  /** They agree closely, so another attempt is unlikely to do better. */
+  close: boolean
   /** All four main values were read but contradict each other, so something was misread. */
   contradictory: boolean
 }
 
-const ROWS: Record<Exclude<keyof Nutrients, 'kcal'>, RegExp> = {
-  protein: /pr[o0]t[ea][il1]?n\w*/i,
-  carbs: /\b[c(]?arb[o0]?h?(\w*(\s?dr\w+)?)/i,
-  fat: /(?<!(satur\w*|trans|unsat\w*|mono\w*|poly\w*|milk|acid)[\s-]*(fatty\s*)?)\bfats?\b(?!\s*(ty|acid))|total\s*[fb(]?a?[tlg]{1,2}\b/i,
-  fibre: /fib(re|er)\w*/i,
+type Name = keyof Nutrients | 'other'
+
+/** Names on a label, spelled the ways photos come out: glued together, clipped or slightly misread. */
+const NAMES: [Name, RegExp][] = [
+  ['other', /(satur|trans|mono|poly|unsat|[a-z]ted)[a-z]*?[\s-]*fat\w*|fatty|sug[ao]r|sodium|salt|chol\w*|vitamin|calcium|iron\b|satur\w*|rda/gi],
+  ['kcal', /energ\w?|\bn?e?rgy|calories?|\by?\s*\(kcal\)/gi],
+  ['protein', /p?r[o0]t[ea][il1]?n|\bt?e?in(?=\s*\(g)/gi],
+  ['carbs', /[c(]?arb[a-z]*?hydr[a-z]{0,3}(tes?)?|hydrates?|\bcarbs?\b|[c(]arb\w*/gi],
+  ['fat', /fats?(?!t)|\bt?otal\s*(fa[il1]|[fb]\w?t)\b/gi],
+  ['fibre', /fib(re|er)/gi],
+]
+
+/** Splits a line into "name, then everything up to the next name". */
+function segments(line: string): { name: Name; text: string }[] {
+  const hits: { name: Name; from: number; to: number }[] = []
+  for (const [name, pattern] of NAMES) {
+    for (const m of line.matchAll(pattern)) {
+      const from = m.index, to = from + m[0].length
+      if (!hits.some((h) => from < h.to && to > h.from)) hits.push({ name, from, to })
+    }
+  }
+  hits.sort((x, y) => x.from - y.from)
+  return hits.map((h, i) => ({ name: h.name, text: line.slice(h.to, hits[i + 1]?.from) }))
 }
 
-/** Numbers in a row, without percentages (the %RDA column) or bracketed units. */
+/** Numbers in a segment, without percentages (the %RDA column) or bracketed units. */
 function numbers(text: string): number[] {
   const t = text
-    .replace(/\((k?cal|kj|g|mg|gm|gms|ml|%)[^)]*\)/gi, ' ')
+    .replace(/\((k?cal|kj|g|9|o|mg|gm|gms|ml|%)[^)]*\)/gi, ' ')
     .replace(/(\d)\s*,\s*(\d{1,2})(?!\d)/g, '$1.$2')
     .replace(/(?<=\d),(?=\d{3})/g, '')
-    .replace(/(^|\s)[oO](?=[.,]\d|\s*g\b)/g, '$10')
-  return [...t.matchAll(/(\d+(?:\.\d+)?)\s*(%|mg\b|mcg\b)?/gi)].filter((m) => !m[2]).map((m) =>
+    // "Og" and a lone "O" are zeros.
+    .replace(/(^|[^a-z0-9])[o](?=[.,]\d|\s*g(?![a-z])|\W|$)/gi, '$10')
+  return [...t.matchAll(/(\d+(?:\.\d+)?)\s*(%|mg|mcg)?/gi)].filter((m) => !m[2]).map((m) =>
     // Labels give one decimal, so "19.99" is "19.9g" with the g misread.
     Number(m[1].replace(/(\.\d)9$/, '$1')))
 }
 
-/** Labels printed as a paragraph run on: stop where the next nutrient's name starts. */
-const ownPart = (text: string) => text.match(/^\D*[\d.,\s]*[^a-z]*(?:[a-z]{1,4}\b[^a-z]*)*/i)?.[0] ?? text
-
 /** An energy row may give kJ, kcal or both; returns kcal only. */
-function energies(line: string): number[] {
-  const tagged = [...line.matchAll(/(\d+(?:[.,]\d+)?)\s*k[ce]?al/gi)].map((m) => Number(m[1].replace(',', '.')))
+function energies(text: string): number[] {
+  const tagged = [...text.matchAll(/(\d+(?:[.,]\d+)?)\s*k[ce]?[ao][l1i]/gi)].map((m) => Number(m[1].replace(',', '.')))
   if (tagged.length) return tagged
-  const all = numbers(ownPart(line).replace(/\bper\s*100\s*(g|ml)\w*/gi, ' '))
+  const all = numbers(text.replace(/\bper\s*100\s*(g|ml)\w*/gi, ' '))
   const isKj = (n: number, m: number) => n / m > 4.1 && n / m < 4.28
   const paired = all.filter((n) => all.some((m) => isKj(m, n)))
   if (paired.length) return paired
-  return /kj/i.test(line) && !/cal/i.test(line) ? all.map((n) => n / 4.184) : all
+  return /kj/i.test(text) && !/cal/i.test(text) ? all.map((n) => n / 4.184) : all
 }
 
-const agrees = (kcal: number, protein: number, carbs: number, fat: number) => {
+/** Labels round and count fibre differently, so numbers read as printed get more slack than repaired ones. */
+const agrees = (kcal: number, protein: number, carbs: number, fat: number, strict: boolean) => {
   const expected = 4 * protein + 4 * carbs + 9 * fat
-  return protein + carbs + fat <= 101 && Math.abs(kcal - expected) <= Math.max(3, expected * 0.035)
+  // A stray 0 is easily picked up for a number that was missed.
+  strict ||= kcal > 100 && (!protein || !carbs || !fat)
+  return protein + carbs + fat <= 101 && Math.abs(kcal - expected) <= (strict ? Math.max(3, expected * 0.035) : Math.max(5, expected * 0.07))
 }
 
 /** Finds the nutrition table in text read from a photo of a pack. */
@@ -68,26 +89,33 @@ export function parseLabel(text: string): RawReading {
   const both = heads.find((l) => /100\s*(g|m)/i.test(l) && /serv|portion/i.test(l) && !/rda|%/i.test(l))
   const column = both && both.search(/serv|portion/i) < both.search(/100\s*(g|m)/i) ? 1 : 0
   const perServing = heads.some((l) => /per\s*(serv|portion|pack)/i.test(l) && (/amount/i.test(l) || !/rda|%/i.test(l)))
-  const basis = !has100 && !/\b[1l][0o]{2}\s*[gm]/i.test(text) && perServing ? 'serving' : '100'
+  const perPack = /amount\s*per\s*(pack|serv)/i.test(text)
+  const basis = perPack && !/per\s*[1l][0o]{2}/i.test(text) ? 'serving' : !has100 && !/\b[1l][0o]{2}\s*[gm]/i.test(text) && perServing ? 'serving' : '100'
   const pick = (n: number[]) => n[column] ?? n[0]
 
   const values: Partial<Nutrients> = {}
   for (const line of lines) {
-    if (values.kcal === undefined && /energy|calori|\d\s*kcal/i.test(line)) {
-      const kcal = pick(energies(line.replace(/^.*?(energy|calories?)/i, '')))
+    const parts = segments(line)
+    // Some labels print the calories on a line of their own.
+    if (!parts.length && /\d\s*kcal/i.test(line)) parts.push({ name: 'kcal', text: line })
+    for (const { name, text: part } of parts) {
+      if (name === 'other' || values[name] !== undefined) continue
+      const v = pick(name === 'kcal' ? energies(part) : numbers(part))
+      if (v === undefined) continue
       // "Calories 0" is a slogan on soft drinks as often as it is a reading.
-      if (kcal !== undefined && kcal > 0 && kcal <= 910) values.kcal = kcal
-    }
-    for (const [key, name] of Object.entries(ROWS) as [keyof typeof ROWS, RegExp][]) {
-      if (values[key] !== undefined) continue
-      const m = line.match(name)
-      if (!m) continue
-      const v = pick(numbers(ownPart(line.slice(m.index! + m[0].length))))
-      // Above 100 g only a lost decimal point explains it; combine() may restore it.
-      if (v !== undefined && v < 1000) values[key] = v
+      if (name === 'kcal' ? v > 0 && v <= 910 : v < 1000) values[name] = v
     }
   }
   return { values, basis, servingGrams }
+}
+
+/**
+ * One photo can be matched into rows in several ways, most likely first. A slanted table may
+ * slide every number down a row; the calorie check exposes that.
+ */
+export function chooseRows(texts: string[]): RawReading {
+  const all = texts.map(parseLabel)
+  return all.find((r) => combine([r]).close) ?? all.find((r) => combine([r]).verified) ?? all[0]
 }
 
 /**
@@ -101,7 +129,10 @@ export function combine(readings: RawReading[]): LabelReading {
       const v = r.values[key]
       if (v === undefined) return
       found.push({ value: v, cost: i * 0.1 })
-      if (repair && Number.isInteger(v) && v >= 10) found.push({ value: v / 10, cost: 1 + i * 0.1 })
+      if (!repair || !Number.isInteger(v) || v < 10) return
+      found.push({ value: v / 10, cost: 1 + i * 0.1 })
+      // "7g" misread as "79".
+      if (v % 10 === 9) found.push({ value: (v - 9) / 10, cost: 1 + i * 0.1 })
     })
     return found
   }
@@ -111,18 +142,20 @@ export function combine(readings: RawReading[]): LabelReading {
   const basis = useful.length && useful.every((r) => r.basis === 'serving') ? 'serving' : '100'
   const fibre = readings.map((r) => r.values.fibre).find((v) => v !== undefined && v <= 100)
 
-  let best: { values: Partial<Nutrients>; cost: number } | undefined
+  let best: { values: Partial<Nutrients>; cost: number; close: boolean } | undefined
   for (const k of candidates('kcal', false))
     for (const p of candidates('protein', true))
       for (const c of candidates('carbs', true))
         for (const f of candidates('fat', true)) {
-          const cost = k.cost + p.cost + c.cost + f.cost
-          if ((!best || cost < best.cost) && agrees(k.value, p.value, c.value, f.value)) {
-            best = { cost, values: { kcal: k.value, protein: p.value, carbs: c.value, fat: f.value } }
+          const close = agrees(k.value, p.value, c.value, f.value, true)
+          // A loose match loses to any close one: it may hide one misread number.
+          const cost = k.cost + p.cost + c.cost + f.cost + (close ? 0 : 10)
+          if ((!best || cost < best.cost) && (close || (cost < 11 && agrees(k.value, p.value, c.value, f.value, false)))) {
+            best = { cost, close, values: { kcal: k.value, protein: p.value, carbs: c.value, fat: f.value } }
           }
         }
   const extra = fibre === undefined ? {} : { fibre }
-  if (best) return { values: { ...best.values, ...extra }, basis, servingGrams, verified: true, contradictory: false }
+  if (best) return { values: { ...best.values, ...extra }, basis, servingGrams, verified: true, close: best.close, contradictory: false }
 
   const values: Partial<Nutrients> = extra
   for (const key of ['kcal', 'protein', 'carbs', 'fat'] as const) {
@@ -131,5 +164,5 @@ export function combine(readings: RawReading[]): LabelReading {
   }
   const { kcal, protein, carbs, fat } = values
   const contradictory = [kcal, protein, carbs, fat].every((v) => v !== undefined)
-  return { values, basis, servingGrams, verified: false, contradictory }
+  return { values, basis, servingGrams, verified: false, close: false, contradictory }
 }

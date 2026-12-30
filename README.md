@@ -30,3 +30,7 @@ The diary is stored only in the browser (`localStorage`). It does not sync betwe
 ## Hosting
 
 Every push to `main` tests, builds and publishes the app to GitHub Pages (`.github/workflows/deploy.yml`). This needs **Settings → Pages → Source** set to **GitHub Actions** once.
+
+## Label reader
+
+`src/lib/reader.worker.ts` runs PaddleOCR's PP-OCRv4 mobile models (Apache-2.0) in the browser with ONNX Runtime Web (MIT). The files, about 20 MB, are downloaded on first use only. `onnxruntime-web` is pinned to 1.18.0 because later versions need shared memory that iPhones may refuse.

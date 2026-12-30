@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type PointerEvent } from 'react'
 import type { LabelReading } from '../lib/label'
 import type { Box } from '../lib/ocr'
 
-const START: Box = { x: 0.05, y: 0.05, w: 0.9, h: 0.9 }
+const START: Box = { x: 0, y: 0, w: 1, h: 1 }
 const MAX_SIDE = 3000
 
 function describe(r: LabelReading): string {
@@ -100,7 +100,7 @@ export function LabelPhoto({ onRead }: { onRead: (r: LabelReading) => void }) {
     <div className="label-photo">
       {photo && (
         <>
-          <p>Drag a box around just the nutrition table. Turn the photo until the text is upright.</p>
+          <p>For the best result, drag a box around just the nutrition table. Turn the photo if the text is sideways.</p>
           <div
             className="frame"
             onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); from.current = point(e) }}
@@ -117,7 +117,7 @@ export function LabelPhoto({ onRead }: { onRead: (r: LabelReading) => void }) {
           </div>
         </>
       )}
-      {busy && <p role="status">This can take up to a minute the first time. The photo stays on your phone.</p>}
+      {busy && <p role="status">The first time, this downloads about 20 MB and can take a minute or two. The photo stays on your phone.</p>}
       {message && <p className="note" role="status">{message}</p>}
       <label className="secondary file">
         {photo ? 'Use another photo' : 'Photograph the nutrition table'}

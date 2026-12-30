@@ -34,7 +34,8 @@ export function FoodForm({ draft, note, onSave }: { draft: Draft; note?: string;
 
   const useReading = (r: LabelReading) => {
     setError('')
-    setValues((old) => ({ ...old, ...Object.fromEntries(Object.entries(r.values).map(([k, v]) => [k, show(v)])) }))
+    // Blank out what this photo did not show, so a wrong number from an earlier try cannot linger.
+    setValues((old) => ({ ...old, kcal: '', protein: '', carbs: '', fat: '', ...Object.fromEntries(Object.entries(r.values).map(([k, v]) => [k, show(v)])) }))
     setBasis(r.basis)
     if (r.servingGrams) setGrams(String(r.servingGrams))
   }

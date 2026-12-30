@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import { FOODS } from '../data/foods'
 import { isValidBarcode, parseProduct } from './barcode'
-import { combine, parseLabel } from './label'
+import { chooseRows, combine, parseLabel } from './label'
 import { entryNutrients, shiftDay, suggestGoal } from './nutrition'
 import { searchFoods } from './search'
+import { joinRows } from './textboxes'
 import { emptyData, parseData } from './store'
 
 describe('food table', () => {
@@ -135,5 +136,28 @@ describe('nutrition label', () => {
   it('converts kJ and leaves unread values empty', () => {
     const r = combine([parseLabel('Energy 2100 kJ / 502 kcal\nProtein 7 g')])
     expect(r.values).toEqual({ kcal: 502, protein: 7 })
+  })
+  it('reads words glued to their numbers and O for 0', () => {
+    const glued = combine([parseLabel('PER 100g(% RDA PER SERVE-11.5 g);:ENERGY 507kCal(2.9%)\nPROTEIN7.3g,CARBOHYDRATE61.1g,TOTALSUGARS35.7gADDED SUGARS33.9g(7.8%)TOTALFAT273\n(4.6%),SATURATEDFAT12.7g(6.8%)')])
+    expect(glued).toMatchObject({ verified: true, values: { kcal: 507, protein: 7.3, carbs: 61.1, fat: 27.3 } })
+    const drink = combine([parseLabel('PER100mI:ENERGY:28kcal,TOTALCARBOHYDRATE:7g,OFWHICHSUGARS:7g\nTOTALFAT:Og SATURATEDFAT:0,TRANSFAT:OgPROTEIN:Og')])
+    expect(drink).toMatchObject({ verified: true, values: { kcal: 28, protein: 0, carbs: 7, fat: 0 } })
+  })
+  it('knows when a label counts the whole pack', () => {
+    const r = combine([parseLabel('Nutritional Information. 1 serving per container. Serving size 30 g. Amount per pack* (% RDA): Energy 79 kcal (4%), Total Fat 0.5 g (1%), Carbohydrate 18.4 g, Protein 0.5 g')])
+    expect(r).toMatchObject({ basis: 'serving', servingGrams: 30, verified: true })
+  })
+  it('does not accept a stray zero as protein', () => {
+    const r = combine([parseLabel('PER 100 g\nENERGY(kcal) 448\nPROTEIN (g) 0\nCARBOHYDRATE (g) 78.4\nTOTAL FAT (g) 11.8')])
+    expect(r).toMatchObject({ verified: false, contradictory: true })
+  })
+  it('prefers the row matching whose calories add up', () => {
+    const slid = 'Per 100g\n500 kcal\nEnergy 5g\nProtein 79.2g\nCarbohydrate 37.3g\nTotal Fat 12.2g'
+    const right = 'Per 100g\nEnergy 500 kcal\nProtein 5g\nCarbohydrate 69.2g\nTotal Fat 21.7g'
+    expect(chooseRows([slid, right]).values).toMatchObject({ protein: 5, fat: 21.7 })
+  })
+  it('follows a sloping row', () => {
+    const at = (text: string, x: number, y: number) => ({ text, x, y, w: 60, h: 20, angle: 0.1, tall: false })
+    expect(joinRows([at('7 g', 300, 45), at('Protein', 50, 20), at('Carbs', 50, 50), at('60 g', 300, 75)])).toBe('Protein  7 g\nCarbs  60 g')
   })
 })
