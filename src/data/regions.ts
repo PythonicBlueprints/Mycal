@@ -1,0 +1,20 @@
+/** Dishes kept in foods.txt, mapped to the regions they come from. Each region's other dishes are in indian.txt. */
+export const REGIONAL: Record<string, string[]> = {
+  'Punjabi & Haryanvi': ['Makki ki roti', 'Amritsari aloo kulcha', 'Kulcha', 'Missi roti', 'Bhatura', 'Chole bhature', 'Chole masala', 'Rajma masala', 'Rajma chawal', 'Dal makhani', 'Kadhi pakora', 'Sarson ka saag', 'Paneer butter masala', 'Shahi paneer', 'Paneer tikka', 'Butter chicken', 'Tandoori chicken', 'Chicken tikka', 'Aloo paratha', 'Gobi paratha', 'Paneer paratha', 'Tandoori roti', 'Butter naan', 'Baingan bharta', 'Sweet lassi', 'Lachha paratha', 'Aloo gobi', 'Gajar halwa'],
+  'Kashmiri & Ladakhi': ['Rogan josh'],
+  'Awadhi & Uttar Pradesh': ['Mutton nihari', 'Chicken korma', 'Mutton seekh kebab', 'Puri bhaji', 'Rumali roti', 'Dum aloo', 'Aloo tikki', 'Samosa', 'Kachori', 'Jalebi', 'Malpua', 'Navratan korma'],
+  'Bihari & Jharkhandi': ['Sattu (dry)', 'Malpua', 'Dal chawal'],
+  'Bengali': ['Shukto', 'Prawn malai curry', 'Rasgulla', 'Mishti doi', 'Sandesh', 'Rasmalai', 'Kathi roll (egg)', 'Kathi roll (chicken)'],
+  'Odia': ['Rasgulla', 'Rice kheer'],
+  'Assamese & Northeast': ['Veg momos (steamed)', 'Chicken momos (steamed)'],
+  'Rajasthani': ['Gatte ki sabzi', 'Panchmel dal', 'Bajra roti', 'Moong dal halwa', 'Malpua', 'Mathri'],
+  'Gujarati, Sindhi & Parsi': ['Dhokla', 'Khandvi', 'Handvo', 'Fafda', 'Undhiyu', 'Methi thepla', 'Gujarati dal', 'Gujarati kadhi', 'Khakhra', 'Dabeli', 'Shrikhand', 'Sev tamatar', 'Moong dal khichdi'],
+  'Maharashtrian': ['Vada pav', 'Pav bhaji', 'Misal pav', 'Poha', 'Puran poli', 'Modak', 'Sabudana khichdi', 'Batata vada', 'Usal', 'Veg kolhapuri', 'Shrikhand', 'Peanut chikki', 'Veg sandwich (Bombay)', 'Bhel puri', 'Sev puri'],
+  'Goan': ['Goan fish curry', 'Pav'],
+  'Madhya Pradesh & Chhattisgarh': ['Poha', 'Jalebi', 'Sabudana khichdi', 'Bhutta (roasted corn)'],
+  'Karnataka & Mangalorean': ['Bisi bele bath', 'Mysore masala dosa', 'Ragi mudde', 'Neer dosa', 'Set dosa', 'Mysore pak', 'Rava idli', 'Medu vada', 'Filter coffee', 'Upma', 'Jowar roti', 'Tamarind rice', 'Lemon rice'],
+  'Telangana & Hyderabadi': ['Haleem', 'Chicken biryani', 'Mutton biryani', 'Jowar roti', 'Mutton keema'],
+  'Andhra': ['Pesarattu', 'Tamarind rice', 'Mango pickle', 'Medu vada', 'Curd rice'],
+  'Tamil': ['Idli', 'Plain dosa', 'Masala dosa', 'Ghee roast dosa', 'Uttapam', 'Ven pongal', 'Sambar', 'Rasam', 'Medu vada', 'Masala vada', 'Adai', 'Curd rice', 'Lemon rice', 'Tamarind rice', 'Chicken chettinad', 'Chicken 65', 'Idiyappam', 'Murukku', 'Beans poriyal', 'Filter coffee', 'Coconut chutney', 'Dahi vada', 'Rava dosa', 'Vermicelli upma'],
+  'Kerala': ['Appam', 'Puttu', 'Idiyappam', 'Malabar parotta', 'Avial', 'Banana chips', 'Prawn malai curry', 'Beans poriyal', 'Coconut chutney', 'Masala dosa', 'Fish curry'],
+}

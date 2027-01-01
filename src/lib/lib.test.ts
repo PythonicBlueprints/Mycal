@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { CUISINES, FOODS, KINDS } from '../data/foods'
+import { CUISINES, FOODS, KINDS, REGIONS, inGroup } from '../data/foods'
+import { REGIONAL } from '../data/regions'
 import { isValidBarcode, parseProduct } from './barcode'
 import { chooseRows, combine, parseLabel } from './label'
 import { entryNutrients, shiftDay, suggestGoal } from './nutrition'
@@ -20,7 +21,7 @@ describe('food table', () => {
 
   it('has calories that agree with the macros', () => {
     const alcohol = /beer|whisky|wine/i
-    const off = FOODS.filter((f) => !f.usda && !alcohol.test(f.name)).filter((f) => {
+    const off = FOODS.filter((f) => !f.basis && !alcohol.test(f.name)).filter((f) => {
       const { kcal, protein, carbs, fat } = f.per100
       const calc = 4 * protein + 4 * carbs + 9 * fat
       return Math.abs(calc - kcal) > Math.max(6, kcal * 0.06)
@@ -28,11 +29,11 @@ describe('food table', () => {
     expect(off.map((f) => `${f.name}: ${f.per100.kcal} vs ${4 * f.per100.protein + 4 * f.per100.carbs + 9 * f.per100.fat}`)).toEqual([])
   })
 
-  it('has plausible USDA rows', () => {
+  it('has plausible USDA and recipe rows', () => {
     // USDA uses food-specific energy factors, and alcohol adds calories no macro shows.
     // Sour fruit, dried tomato and tater tots use lower carb factors too.
     const own = /wine|cider|seltzer|mimosa|sangria|vinegar|lemon|lime|sun-dried|potato tots/i
-    const off = FOODS.filter((f) => f.usda && !own.test(f.name)).filter((f) => {
+    const off = FOODS.filter((f) => f.basis && !own.test(f.name)).filter((f) => {
       const { kcal, protein, carbs, fat } = f.per100
       return Math.abs(4 * protein + 4 * carbs + 9 * fat - kcal) > Math.max(15, kcal * 0.15)
     })
@@ -48,6 +49,10 @@ describe('food table', () => {
   it('puts every food in a group and every cuisine on the cuisine row', () => {
     expect(CUISINES).toHaveLength(21)
     expect(KINDS[0]).toBe('Breads')
+    expect(REGIONS).toHaveLength(18)
+    for (const r of REGIONS) expect(FOODS.filter((f) => inGroup(f, r)).length, r).toBeGreaterThan(15)
+    const names = new Set(FOODS.map((f) => f.name))
+    expect(Object.values(REGIONAL).flat().filter((n) => !names.has(n))).toEqual([])
     for (const c of CUISINES) expect(FOODS.filter((f) => f.group === c).length, c).toBeGreaterThan(3)
   })
 })
@@ -92,7 +97,22 @@ describe('search', () => {
     ['injera', 'Injera'],
     ['croissant', 'Croissant'],
     ['brie', 'Brie cheese'],
+    ['litti', 'Litti chokha'],
+    ['daal baati', 'Dal baati churma'],
+    ['machher jhol', 'Macher jhol'],
+    ['laal mas', 'Laal maas'],
+    ['dhansak', 'Dhansak (mutton)'],
+    ['vindaloo', 'Pork vindaloo'],
+    ['chhena poda', 'Chhena poda'],
+    ['thukpa', 'Thukpa (chicken)'],
+    ['gongura', 'Gongura pachadi'],
+    ['siddu', 'Siddu'],
+    ['hyderabadi biryani', 'Hyderabadi chicken dum biryani'],
+    ['samosa', 'Samosa'],
+    ['paratha', 'Paratha (plain)'],
+    ['jalebi', 'Jalebi'],
   ])('%s finds %s', (q, name) => expect(top(q, 5)).toContain(name))
+  it('puts the everyday roti first', () => expect(top('roti', 1)[0]).toMatch(/^Roti (with|\()/))
   it('returns nothing for nonsense', () => expect(top('xqzvkk')).toEqual([]))
 })
 

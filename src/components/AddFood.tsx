@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { CUISINES, FOODS, KINDS } from '../data/foods'
+import { CUISINES, FOODS, KINDS, REGIONS, inGroup } from '../data/foods'
 import { lookupBarcode } from '../lib/barcode'
 import { entryNutrients, fmt } from '../lib/nutrition'
 import { searchFoods } from '../lib/search'
@@ -46,13 +46,15 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
     return [...seen.values()].filter((f) => !data.vegOnly || f.diet === 'veg' || f.diet === 'unknown')
   }, [data.entries, data.vegOnly, all])
 
+  const typed = query.trim().toLowerCase()
+  const named = typed.length < 3 ? [] : [...REGIONS, ...CUISINES].filter((g) => g.toLowerCase().split(/ & |, | /).some((w) => w.startsWith(typed)))
   const results = query.trim()
     ? [
         ...searchFoods(all, query),
-        // Typing a cuisine ("korean") lists its dishes.
-        ...all.filter((f) => CUISINES.includes(f.group) && f.group.toLowerCase().startsWith(query.trim().toLowerCase()) && query.trim().length > 3),
+        // Typing a cuisine or region ("korean", "kerala") lists its dishes.
+        ...named.flatMap((g) => all.filter((f) => inGroup(f, g))),
       ].filter((f, i, list) => list.indexOf(f) === i)
-    : group === 'My foods' ? data.foods : all.filter((f) => f.group === group)
+    : group === 'My foods' ? data.foods : all.filter((f) => inGroup(f, group))
 
   const lookup = async (code: string) => {
     const known = data.foods.find((f) => f.barcode === code)
@@ -145,6 +147,7 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
           {!query.trim() && (
             [
               ['Kinds of food', data.foods.length ? ['My foods', ...KINDS] : KINDS] as const,
+              ['Indian regions', REGIONS] as const,
               ['World cuisines', CUISINES] as const,
             ].map(([title, names]) => (
               <div key={title} role="group" aria-label={title}>
@@ -201,8 +204,9 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
             }}
           />
           <p className="source">
-            {view.food.source === 'builtin' && view.food.usda && <>Average values from the US Department of Agriculture’s <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noreferrer">FoodData Central</a>. Your own recipe may differ.</>}
-            {view.food.source === 'builtin' && !view.food.usda && 'Estimate for a typical recipe. Home and restaurant cooking vary, mostly in oil and ghee.'}
+            {view.food.source === 'builtin' && view.food.basis === 'usda' && <>Average values from the US Department of Agriculture’s <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noreferrer">FoodData Central</a>. Your own recipe may differ.</>}
+            {view.food.basis === 'recipe' && 'Calculated from a typical recipe, using US Department of Agriculture values for each ingredient. Home and restaurant cooking vary, mostly in oil and ghee.'}
+            {view.food.source === 'builtin' && !view.food.basis && 'Estimate for a typical recipe. Home and restaurant cooking vary, mostly in oil and ghee.'}
             {view.food.source === 'off' && <>Product data from <a href={`https://world.openfoodfacts.org/product/${view.food.barcode}`} target="_blank" rel="noreferrer">Open Food Facts</a>, added by volunteers. Check it against the pack.</>}
           </p>
         </>

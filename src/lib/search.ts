@@ -93,8 +93,10 @@ export function searchFoods(foods: Food[], query: string, limit = 40): Food[] {
       // "dahi" means curd itself before it means dahi vada.
       if (ix.aliases.includes(q)) score += 10
       if (food.source !== 'builtin') score += 1
+      // Everyday dishes win ties: "roti" is phulka before it is roti canai.
+      if (food.regions) score += 0.5
       // The long tail of USDA foods, which have no aliases, must not bury common dishes.
-      if (food.usda && !food.aliases.length) score -= 6
+      if (food.basis === 'usda' && !food.aliases.length) score -= 6
       scored.push({ food, score: score - ix.name.length / 100 })
     }
     return scored.sort((a, b) => b.score - a.score).slice(0, limit).map((s) => s.food)
