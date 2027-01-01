@@ -7,7 +7,7 @@ const MAX_SIDE = 3000
 
 function describe(r: LabelReading): string {
   const found = (['kcal', 'protein', 'carbs', 'fat'] as const).filter((k) => r.values[k] !== undefined).length
-  if (!found) return 'No numbers could be read. Try a closer, straighter photo without glare, with the box tight around the table.'
+  if (!found) return 'No numbers could be read. Try a closer, straighter photo without glare, with the table filling most of it.'
   if (r.verified) return 'Numbers filled in below, and the calories add up. Compare each one with the photo before saving.'
   if (r.contradictory) return 'Numbers filled in below, but the calories do not match the protein, carbs and fat. At least one was misread, so check them all against the photo.'
   return `Read ${found} of the 4 main numbers. Check those against the photo and fill in the rest.`
@@ -100,7 +100,7 @@ export function LabelPhoto({ onRead }: { onRead: (r: LabelReading) => void }) {
     <div className="label-photo">
       {photo && (
         <>
-          <p>For the best result, drag a box around just the nutrition table. Turn the photo if the text is sideways.</p>
+          <p>The app finds the nutrition table by itself. If numbers come out wrong, drag a box around just the table and read it again.</p>
           <div
             className="frame"
             onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); from.current = point(e) }}

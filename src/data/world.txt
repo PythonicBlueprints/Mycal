@@ -1,0 +1,376 @@
+# World dishes: hand-written estimates for typical recipes; same columns as foods.txt, per 100 g as eaten
+## Chinese
+Mapo tofu | mabo tofu, sichuan tofu | Chinese | n | 129 8 4 9 1 | bowl=220
+Mapo tofu (vegetarian) | mabo tofu | Chinese | v | 119 7.3 4.5 8 1.3 | bowl=220
+Chow mein (chicken) | chowmein | Chinese | n | 153 7.8 18 5.5 1.5 | plate=300
+Chow mein (veg) | chowmein | Chinese | v | 141 4 20 5 2 | plate=300
+Dim sum, shrimp (har gow) | dumpling | Chinese | n | 150 7.5 21 4 0.9 | piece=25; 4 pieces=100
+Dim sum, pork (siu mai) | shumai, dumpling | Chinese | n | 206 10.5 15 11.5 0.9 | piece=25; 4 pieces=100
+Dim sum, vegetable | veg dumpling, veg dimsum | Chinese | v | 144 4 24 3.5 1.8 | piece=25; 6 pieces=150
+Pan-fried dumplings (jiaozi) | potsticker, gyoza | Chinese | n | 211 8.5 24 9 1.4 | piece=22; 6 pieces=132
+Soup dumplings (xiao long bao) | xlb | Chinese | n | 201 9 21 9 0.9 | piece=28; 6 pieces=168
+Peking duck with pancakes | beijing duck | Chinese | n | 291 15 15 19 0.9 | 2 rolls=140
+Char siu (barbecue pork) |  | Chinese | n | 235 22 12 11 0.3 | serving=100
+Chicken congee | rice porridge, jook | Chinese | n | 64 4 9 1.3 0.1 | bowl=350
+Dan dan noodles | sichuan noodles | Chinese | n | 218 8 23 10.5 1.6 | bowl=350
+Chilli chicken (Sichuan, dry) | laziji | Chinese | n | 243 17 10 15 1.5 | plate=200
+Scallion pancake | cong you bing | Chinese | v | 310 6 40 14 1.8 | piece=100
+Stir-fried bok choy | pak choi | Chinese | v | 54 1.6 3 4 1.1 | serving=150
+Beef hotpot | hot pot, steamboat | Chinese | n | 111 8 4 7 0.9 | bowl=400
+Mooncake | moon cake | Chinese | e | 410 7 55 18 2.2 | cake=100; quarter=25
+## Japanese
+Salmon sashimi |  | Japanese | n | 199 20.5 0 13 0 | 5 slices=100
+Salmon teriyaki |  | Japanese | n | 200 18.5 8 10.5 0.1 | fillet=150
+Shrimp tempura | prawn tempura | Japanese | n | 237 10 20 13 0.9 | piece=30; 5 pieces=150
+Chicken katsu | cutlet, tonkatsu | Japanese | n | 245 18 14 13 0.9 | serving=150
+Pork tonkatsu | katsu, cutlet | Japanese | n | 286 17 14 18 0.9 | serving=150
+Katsu curry with rice |  | Japanese | n | 177 7.5 21 7 1.2 | plate=500
+Gyudon (beef rice bowl) | donburi | Japanese | n | 164 7.5 20 6 0.6 | bowl=450
+Oyakodon (chicken and egg rice bowl) | donburi | Japanese | n | 138 8.5 18 3.5 0.4 | bowl=450
+Udon soup | noodle soup | Japanese | n | 73 3 13.5 0.8 0.7 | bowl=500
+Yaki udon | fried udon | Japanese | n | 158 7 20 5.5 1.5 | plate=300
+Soba noodles (cold) | zaru soba, buckwheat | Japanese | v | 111 5 22 0.3 1.8 | serving=200
+Yakisoba |  | Japanese | n | 160 6.5 20 6 1.6 | plate=300
+Yakitori (chicken skewer) |  | Japanese | n | 185 20 6 9 0.1 | skewer=45
+Okonomiyaki | japanese pancake | Japanese | n | 179 7.5 17 9 1.5 | pancake=300
+Takoyaki | octopus balls | Japanese | n | 184 7 21 8 1 | piece=25; 6 pieces=150
+Onigiri (salmon) | rice ball | Japanese | n | 162 5 32 1.6 0.6 | piece=110
+Mochi with red bean | daifuku | Japanese | v | 228 3.8 52 0.5 1.8 | piece=50
+Tamagoyaki | japanese omelette | Japanese | e | 152 10.5 6 9.5 0 | slice=30; serving=90
+Chawanmushi | egg custard | Japanese | n | 64 6 2 3.5 0.1 | cup=160
+Matcha latte (sweetened) | green tea latte | Japanese | v | 67 2.9 10 1.7 0.2 | cup=300
+## Korean
+Bibimbap (beef and egg) |  | Korean | n | 139 6.5 17 5 1.6 | bowl=500
+Bibimbap (tofu) |  | Korean | v | 131 4.8 18.5 4.2 2 | bowl=500
+Kimchi jjigae | kimchi stew | Korean | n | 70 5 3.5 4 1 | bowl=400
+Kimchi fried rice | bokkeumbap | Korean | e | 166 5 23 6 1.1 | plate=350
+Bulgogi (beef) |  | Korean | n | 198 17 9 10.5 0.5 | serving=150
+Korean fried chicken | yangnyeom | Korean | n | 279 16 20 15 0.6 | piece=70; serving=250
+Galbi (grilled short ribs) | kalbi | Korean | n | 280 17 8 20 0.2 | serving=180
+Japchae | glass noodles | Korean | n | 150 4 21 5.5 1.3 | plate=250
+Kimbap | gimbap | Korean | n | 166 5.2 25 5 1.2 | piece=27; roll=230
+Sundubu jjigae | soft tofu stew | Korean | n | 67 5.3 2.5 4 0.6 | bowl=400
+Samgyetang | ginseng chicken soup | Korean | n | 88 8.5 4.5 4 0.3 | bowl=700
+Korean cold noodles (naengmyeon) |  | Korean | n | 82 3.6 15 0.9 0.8 | bowl=600
+Pajeon (seafood scallion pancake) | korean pancake | Korean | n | 188 7 21 8.5 1.4 | quarter=90
+Korean corn dog |  | Korean | n | 280 8.5 30 14 1.2 | piece=130
+Hotteok | sweet pancake | Korean | v | 294 5 46 10 1.5 | piece=90
+## Southeast Asian
+Thai red curry (chicken) | gaeng daeng | Southeast Asian | n | 132 7.8 5 9 1 | bowl=250
+Massaman curry (beef) |  | Southeast Asian | n | 172 8 9 11.5 1.4 | bowl=250
+Panang curry (chicken) |  | Southeast Asian | n | 166 9.5 6 11.5 1 | bowl=250
+Tom yum soup (shrimp) | tom yam, goong | Southeast Asian | n | 39 4.2 2.8 1.2 0.4 | bowl=300
+Tom kha gai | coconut chicken soup | Southeast Asian | n | 92 5 3.5 6.5 0.4 | bowl=300
+Som tam (papaya salad) | green papaya | Southeast Asian | n | 76 2.5 11 2.5 2 | plate=200
+Thai basil chicken | pad krapow, kra pao | Southeast Asian | n | 156 15 5 8.5 0.9 | serving=180
+Pad see ew (chicken) |  | Southeast Asian | n | 166 8 20 6 1.1 | plate=350
+Drunken noodles | pad kee mao | Southeast Asian | n | 164 7.5 20 6 1.3 | plate=350
+Thai fried rice (chicken) | khao pad | Southeast Asian | n | 176 7.5 24 5.5 0.8 | plate=350
+Chicken satay with peanut sauce | sate | Southeast Asian | n | 213 17 7 13 1.2 | skewer=40; 5 skewers=200
+Mango sticky rice | khao niao mamuang | Southeast Asian | v | 212 2.5 37 6 1.3 | serving=200
+Thai fish cakes | tod mun pla | Southeast Asian | n | 182 13 10 10 0.7 | piece=35
+Pho (chicken) | pho ga | Southeast Asian | n | 63 4.8 8.5 1.1 0.3 | bowl=650
+Banh mi (pork) | vietnamese sandwich | Southeast Asian | n | 231 10.5 27 9 1.7 | sandwich=230
+Fresh spring roll (shrimp) | summer roll, goi cuon, rice paper | Southeast Asian | n | 97 5.5 17 0.8 1 | roll=75
+Vietnamese fried spring roll | cha gio, nem ran | Southeast Asian | n | 244 8.5 21 14 1.4 | roll=40
+Bun cha |  | Southeast Asian | n | 144 7.5 15 6 1 | bowl=450
+Bun bo hue |  | Southeast Asian | n | 80 5.2 8.5 2.8 0.4 | bowl=650
+Banh xeo | vietnamese crepe | Southeast Asian | n | 193 6.5 17 11 1.2 | crepe=200
+Vietnamese iced coffee | ca phe sua da | Southeast Asian | v | 71 1.6 12 1.8 0 | glass=200
+Nasi goreng | indonesian fried rice | Southeast Asian | n | 182 7 24 6.5 1 | plate=350
+Mee goreng | mie goreng, fried noodles | Southeast Asian | n | 183 7 23 7 1.5 | plate=350
+Nasi lemak | malaysian coconut rice | Southeast Asian | n | 208 6.5 23 10 1.3 | plate=350
+Nasi padang rice with rendang |  | Southeast Asian | n | 192 9 20 8.5 1.2 | plate=400
+Beef rendang |  | Southeast Asian | n | 253 18 7 17 2 | serving=150
+Gado gado | indonesian salad | Southeast Asian | e | 142 6.5 10 8.5 2.5 | plate=300
+Laksa (curry) | singapore laksa | Southeast Asian | n | 116 5 9.5 6.5 0.7 | bowl=600
+Hainanese chicken rice |  | Southeast Asian | n | 178 10 20 6.5 0.4 | plate=400
+Char kway teow |  | Southeast Asian | n | 198 7 21 9.5 1.1 | plate=350
+Roti canai | roti prata, malaysian paratha | Southeast Asian | v | 325 7 45 13 1.7 | piece=95
+Singapore chilli crab |  | Southeast Asian | n | 105 9 6 5 0.5 | serving=250
+Bak kut teh | pork rib soup | Southeast Asian | n | 88 7 1.5 6 0.2 | bowl=450
+Nasi kandar curry chicken |  | Southeast Asian | n | 153 13 5 9 1 | serving=180
+Tempeh (fried) |  | Southeast Asian | v | 287 18 11 19 5 | serving=80
+Soto ayam | indonesian chicken soup | Southeast Asian | n | 67 5.5 5 2.8 0.5 | bowl=400
+Cendol | chendol | Southeast Asian | v | 130 1.2 20 5 0.6 | bowl=300
+Chicken adobo | filipino | Southeast Asian | n | 181 17 3.5 11 0.2 | serving=180
+Pork adobo | filipino | Southeast Asian | n | 252 15 3 20 0.2 | serving=180
+Pancit | filipino noodles, bihon | Southeast Asian | n | 144 6 20 4.5 1.2 | plate=300
+Lumpia | filipino spring roll | Southeast Asian | n | 260 9 20 16 1.2 | piece=30
+Sinigang (pork) | filipino sour soup | Southeast Asian | n | 74 5 3.5 4.5 0.7 | bowl=400
+Kare kare | filipino peanut stew | Southeast Asian | n | 146 9 5 10 1.3 | bowl=300
+Lechon kawali | crispy pork belly | Southeast Asian | n | 430 21 1 38 0 | serving=120
+Halo-halo | filipino dessert | Southeast Asian | n | 126 2.2 24 2.4 1 | glass=350
+Mohinga | burmese fish noodle soup | Southeast Asian | n | 77 4.5 9.5 2.3 0.7 | bowl=500
+Burmese tea leaf salad | lahpet thoke | Southeast Asian | v | 196 6.5 11 14 4 | plate=180
+Khao suey | khow suey, burmese coconut noodles | Southeast Asian | n | 137 6.5 12 7 1 | bowl=450
+Khao suey (veg) | khow suey | Southeast Asian | v | 122 3 13 6.5 1.4 | bowl=450
+Fish amok | cambodian curry | Southeast Asian | n | 141 11 4 9 0.8 | bowl=220
+Larb (chicken) | laap, lao salad | Southeast Asian | n | 136 16 4.5 6 0.9 | serving=180
+Sticky rice | glutinous rice | Southeast Asian | v | 127 3 28 0.3 0.8 | serving=150
+## South Asian
+Thukpa (chicken) | tibetan noodle soup | South Asian | n | 74 5 9.5 1.8 0.7 | bowl=450
+Nepali dal bhat | thali | South Asian | v | 119 3.8 22 1.8 2 | plate=500
+Sel roti | nepali rice doughnut | South Asian | v | 377 4 52 17 0.9 | piece=50
+Gundruk soup |  | South Asian | v | 37 1.8 4 1.5 1.3 | bowl=250
+Nihari |  | South Asian | n | 163 12 4 11 0.5 | bowl=300
+Chapli kebab |  | South Asian | n | 258 17 7 18 1.2 | kebab=100
+Chicken karahi | kadai | South Asian | n | 162 14 4 10 0.9 | serving=200
+Kabuli pulao | afghan rice, qabili | South Asian | n | 187 7 24 7 1.3 | plate=350
+Mantu | afghan dumpling, manti | South Asian | n | 184 9 20 7.5 1.2 | piece=35; 6 pieces=210
+Bolani | afghan stuffed bread | South Asian | v | 244 5.5 33 10 2.3 | piece=150
+Kottu roti (chicken) | sri lankan, kothu | South Asian | n | 197 9 20 9 1.6 | plate=350
+Hoppers (appa) | appam, sri lankan | South Asian | v | 191 3.6 33 5 1 | hopper=50
+String hoppers | idiyappam | South Asian | v | 160 3 36 0.4 1 | piece=25; 5 pieces=125
+Pol sambol | coconut sambol | South Asian | n | 253 3.8 10 22 6 | tablespoon=15
+Sri Lankan fish ambul thiyal | sour fish curry | South Asian | n | 136 22 3 4 1 | piece=80
+Lamprais |  | South Asian | n | 202 8 21 9.5 1.5 | packet=400
+Bangladeshi kacchi biryani | mutton | South Asian | n | 202 9 20 9.5 0.9 | plate=400
+Shorshe ilish | hilsa mustard curry | South Asian | n | 241 15 2.5 19 0.8 | piece=120
+Panta bhat | fermented rice | South Asian | v | 68 1.5 15 0.2 0.3 | bowl=300
+Ema datshi | bhutanese chilli cheese | South Asian | v | 150 6.5 5 11.5 1 | bowl=200
+Maldivian mas huni | tuna coconut | South Asian | n | 210 15 6 14 3.3 | serving=100
+## Middle Eastern
+Baba ganoush | moutabal, aubergine dip | Middle Eastern | v | 150 2.5 8 12 3.2 | tablespoon=15; bowl=100
+Fattoush |  | Middle Eastern | v | 119 1.9 11 7.5 1.9 | bowl=200
+Labneh |  | Middle Eastern | v | 145 6.5 5 11 0 | tablespoon=20
+Shakshuka | eggs in tomato | Middle Eastern | e | 109 6 5.5 7 1.4 | serving=250
+Lamb shawarma wrap | doner | Middle Eastern | n | 236 12 19 12.5 1.3 | wrap=250
+Doner kebab | gyro, kebab | Middle Eastern | n | 221 12.5 18 11 1.4 | kebab=350
+Beef kofta kebab | kafta | Middle Eastern | n | 246 17 4 18 0.6 | skewer=80
+Shish taouk | chicken skewer | Middle Eastern | n | 169 24 2.5 7 0.3 | skewer=80
+Kibbeh (fried) | kubbeh | Middle Eastern | n | 263 12 20 15 2.8 | piece=60
+Mujaddara | lentils and rice | Middle Eastern | v | 162 5.3 24 5 3.8 | plate=250
+Koshari | kushari, egyptian | Middle Eastern | v | 162 5 27 3.8 2.8 | plate=400
+Ful medames | fava beans | Middle Eastern | v | 125 6 14 5 4.5 | bowl=200
+Molokhia | jute leaf stew | Middle Eastern | n | 74 5.5 4 4 1.5 | bowl=250
+Mansaf | jordanian lamb | Middle Eastern | n | 199 10 15 11 0.4 | plate=450
+Maqluba | upside down rice | Middle Eastern | n | 171 8 19 7 1.3 | plate=400
+Kabsa (chicken) | machboos, saudi rice | Middle Eastern | n | 170 9 20 6 0.9 | plate=450
+Mandi (lamb) | yemeni rice | Middle Eastern | n | 199 9.5 20 9 0.6 | plate=450
+Chelo kebab | persian kebab and rice | Middle Eastern | n | 188 10 19 8 0.4 | plate=450
+Ghormeh sabzi | persian herb stew | Middle Eastern | n | 134 8 6.5 8.5 2.3 | bowl=300
+Fesenjan | pomegranate walnut stew | Middle Eastern | n | 246 11 10 18 1.9 | bowl=250
+Tahdig | persian crispy rice | Middle Eastern | v | 275 4 40 11 0.7 | serving=100
+Manakish zaatar | manoushe | Middle Eastern | v | 333 7.5 42 15 3.2 | piece=130
+Lahmacun | turkish pizza | Middle Eastern | n | 232 10 30 8 2 | piece=130
+Pide with cheese | turkish | Middle Eastern | v | 290 11.5 34 12 1.7 | half=200
+Borek (cheese) | burek | Middle Eastern | e | 314 9 29 18 1.2 | slice=120
+Menemen | turkish eggs | Middle Eastern | e | 114 6 4.5 8 1.1 | serving=200
+Iskender kebab |  | Middle Eastern | n | 209 12 11 13 0.9 | plate=400
+Kunafa | knafeh, kanafeh | Middle Eastern | v | 360 7.5 42 18 1 | piece=120
+Umm ali | egyptian pudding | Middle Eastern | v | 247 5.5 27 13 1 | bowl=200
+Halva (tahini) | halwa, sesame | Middle Eastern | v | 518 12 50 30 4.5 | piece=30
+Turkish delight | lokum | Middle Eastern | v | 356 0.3 88 0.3 0.2 | piece=15
+Ayran | salted yogurt drink, chaas | Middle Eastern | v | 31 1.7 2.5 1.6 0 | glass=250
+## African
+Jollof rice | west african | African | v | 165 3 27 5 1.3 | plate=300
+Jollof rice with chicken | nigerian, ghanaian | African | n | 172 8.5 21 6 1 | plate=400
+Pounded yam | iyan | African | v | 120 1.5 28 0.2 3.5 | ball=250
+Egusi soup | melon seed | African | n | 213 10.5 4.5 17 1.8 | bowl=250
+Groundnut soup | peanut stew, maafe | African | n | 172 9 7 12 1.8 | bowl=300
+Okra soup (Nigerian) |  | African | n | 109 7 4.5 7 1.8 | bowl=300
+Suya | nigerian beef skewer | African | n | 258 27 6 14 1.6 | skewer=60
+Moi moi | steamed bean pudding | African | n | 146 9 14 6 3.5 | piece=150
+Akara | bean fritters, accara | African | v | 247 9 19 15 5 | piece=35
+Banku | kenkey | African | v | 122 2.2 27 0.6 1.6 | ball=250
+Waakye | rice and beans | African | v | 139 5.3 27 1.1 3.5 | plate=300
+Kelewele | spiced fried plantain | African | v | 240 1.3 34 11 2.5 | serving=150
+Fried plantain | dodo | African | v | 230 1.3 36 9 2.6 | serving=120
+Doro wat | ethiopian chicken stew | African | n | 158 12 6 9.5 1.3 | serving=220
+Misir wat | ethiopian lentils | African | v | 136 6.5 15 5.5 4.5 | serving=180
+Shiro wat | ethiopian chickpea stew | African | v | 128 5.5 13 6 3.4 | serving=180
+Kitfo | ethiopian beef | African | n | 262 19 1.5 20 0.4 | serving=150
+Tibs | ethiopian saute meat | African | n | 205 18 4 13 0.8 | serving=180
+Ugali | nsima, sadza, posho | African | v | 128 2.8 27 1 2 | serving=250
+Sukuma wiki | kenyan greens | African | v | 70 2.5 6 4 2.6 | serving=150
+Nyama choma | grilled goat | African | n | 203 26 0 11 0 | serving=180
+Githeri | maize and beans | African | v | 131 6.3 22 2 5.8 | bowl=300
+Kenyan pilau | pilau | African | n | 176 7.5 23 6 1 | plate=350
+Chapati (East African) |  | African | v | 326 7.5 47 12 2.5 | piece=90
+Mandazi | east african doughnut | African | v | 349 6.5 47 15 1.6 | piece=50
+Bunny chow (bean) | durban curry bread | African | v | 174 6.5 28 4 3.6 | quarter loaf=350
+Bunny chow (mutton) | durban curry bread | African | n | 193 9.5 23 7 2 | quarter loaf=380
+Bobotie | south african | African | n | 183 12 9 11 0.9 | serving=220
+Boerewors | south african sausage | African | n | 302 15 2 26 0.2 | piece=100
+Biltong | dried beef | African | n | 317 55 4 9 0.4 | serving=30
+Pap | maize porridge | African | v | 98 2.1 21 0.6 1.3 | serving=200
+Chakalaka | south african relish | African | v | 81 2.5 11 3 2.8 | serving=120
+Peri-peri chicken | piri piri, nandos | African | n | 205 25 1.5 11 0.4 | quarter=180
+Malva pudding |  | African | e | 301 4 42 13 0.5 | serving=120
+Chicken tagine | moroccan, tajine | African | n | 139 11 8 7 1.6 | serving=300
+Lamb tagine with prunes | moroccan, tajine | African | n | 182 11 13 9.5 1.8 | serving=300
+Couscous with vegetables and lamb | moroccan | African | n | 133 7 15 5 1.9 | plate=400
+Harira | moroccan soup | African | n | 72 4 9.5 2 1.9 | bowl=300
+Pastilla | bastilla, moroccan pie | African | n | 296 14 24 16 1.5 | slice=180
+Brik | tunisian fried pastry | African | n | 269 10 19 17 0.8 | piece=100
+Thieboudienne | senegalese fish rice | African | n | 160 7.5 19 6 1.3 | plate=450
+Yassa chicken | senegalese | African | n | 153 12 6 9 1 | serving=250
+Ndole | cameroon | African | n | 184 9.5 5 14 2.5 | serving=250
+Romazava | madagascar stew | African | n | 80 7.5 2.5 4.5 1 | bowl=300
+Mauritian dholl puri |  | African | v | 270 7.5 42 8 4.2 | pair=150
+## Italian
+Spaghetti carbonara |  | Italian | n | 250 10.5 25 12 1.3 | plate=300
+Spaghetti aglio e olio | garlic oil pasta | Italian | v | 235 5 29 11 1.8 | plate=250
+Pesto pasta |  | Italian | v | 256 6.5 27 13.5 1.9 | plate=280
+Penne arrabbiata | red sauce pasta | Italian | v | 150 4.5 24 4 1.9 | plate=300
+Gnocchi with tomato sauce |  | Italian | e | 141 3.5 25 3 1.9 | plate=300
+Mushroom risotto |  | Italian | v | 149 3.8 20 6 0.8 | plate=300
+Seafood risotto |  | Italian | n | 143 6.5 18 5 0.5 | plate=300
+Vegetable lasagne | lasagna | Italian | v | 145 6.5 14 7 1.7 | piece=300
+Caprese salad |  | Italian | v | 179 10 3.3 14 0.8 | plate=200
+Pepperoni pizza |  | Italian | n | 289 12 31 13 2 | slice (medium)=95; slice (large)=125
+Osso buco |  | Italian | n | 156 16 4 8.5 0.7 | serving=300
+Arancini | rice balls | Italian | n | 237 7.5 27 11 1.1 | piece=110
+Polenta |  | Italian | v | 79 2 15 1.2 0.9 | serving=200
+Panna cotta |  | Italian | n | 273 2.8 16 22 0 | serving=120
+Cannoli |  | Italian | e | 326 7 34 18 0.9 | piece=85
+## French
+Quiche Lorraine |  | French | n | 295 9.5 17 21 0.8 | slice=150
+Coq au vin |  | French | n | 140 13 4 8 0.6 | serving=300
+Beef bourguignon | boeuf | French | n | 131 12 5 7 0.8 | serving=300
+Croque monsieur |  | French | n | 280 14 20 16 1 | sandwich=170
+Crepe with chocolate spread | nutella crepe | French | e | 329 6.3 41 15.5 2 | crepe=100
+Salade nicoise |  | French | n | 122 7.5 5 8 1.6 | plate=350
+Cassoulet |  | French | n | 158 9.5 11 8.5 3.3 | serving=350
+Duck confit |  | French | n | 321 24 0 25 0 | leg=170
+Creme brulee |  | French | e | 330 4 20 26 0 | ramekin=120
+Chocolate eclair |  | French | e | 276 6 27 16 0.8 | piece=85
+Macaron |  | French | e | 440 7 58 20 2.3 | piece=18
+Chocolate mousse |  | French | e | 316 5.5 24 22 2.4 | serving=100
+## British & Irish
+Fish and chips |  | British & Irish | n | 224 8 22 11.5 1.9 | serving=450
+Full English breakfast | fry up | British & Irish | n | 199 10.5 10 13 1.8 | plate=450
+Chicken tikka masala (British style) | ctm | British & Irish | n | 156 11.5 6 9.5 1 | serving=300
+Bangers and mash | sausage and mash | British & Irish | n | 168 6.5 13 10 1.4 | plate=400
+Yorkshire pudding |  | British & Irish | e | 232 7.5 28 10 1.2 | piece=35
+Cornish pasty |  | British & Irish | n | 278 7.5 26 16 1.6 | pasty=220
+Steak and kidney pie |  | British & Irish | n | 243 10 17 15 0.9 | slice=200
+Sausage roll |  | British & Irish | n | 345 9.5 25 23 1.4 | roll=100
+Baked beans on toast |  | British & Irish | v | 124 6 21 1.8 4.2 | serving=280
+Irish stew |  | British & Irish | n | 105 7 8 5 1.2 | bowl=400
+Scone with jam and cream |  | British & Irish | e | 358 5 44 18 1.3 | scone=110
+Sticky toffee pudding |  | British & Irish | e | 336 3.3 47 15 1 | serving=130
+## Spanish & Portuguese
+Paella (vegetable) |  | Spanish & Portuguese | v | 144 3 23 4.5 1.9 | plate=350
+Tortilla espanola | spanish omelette, potato omelette | Spanish & Portuguese | e | 171 6 12 11 1.3 | slice=130
+Patatas bravas |  | Spanish & Portuguese | v | 175 2.3 20 9.5 2.2 | serving=180
+Croquetas (ham) |  | Spanish & Portuguese | n | 242 8 21 14 0.9 | piece=30
+Gambas al ajillo | garlic shrimp | Spanish & Portuguese | n | 202 17 2 14 0.3 | serving=130
+Churros with chocolate |  | Spanish & Portuguese | e | 340 4.5 40 18 2.1 | serving=220
+Bacalhau a bras | portuguese cod | Spanish & Portuguese | n | 192 11 10 12 0.9 | plate=350
+Caldo verde | portuguese soup | Spanish & Portuguese | n | 70 2.7 7 3.5 1.2 | bowl=300
+Francesinha | porto sandwich | Spanish & Portuguese | n | 212 13 12 12.5 0.8 | sandwich=500
+Pastel de nata | portuguese custard tart | Spanish & Portuguese | e | 307 5 38 15 0.8 | tart=65
+## Central European
+Pork schnitzel | wiener schnitzel | Central European | n | 254 18 13 14.5 0.8 | piece=170
+Currywurst |  | Central European | n | 247 10 9 19 0.7 | serving=220
+Sauerbraten |  | Central European | n | 164 18 6 7.5 0.5 | serving=250
+Spaetzle with cheese | kaesespaetzle | Central European | e | 237 9.5 25 11 1.2 | plate=300
+Hungarian goulash | gulyas | Central European | n | 116 9.5 6 6 1.1 | bowl=350
+Chicken paprikash |  | Central European | n | 147 11.5 5 9 0.7 | serving=300
+Langos with cheese |  | Central European | v | 327 9.5 34 17 1.3 | piece=200
+## Eastern European
+Borscht | beetroot soup | Eastern European | n | 58 2.8 6 2.5 1.3 | bowl=350
+Pelmeni | russian dumplings | Eastern European | n | 239 11 24 11 1 | bowl=250
+Blini with sour cream | russian pancake | Eastern European | e | 232 6 25 12 0.9 | piece=60
+Bigos | polish stew | Eastern European | n | 128 7.5 5.5 8.5 2 | bowl=300
+Olivier salad | russian salad | Eastern European | n | 164 5 9 12 1.5 | serving=180
+Syrniki | cheese pancake | Eastern European | e | 239 13 22 11 0.7 | piece=65
+Buckwheat kasha | buckwheat porridge | Eastern European | v | 99 3.4 20 0.6 2.7 | serving=180
+Cevapi with flatbread | cevapcici | Eastern European | n | 275 14 21 15 1.2 | serving=300
+Ajvar | pepper relish | Eastern European | v | 98 1.3 7.5 7 2.5 | tablespoon=20
+Mamaliga | romanian polenta | Eastern European | v | 79 2 16 0.8 1.2 | serving=200
+Khachapuri (Adjarian) | georgian cheese bread | Eastern European | e | 298 13 30 14 1.3 | half=200
+Khinkali | georgian dumplings | Eastern European | n | 200 9 24 7.5 1 | piece=70
+## Greek
+Moussaka |  | Greek | n | 160 7.5 9 10.5 1.9 | piece=300
+Moussaka (vegetarian) |  | Greek | v | 148 4.5 11 9.5 2.4 | piece=300
+Souvlaki (chicken) |  | Greek | n | 172 24 2 7.5 0.2 | skewer=90
+Pastitsio | greek lasagne | Greek | n | 177 9 15 9 1 | piece=300
+Fasolada | bean soup | Greek | v | 96 4 11 4 3.6 | bowl=300
+Loukoumades | honey doughnuts | Greek | v | 344 4 46 16 1.1 | 5 pieces=120
+## Nordic
+Gravlax | cured salmon | Nordic | n | 196 20 2 12 0 | serving=80
+Smorrebrod (salmon) | danish open sandwich | Nordic | n | 205 11 20 9 2.6 | piece=120
+Pickled herring |  | Nordic | n | 258 14 10 18 0 | serving=60
+Karelian pasty | karjalanpiirakka | Nordic | v | 198 5 32 5.5 2.4 | piece=70
+## Central Asian
+Plov | uzbek pilaf, osh | Central Asian | n | 204 7.5 22 9.5 1.2 | plate=350
+Lagman | uyghur noodles | Central Asian | n | 123 6.5 13 5 1.2 | bowl=450
+Manti (steamed) |  | Central Asian | n | 205 10 21 9 1 | piece=60
+Samsa (lamb) | uzbek samosa | Central Asian | n | 312 10.5 27 18 1.2 | piece=110
+Beshbarmak | kazakh | Central Asian | n | 185 12 14 9 0.6 | plate=400
+Buuz | mongolian dumpling | Central Asian | n | 218 11 20 10.5 0.8 | piece=45
+Shashlik (lamb) |  | Central Asian | n | 249 22 2 17 0.3 | skewer=150
+## Mexican
+Tacos al pastor | pork taco | Mexican | n | 190 12.5 17 8 2.2 | taco=90
+Mole poblano with chicken |  | Mexican | n | 187 14 8 11 1.8 | serving=250
+Elote | mexican street corn | Mexican | v | 190 4.8 18 11 2.1 | cob=180
+## Latin American
+Feijoada | brazilian black bean stew | Latin American | n | 152 9.5 9.5 8.5 3.8 | bowl=300
+Pao de queijo | brazilian cheese bread | Latin American | e | 318 7.5 36 16 0.6 | piece=30
+Coxinha | brazilian chicken croquette | Latin American | n | 262 9.5 29 12 1.2 | piece=80
+Moqueca | brazilian fish stew | Latin American | n | 128 10 4 8 0.8 | bowl=300
+Picanha (grilled) | brazilian steak, churrasco | Latin American | n | 262 25 0 18 0 | serving=150
+Farofa | toasted cassava flour | Latin American | v | 418 2 62 18 5 | tablespoon=15; serving=50
+Acai bowl |  | Latin American | v | 146 2 22 5.5 3 | bowl=350
+Brigadeiro |  | Latin American | v | 369 5 58 13 1.8 | piece=20
+Argentine beef empanada | empanadas | Latin American | n | 278 10 27 14.5 1.4 | piece=90
+Asado (beef ribs) | argentine barbecue | Latin American | n | 290 23 0 22 0 | serving=180
+Chimichurri |  | Latin American | v | 429 1 5 45 1.8 | tablespoon=15
+Milanesa | breaded beef | Latin American | n | 249 19 14 13 0.9 | piece=160
+Choripan |  | Latin American | n | 308 12.5 23 18.5 1.3 | sandwich=200
+Alfajor | dulce de leche biscuit | Latin American | e | 421 5 62 17 1.2 | piece=50
+Lomo saltado | peruvian beef | Latin American | n | 152 9.5 14 6.5 1.3 | plate=400
+Aji de gallina | peruvian chicken | Latin American | n | 162 10 9 9.5 0.9 | plate=350
+Pollo a la brasa | peruvian roast chicken | Latin American | n | 219 24 1.5 13 0.1 | quarter=230
+Arepa (plain) | venezuelan, colombian | Latin American | v | 204 4.5 41 2.5 3 | arepa=110
+Arepa with cheese |  | Latin American | v | 265 9.5 32 11 2.3 | arepa=160
+Bandeja paisa | colombian platter | Latin American | n | 221 10 16 13 2.3 | plate=650
+Ajiaco | colombian chicken soup | Latin American | n | 82 5.5 9.5 2.5 1.1 | bowl=450
+Sancocho |  | Latin American | n | 80 5.5 9 2.5 1 | bowl=450
+Cachapa | corn pancake | Latin American | v | 232 7.5 27 10.5 2 | piece=180
+Chilean pastel de choclo | corn pie | Latin American | n | 156 8.5 16 6.5 1.9 | bowl=350
+Completo | chilean hot dog | Latin American | n | 233 7.5 17 15 2.2 | piece=250
+Yerba mate | chimarrao | Latin American | v | 1 0 0.3 0 0 | cup=200
+## Caribbean
+Jerk chicken | jamaican | Caribbean | n | 204 24 3.5 10.5 0.6 | quarter=180
+Curry goat | jamaican | Caribbean | n | 161 16 4 9 0.9 | serving=220
+Rice and peas | jamaican | Caribbean | v | 160 4 27 4 2.2 | serving=200
+Ackee and saltfish | jamaican | Caribbean | n | 199 11 5 15 2 | serving=180
+Jamaican beef patty |  | Caribbean | n | 301 9 28 17 1.7 | patty=140
+Trinidad doubles | chickpea bara | Caribbean | v | 235 6.5 32 9 4.2 | double=130
+Caribbean goat roti |  | Caribbean | n | 206 10.5 23 8 2 | roti=400
+Callaloo |  | Caribbean | n | 88 3.5 5 6 1.9 | bowl=250
+Ropa vieja | cuban shredded beef | Caribbean | n | 159 14.5 5 9 1 | serving=220
+Moros y cristianos | cuban rice and beans | Caribbean | v | 150 4.5 25 3.5 3 | serving=200
+Mofongo | puerto rican plantain | Caribbean | n | 264 4.5 30 14 2.2 | serving=250
+Tostones | fried green plantain | Caribbean | v | 274 1.4 40 12 3 | piece=25; 5 pieces=125
+Griot | haitian pork | Caribbean | n | 293 22 4 21 0.3 | serving=150
+## American
+Pulled pork sandwich | bbq | American | n | 214 13.5 22 8 1.1 | sandwich=230
+Barbecue pork ribs | bbq ribs | American | n | 310 20 8 22 0.3 | 4 ribs=200
+Buffalo wings | chicken wings | American | n | 281 19 4 21 0.2 | wing=32; 6 wings=192
+Chilli con carne | chili | American | n | 122 8.5 8.5 6 2.7 | bowl=300
+Philly cheesesteak |  | American | n | 236 14 18 12 1 | sandwich=300
+Bagel with cream cheese |  | American | v | 309 9.5 43 11 1.8 | bagel=130
+Meatloaf |  | American | n | 196 15 7 12 0.5 | slice=130
+Cobb salad |  | American | n | 162 10 3.5 12 1.7 | bowl=350
+Lobster roll |  | American | n | 216 11.5 20 10 0.9 | roll=190
+Cornbread |  | American | e | 300 6.5 46 10 2 | piece=60
+Pancakes with maple syrup |  | American | e | 251 5 42 7 0.9 | 2 pancakes=180
+New York cheesecake |  | American | e | 335 6 26 23 0.4 | slice=125
+S'mores |  | American | n | 408 4.5 66 14 2 | piece=40
+Poke bowl (salmon) | hawaiian | American | n | 149 9 17 5 1.1 | bowl=450
+Poutine | canadian | American | n | 204 6 18 12 1.6 | serving=350
+Nanaimo bar | canadian | American | e | 460 4 48 28 3 | bar=55
+## Australian & Pacific
+Australian meat pie |  | Australian & Pacific | n | 238 9 20 13.5 1 | pie=175
+Avocado toast | smashed avo | Australian & Pacific | v | 196 5.5 20 10.5 5 | slice=120
+Vegemite on toast |  | Australian & Pacific | v | 279 9.5 40 9 3.3 | slice=40
+Lamington |  | Australian & Pacific | e | 344 4.5 50 14 2 | piece=75
+Pavlova |  | Australian & Pacific | e | 262 2.8 38 11 0.6 | slice=120
+Anzac biscuit |  | Australian & Pacific | v | 466 5 62 22 3 | biscuit=25
+Kokoda | fijian ceviche | Australian & Pacific | n | 132 10.5 4.5 8 0.9 | serving=200
+Hangi (pork and vegetables) | maori | Australian & Pacific | n | 138 9 11 6.5 1.7 | plate=450

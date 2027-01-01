@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { FOODS } from '../data/foods'
+import { CUISINES, FOODS, KINDS, REGIONS, inGroup } from '../data/foods'
 import { lookupBarcode } from '../lib/barcode'
 import { entryNutrients, fmt } from '../lib/nutrition'
 import { searchFoods } from '../lib/search'
@@ -17,7 +17,6 @@ type View =
   | { name: 'form'; draft: Draft; note?: string }
   | { name: 'portion'; food: Food }
 
-const GROUPS = [...new Set(FOODS.map((f) => f.group))]
 
 export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose }: {
   data: AppData
@@ -47,9 +46,15 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
     return [...seen.values()].filter((f) => !data.vegOnly || f.diet === 'veg' || f.diet === 'unknown')
   }, [data.entries, data.vegOnly, all])
 
+  const typed = query.trim().toLowerCase()
+  const named = typed.length < 3 ? [] : [...REGIONS, ...CUISINES].filter((g) => g.toLowerCase().split(/ & |, | /).some((w) => w.startsWith(typed)))
   const results = query.trim()
-    ? searchFoods(all, query)
-    : group === 'My foods' ? data.foods : all.filter((f) => f.group === group)
+    ? [
+        ...searchFoods(all, query),
+        // Typing a cuisine or region ("korean", "kerala") lists its dishes.
+        ...named.flatMap((g) => all.filter((f) => inGroup(f, g))),
+      ].filter((f, i, list) => list.indexOf(f) === i)
+    : group === 'My foods' ? data.foods : all.filter((f) => inGroup(f, group))
 
   const lookup = async (code: string) => {
     const known = data.foods.find((f) => f.barcode === code)
@@ -140,11 +145,20 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
           </div>
 
           {!query.trim() && (
-            <div className="chips scroll">
-              {(data.foods.length ? ['My foods', ...GROUPS] : GROUPS).map((name) => (
-                <button key={name} aria-pressed={name === group} onClick={() => setGroup(name === group ? '' : name)}>{name}</button>
-              ))}
-            </div>
+            [
+              ['Kinds of food', data.foods.length ? ['My foods', ...KINDS] : KINDS] as const,
+              ['Indian regions', REGIONS] as const,
+              ['World cuisines', CUISINES] as const,
+            ].map(([title, names]) => (
+              <div key={title} role="group" aria-label={title}>
+                <h3 className="section">{title}</h3>
+                <div className="chips scroll">
+                  {names.map((name) => (
+                    <button key={name} aria-pressed={name === group} onClick={() => setGroup(name === group ? '' : name)}>{name}</button>
+                  ))}
+                </div>
+              </div>
+            ))
           )}
 
           {query.trim() || group ? (
@@ -190,7 +204,9 @@ export function AddFood({ data, meal, startWithScan, onAdd, onSaveFood, onClose 
             }}
           />
           <p className="source">
-            {view.food.source === 'builtin' && 'Estimate for a typical recipe. Home and restaurant cooking vary, mostly in oil and ghee.'}
+            {view.food.source === 'builtin' && view.food.basis === 'usda' && <>Average values from the US Department of Agriculture’s <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noreferrer">FoodData Central</a>. Your own recipe may differ.</>}
+            {view.food.basis === 'recipe' && 'Calculated from a typical recipe, using US Department of Agriculture values for each ingredient. Home and restaurant cooking vary, mostly in oil and ghee.'}
+            {view.food.source === 'builtin' && !view.food.basis && 'Estimate for a typical recipe. Home and restaurant cooking vary, mostly in oil and ghee.'}
             {view.food.source === 'off' && <>Product data from <a href={`https://world.openfoodfacts.org/product/${view.food.barcode}`} target="_blank" rel="noreferrer">Open Food Facts</a>, added by volunteers. Check it against the pack.</>}
           </p>
         </>

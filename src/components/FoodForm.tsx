@@ -60,7 +60,7 @@ export function FoodForm({ draft, note, onSave }: { draft: Draft; note?: string;
       if ((!text && k !== 'fibre') || !Number.isFinite(v) || v < 0) return setError(`Enter a number for ${title}. Use 0 if there is none.`)
       n[k] = basis === '100' ? v : (v * 100) / amount
     }
-    if (n.kcal > 910 || n.protein + n.carbs + n.fat > (unit === 'ml' ? 145 : 105)) {
+    if (n.kcal > 910 || n.protein + n.carbs + n.fat > (unit === 'ml' ? 145 : 108)) {
       return setError(`Those values are more than 100 ${unit} of food can hold. Check whether the label is per 100 ${unit} or per serving.`)
     }
     onSave({

@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { FOODS } from '../data/foods'
+import { CUISINES, FOODS, KINDS, REGIONS, inGroup } from '../data/foods'
+import { gaps, rowings, type Piece } from './textboxes'
+import { REGIONAL } from '../data/regions'
 import { isValidBarcode, parseProduct } from './barcode'
 import { chooseRows, combine, parseLabel } from './label'
 import { entryNutrients, shiftDay, suggestGoal } from './nutrition'
@@ -20,12 +22,39 @@ describe('food table', () => {
 
   it('has calories that agree with the macros', () => {
     const alcohol = /beer|whisky|wine/i
-    const off = FOODS.filter((f) => !alcohol.test(f.name)).filter((f) => {
+    const off = FOODS.filter((f) => !f.basis && !alcohol.test(f.name)).filter((f) => {
       const { kcal, protein, carbs, fat } = f.per100
       const calc = 4 * protein + 4 * carbs + 9 * fat
       return Math.abs(calc - kcal) > Math.max(6, kcal * 0.06)
     })
     expect(off.map((f) => `${f.name}: ${f.per100.kcal} vs ${4 * f.per100.protein + 4 * f.per100.carbs + 9 * f.per100.fat}`)).toEqual([])
+  })
+
+  it('has plausible USDA and recipe rows', () => {
+    // USDA uses food-specific energy factors, and alcohol adds calories no macro shows.
+    // Sour fruit, dried tomato and tater tots use lower carb factors too.
+    const own = /wine|cider|seltzer|mimosa|sangria|vinegar|lemon|lime|sun-dried|potato tots/i
+    const off = FOODS.filter((f) => f.basis && !own.test(f.name)).filter((f) => {
+      const { kcal, protein, carbs, fat } = f.per100
+      return Math.abs(4 * protein + 4 * carbs + 9 * fat - kcal) > Math.max(15, kcal * 0.15)
+    })
+    expect(off.map((f) => `${f.name}: ${f.per100.kcal} vs ${4 * f.per100.protein + 4 * f.per100.carbs + 9 * f.per100.fat}`)).toEqual([])
+  })
+
+  it('never shows meat or fish to vegetarians', () => {
+    const meat = /\b(beef|pork|ham|bacon|chicken|turkey|lamb|mutton|meat|steak|sausage|pepperoni|fish|tuna|salmon|shrimp|prawn|crab|duck|lard|caldo)\b/i
+    const wrong = FOODS.filter((f) => f.diet !== 'nonveg' && !/meatless|no meat|meat substitute|steak sauce/i.test(f.name) && meat.test(f.name))
+    expect(wrong.map((f) => f.name)).toEqual([])
+  })
+
+  it('puts every food in a group and every cuisine on the cuisine row', () => {
+    expect(CUISINES).toHaveLength(21)
+    expect(KINDS[0]).toBe('Breads')
+    expect(REGIONS).toHaveLength(18)
+    for (const r of REGIONS) expect(FOODS.filter((f) => inGroup(f, r)).length, r).toBeGreaterThan(15)
+    const names = new Set(FOODS.map((f) => f.name))
+    expect(Object.values(REGIONAL).flat().filter((n) => !names.has(n))).toEqual([])
+    for (const c of CUISINES) expect(FOODS.filter((f) => f.group === c).length, c).toBeGreaterThan(3)
   })
 })
 
@@ -52,7 +81,39 @@ describe('search', () => {
     ['biryani', 'Chicken biryani'],
     ['dal', 'Dal tadka'],
     ['chai', 'Chai (milk and sugar)'],
+    ['milk', 'Milk (toned)'],
+    ['egg', 'Boiled egg'],
+    ['paneer', 'Paneer (raw)'],
+    ['rice', 'Steamed white rice'],
+    ['chicken curry', 'Chicken curry'],
+    ['momos', 'Fried momos'],
+    ['jollof', 'Jollof rice'],
+    ['bibimbap', 'Bibimbap (beef and egg)'],
+    ['kimchi', 'Kimchi'],
+    ['pho', 'Pho (beef)'],
+    ['paella', 'Paella (seafood)'],
+    ['moussaka', 'Moussaka'],
+    ['empanada', 'Argentine beef empanada'],
+    ['hummus', 'Hummus'],
+    ['injera', 'Injera'],
+    ['croissant', 'Croissant'],
+    ['brie', 'Brie cheese'],
+    ['litti', 'Litti chokha'],
+    ['daal baati', 'Dal baati churma'],
+    ['machher jhol', 'Macher jhol'],
+    ['laal mas', 'Laal maas'],
+    ['dhansak', 'Dhansak (mutton)'],
+    ['vindaloo', 'Pork vindaloo'],
+    ['chhena poda', 'Chhena poda'],
+    ['thukpa', 'Thukpa (chicken)'],
+    ['gongura', 'Gongura pachadi'],
+    ['siddu', 'Siddu'],
+    ['hyderabadi biryani', 'Hyderabadi chicken dum biryani'],
+    ['samosa', 'Samosa'],
+    ['paratha', 'Paratha (plain)'],
+    ['jalebi', 'Jalebi'],
   ])('%s finds %s', (q, name) => expect(top(q, 5)).toContain(name))
+  it('puts the everyday roti first', () => expect(top('roti', 1)[0]).toMatch(/^Roti (with|\()/))
   it('returns nothing for nonsense', () => expect(top('xqzvkk')).toEqual([]))
 })
 
@@ -169,7 +230,7 @@ describe('nutrition label', () => {
     expect(chooseRows([slid, right]).values).toMatchObject({ protein: 5, fat: 21.7 })
   })
   it('follows a sloping row', () => {
-    const at = (text: string, x: number, y: number) => ({ text, x, y, w: 60, h: 20, angle: 0.1, tall: false })
+    const at = (text: string, x: number, y: number) => ({ text, x, y, w: 60, h: 20, angle: 0.1, tall: false, lean: 0, bend: 0 })
     expect(joinRows([at('7 g', 300, 45), at('Protein', 50, 20), at('Carbs', 50, 50), at('60 g', 300, 75)])).toBe('Protein  7 g\nCarbs  60 g')
   })
 })
@@ -199,5 +260,33 @@ describe('grams and millilitres', () => {
   })
   it('shows large amounts in kg and litres', () => {
     expect([size(250, 'ml'), size(1500, 'ml'), size(1000, 'g')]).toEqual(['250 ml', '1.5 L', '1 kg'])
+  })
+})
+
+describe('nutrition photos: mistakes seen on real packs', () => {
+  const main = (...rows: string[]) => combine([chooseRows(rows)]).values
+  const at = (text: string, x: number, y: number): Piece =>
+    ({ text, x, y, w: text.length * 10, h: 20, angle: 0, tall: false, lean: 0, bend: 0 })
+
+  it('undoes a "g" read as 9 and a lost decimal point', () =>
+    expect(main('Energy  541kcal\nProtein  479\nCarbohydrate  6219\nTotal Fat  30.4g')).toMatchObject({ protein: 4.7, carbs: 62.1, fat: 30.4 }))
+  it('splits two columns glued into one number, and ignores text beside the table', () =>
+    expect(main('Per serve contribution  INFORMATION  100gservePersere\nEnergy (kcal)  384269  13%\nProtein(g)  8.25.7  11%\nCarbohydrate(g)  59.6  41.7\nTotal Fat(g)  12.58.8'))
+      .toEqual({ kcal: 384, protein: 8.2, carbs: 59.6, fat: 12.5 }))
+  it('rejects rows where sugar exceeds carbs', () =>
+    expect(main('Energy 500kcal\nProtein 50\nCarbohydrate 5g\nTotal Sugars 79.2g\nTotal Fat 31.6g', 'Energy 500kcal\nProtein 5g\nCarbohydrate 74g\nTotal Sugars 37.3g\nTotal Fat 20.5g'))
+      .toEqual({ kcal: 500, protein: 5, carbs: 74, fat: 20.5 }))
+  it('does not swallow digits glued to a name', () =>
+    expect(main('SaturatedFat3.9g,Energy 111 kcal (6%),\nTotal Fat6.5g(10%),\nCarbohydrate11.1g,Total\nProtein 2.0 g')).toEqual({ kcal: 111, protein: 2, carbs: 11.1, fat: 6.5 }))
+  it('gives a stray digit to the row without a number', () =>
+    expect(rowings([at('Protein (g)', 100, 100), at('8', 400, 116), at('Carbohydrate (g)', 120, 130), at('67.4', 400, 130)])[0]).toContain('Protein (g)  8'))
+  it('looks again where a main row has no number', () => {
+    const pieces = [at('Energy (kcal)', 100, 100), at('430', 400, 100), at('Protein (g)', 100, 130), at('Carbohydrate (g)', 100, 160), at('67.4', 400, 160), at('Total Fat (g)', 100, 190), at('14.2', 400, 190)]
+    expect(gaps(pieces)).toMatchObject([{ x: 400, y: 130 }])
+    expect(gaps([...pieces, at('8', 400, 130)])).toEqual([])
+  })
+  it('reads labels written as a paragraph, with misspelled names and wrapped numbers', () => {
+    expect(main('Enery:324kcal(3.2% RDA);Prtin15.5g:\nCabhydrat2.5gTotalSugar:2.5gAdded Sugars\n0.0 g (0% RDA) Total Fat 28 g (8.4% RDA);')).toEqual({ kcal: 324, protein: 15.5, carbs: 2.5, fat: 28 })
+    expect(main('Energy:35.7 kcal (3.8% RDA);Protein:2 g\nCarbohydrate: 2.2 g; Total Sugars:2.2 g:\nAdded Sugars: O.0 g (O% RDA) Total Fat:\n2.1 g (6.6% RDA); Saturated Fat:1.5 g')).toEqual({ kcal: 35.7, protein: 2, carbs: 2.2, fat: 2.1 })
   })
 })

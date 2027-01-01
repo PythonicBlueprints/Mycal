@@ -29,6 +29,10 @@ export interface Food {
   servings: Serving[]
   /** builtin = curated estimate, custom = typed by the user, off = Open Food Facts */
   source: 'builtin' | 'custom' | 'off'
+  /** usda = values published by the US Department of Agriculture, recipe = calculated from ingredients, none = estimate */
+  basis?: 'usda' | 'recipe'
+  /** Indian regions an everyday dish also belongs to */
+  regions?: string[]
   brand?: string
   barcode?: string
 }

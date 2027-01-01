@@ -1,0 +1,141 @@
+# code | kcal protein carbs fat fibre per 100 g raw | USDA FoodData Central (SR Legacy 2018, public domain) entry used
+almond | 579 21.15 21.55 49.93 12.5 | Nuts, almonds
+amaranth | 23 2.46 4.02 0.33 0 | Amaranth leaves, raw
+anchovy | 131 20.35 0 4.84 0 | Fish, anchovy, european, raw
+apricotd | 241 3.39 62.64 0.51 7.3 | Apricots, dried, sulfured, uncooked
+arbi | 112 1.5 26.46 0.2 4.1 | Taro, raw
+ashgourd | 13 0.4 3 0.2 2.9 | Waxgourd, (chinese preserving melon), raw
+atta | 340 13.21 71.97 2.5 10.7 | Wheat flour, whole-grain (Includes
+bajra | 382 10.75 75.12 4.25 3.5 | Millet flour
+bamboo | 27 2.6 5.2 0.3 2.2 | Bamboo shoots, raw
+banana | 89 1.09 22.84 0.33 2.6 | Bananas, raw
+beans | 31 1.83 6.97 0.22 2.7 | Beans, snap, green, raw
+beef | 128 21.75 0.16 4.48 0 | Beef, chuck for stew, separable lean and fat, all grades, raw
+besan | 387 22.39 57.82 6.69 10.8 | Chickpea flour (besan)
+bflower | 25 1.28 5.8 0.1 2.5 | Cabbage, raw, no USDA entry for banana flower
+biscuit | 514 5.37 63.78 26.22 1.3 | Cookies, shortbread, commercially prepared, plain
+breadw | 266 8.85 49.42 3.33 2.7 | Bread, white, commercially prepared (includes soft bread crumbs)
+brownrice | 367 7.54 76.25 3.2 3.6 | Rice, brown, long-grain, raw
+buckwheat | 335 12.62 70.59 3.1 10 | Buckwheat flour, whole-groat
+butter | 717 0.85 0.06 81.11 0 | Butter, without salt
+cabbage | 25 1.28 5.8 0.1 2.5 | Cabbage, raw
+capsicum | 20 0.86 4.64 0.17 1.7 | Peppers, sweet, green, raw
+carp | 127 17.83 0 5.6 0 | Fish, carp, raw
+carrot | 41 0.93 9.58 0.24 2.8 | Carrots, raw
+cashew | 553 18.22 30.19 43.85 3.3 | Nuts, cashew nuts, raw
+cassava | 160 1.36 38.06 0.28 1.8 | Cassava, raw
+catfish | 119 15.23 0 5.94 0 | Fish, catfish, channel, farmed, raw
+catfishw | 95 16.38 0 2.82 0 | Fish, catfish, channel, wild, raw
+cauliflower | 25 1.92 4.97 0.28 2 | Cauliflower, raw
+chana | 378 20.47 62.95 6.04 12.2 | Chickpeas (garbanzo beans, bengal gram), mature seeds, raw
+chicken | 125 20.08 0 4.31 0 | Chicken, broilers or fryers, dark meat, meat only, raw
+chickenskin | 215 18.6 0 15.06 0 | Chicken, broilers or fryers, meat and skin, raw
+chilli | 40 2 9.46 0.2 1.5 | Peppers, hot chili, green, raw
+chipsp | 532 6.39 53.83 33.98 3.1 | Snacks, potato chips, plain, salted
+cmilk | 230 2.29 5.54 23.84 2.2 | Nuts, coconut milk, raw (liquid
+coconut | 354 3.33 15.23 33.49 9 | Nuts, coconut meat, raw
+coconutoil | 892 0 0 99.06 0 | Oil, coconut
+collard | 32 3.02 5.42 0.61 4 | Collards, raw
+condensed | 321 7.91 54.4 8.7 0 | Milk, canned, condensed, sweetened
+cornflour | 361 6.93 76.85 3.86 7.3 | Corn flour, whole-grain, yellow
+cornstarch | 381 0.26 91.27 0.05 0.9 | Cornstarch
+cream | 195 2.96 3.66 19.1 0 | Cream, fluid, light (coffee cream or table cream)
+cucumber | 15 0.65 3.63 0.11 0.5 | Cucumber, with peel, raw
+curd | 61 3.47 4.66 3.25 0 | Yogurt, plain, whole milk
+date | 282 2.45 75.03 0.39 8 | Dates, deglet noor
+driedfish | 290 62.82 0 2.37 0 | Fish, cod, Atlantic, dried and salted
+drumstick | 37 2.1 8.53 0.2 3.2 | Drumstick pods, raw
+drycoco | 660 6.88 23.65 64.53 16.3 | Nuts, coconut meat, dried (desiccated), not sweetened
+duckskin | 211 17.42 0 15.2 0 | Duck, wild, meat and skin, raw
+egg | 143 12.56 0.72 9.51 0 | Egg, whole, raw, fresh
+eggplant | 25 0.98 5.88 0.18 3 | Eggplant, raw
+garlic | 149 6.36 33.06 0.5 2.1 | Garlic, raw
+ghee | 876 0.28 0 99.48 0 | Butter oil, anhydrous
+ginger | 80 1.82 17.77 0.75 2 | Ginger root, raw
+glutrice | 370 6.81 81.68 0.55 2.8 | Rice, white, glutinous, unenriched, uncooked
+gmango | 60 0.82 14.98 0.38 1.6 | Mangos, raw
+gourd | 20 1.2 4.35 0.2 1.1 | Gourd, dishcloth, raw
+hilsa | 205 18.6 0 13.89 0 | Atlantic mackerel, a similarly oily fish
+honey | 304 0.3 82.4 0 0.2 | Honey
+icecream | 207 3.5 23.6 11 0.7 | Ice creams, vanilla
+jaggery | 380 0.12 98.09 0 0 | Sugars, brown
+kbanana | 152 1.25 36.66 0.07 2.2 | Plantains, green, raw
+kingfish | 105 20.28 0 2 0 | Fish, mackerel, king, raw
+lamb | 244 17.19 0 18.94 0 | Lamb, shoulder, arm, separable lean and fat, trimmed to 1/8" fat, choice, raw
+lambg | 195.5 18.58 0 12.86 0 | average of raw goat and ground lamb (mince)
+lemon | 22 0.35 6.9 0.24 0.3 | Lemon juice, raw
+liver | 134 21.39 2.47 3.65 0 | Pork, fresh, variety meats and by-products, liver, raw
+lobia | 336 23.52 60.03 1.26 10.6 | Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw
+lotus | 74 2.6 17.23 0.1 4.9 | Lotus root, raw
+maida | 364 10.33 76.31 0.98 2.7 | Wheat flour, white, all-purpose, unenriched
+makhana | 332 15.41 64.47 1.97 0 | Seeds, lotus seeds, dried
+mango | 60 0.82 14.98 0.38 1.6 | Mangos, raw
+masoor | 358 23.91 63.1 2.17 10.8 | Lentils, pink or red, raw
+melon | 584 20.78 20 51.46 8.6 | Sunflower seeds, for melon seeds
+methi | 23 2.86 3.63 0.39 2.2 | Spinach, raw, for fresh fenugreek
+milk | 61 3.15 4.78 3.27 0 | Milk, whole, 3.25% milkfat, without added
+milkp | 496 26.32 38.42 26.71 0 | Milk, dry, whole, without added vitamin D
+millet | 378 11.02 72.85 4.22 8.5 | Millet, raw
+moong | 347 23.86 62.62 1.15 16.3 | Mung beans, mature seeds, raw
+moth | 343 22.94 61.52 1.61 0 | Mothbeans, mature seeds, raw
+murmura | 402 6.3 89.8 0.5 1.7 | Cereals ready-to-eat, rice, puffed, fortified
+mushroom | 22 3.09 3.26 0.34 1 | Mushrooms, white, raw
+mustard | 27 2.86 4.67 0.42 3.2 | Mustard greens, raw
+mustoil | 884 0 0 100 0 | Oil, mustard
+mustseed | 508 26.08 28.09 36.24 12.2 | Spices, mustard seed, ground
+mutton | 130 19.95 0 4.97 0 | average of raw goat and lean lamb shoulder (Indian mutton is mostly goat)
+noodles | 384 14.16 71.27 4.44 3.3 | Noodles, egg, dry, unenriched
+oil | 884 0 0 100 0 | Oil, canola
+okra | 33 1.93 7.45 0.19 3.2 | Okra, raw
+onion | 40 1.1 9.34 0.1 1.7 | Onions, raw
+paneer | 299 18.09 2.98 23.82 0 | Cheese, fresh, queso fresco (same kind of fresh pressed cheese)
+papadraw | 341 25.21 58.99 1.64 18.3 | Mungo beans, mature seeds, raw
+papaya | 13 0.4 3 0.2 2.9 | Waxgourd, raw, for unripe papaya
+pav | 279 9.77 50.12 3.91 1.8 | Rolls, hamburger or hotdog, plain
+peanut | 567 25.8 16.13 49.24 8.5 | Peanuts, all types, raw
+peas | 81 5.42 14.45 0.4 5.7 | Peas, green, raw
+pepper | 20 0.86 4.64 0.17 1.7 | Peppers, sweet, green, raw
+pineapple | 50 0.54 13.12 0.12 1.4 | Pineapple, raw, all varieties
+pistachio | 560 20.16 27.17 45.32 10.6 | Nuts, pistachio nuts, raw
+plantainr | 122 1.3 31.89 0.35 1.7 | Plantains, yellow, raw
+poha | 365 7.13 79.95 0.66 1.3 | raw rice (flattened)
+pomegranate | 83 1.67 18.7 1.17 4 | Pomegranates, raw
+poppy | 525 17.99 28.13 41.56 19.5 | Spices, poppy seed
+pork | 236 17.18 0 17.99 0 | Pork, fresh, shoulder, whole, separable lean and fat, raw
+porkfat | 902 0 0 100 0 | Lard
+potato | 77 2.05 17.49 0.09 2.1 | Potatoes, flesh and skin, raw
+prawn | 85 20.1 0 0.51 0 | Crustaceans, shrimp, raw
+pumpkin | 26 1 6.5 0.1 0.5 | Pumpkin, raw
+radish | 18 0.6 4.1 0.1 1.6 | Radishes, oriental, raw
+ragi | 382 10.75 75.12 4.25 3.5 | Millet flour, no USDA entry for ragi
+raisin | 301 3.28 80.02 0.2 3.3 | Raisins, golden, seedless
+rajma | 337 22.53 61.29 1.06 15.2 | Beans, kidney, red, mature seeds, raw
+rawjack | 60 1.5 14.53 0.37 2 | average of ripe jackfruit and cabbage, no USDA entry for unripe jackfruit
+rflour | 366 5.95 80.13 1.42 2.4 | Rice flour, white, unenriched
+rice | 365 7.13 79.95 0.66 1.3 | Rice, white, long-grain, regular, raw, unenriched
+sabudana | 358 0.19 88.69 0.02 0.9 | Tapioca, pearl, dry
+sardine | 158 17.96 0 9.04 0 | Fish, herring, Atlantic, raw
+sattu | 387 22.39 57.82 6.69 10.8 | Chickpea flour
+sesame | 573 17.73 23.45 49.67 11.8 | Seeds, sesame seeds, whole, dried
+sev | 575.86 13.88 35.85 42.15 6.7 | 62% besan, 38% oil
+sorghum | 359 8.43 76.64 3.34 6.6 | Sorghum flour, whole-grain
+sorrel | 23 2.86 3.63 0.39 2.2 | Spinach, raw, for gongura
+soybean | 446 36.49 30.16 19.94 9.3 | Soybeans, mature seeds, raw
+soyflour | 327 51.46 33.92 1.22 17.5 | Soy flour, defatted
+sp | 327.25 12.61 59.06 12.28 25.95 | mixed ground spices: average of cumin, coriander, turmeric and dried chilli
+spinach | 23 2.86 3.63 0.39 2.2 | Spinach, raw
+spmackerel | 139 19.29 0 6.3 0 | Fish, mackerel, spanish, raw
+sugar | 387 0 99.98 0 0 | Sugars, granulated
+suji | 360 12.68 72.83 1.05 3.9 | Semolina, unenriched
+sweetcorn | 86 3.27 18.7 1.35 2 | Corn, sweet, yellow, raw
+sweetpot | 86 1.57 20.12 0.05 3 | Sweet potato, raw, unprepared
+tamarind | 239 2.8 62.5 0.6 5.1 | Tamarinds, raw
+tarol | 42 4.98 6.7 0.74 3.7 | Taro leaves, raw
+tomato | 18 0.88 3.89 0.2 1.2 | Tomatoes, red, ripe, raw, year round average
+toor | 343 21.7 62.78 1.49 15 | Pigeon peas (red gram), mature seeds, raw
+trout | 148 20.77 0 6.61 0 | Fish, trout, mixed species, raw
+tuna | 109 24.4 0 0.49 0 | Fish, tuna, fresh, yellowfin, raw
+urad | 341 25.21 58.99 1.64 18.3 | Mungo beans, mature seeds, raw
+vermicelli | 360 12.68 72.83 1.05 3.9 | Semolina
+walnut | 654 15.23 13.71 65.21 6.7 | Nuts, walnuts, english
+yam | 118 1.53 27.88 0.17 4.1 | Yam, raw
