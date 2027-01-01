@@ -3,7 +3,7 @@ import recUrl from 'ocr-models/ch_PP-OCRv4_rec_infer.onnx?url'
 import keys from 'ocr-models/ppocr_keys_v1.txt?raw'
 import * as ort from 'onnxruntime-web/wasm'
 import wasmUrl from 'ort-files/ort-wasm-simd.wasm?url'
-import { findText, joinRows, type Picture, type TextBox } from './textboxes'
+import { findTable, findText, gaps, type Area, type Picture, type Piece, type TextBox } from './textboxes'
 
 // Version 1.18 is pinned on purpose: later releases ship only a build that reserves up to
 // 4 GB of shared memory, which iPhones may refuse. This one uses ordinary memory.
@@ -61,7 +61,7 @@ async function recognise(rec: ort.InferenceSession, pic: Picture, box: TextBox):
   const cos = Math.cos(box.angle), sin = Math.sin(box.angle)
   for (let y = 0; y < LINE_HEIGHT; y++) {
     for (let x = 0; x < w; x++) {
-      const u = ((x + 0.5) / w - 0.5) * box.w, v = ((y + 0.5) / LINE_HEIGHT - 0.5) * box.h
+      const u = ((x + 0.5) / w - 0.5) * box.w, v = ((y + 0.5) / LINE_HEIGHT - 0.5) * box.h + box.lean * u + box.bend * u * u
       const at = sample(pic, box.x + u * cos - v * sin, box.y + u * sin + v * cos)
       for (let c = 0; c < 3; c++) input[c * LINE_HEIGHT * padded + y * padded + x] = at[2 - c] / 127.5 - 1
     }
@@ -93,7 +93,33 @@ function turned(p: Picture, clockwise: boolean): Picture {
   return { width: h, height: w, data: new Uint8ClampedArray(to.buffer) }
 }
 
-async function readPicture(pic: Picture): Promise<string[]> {
+async function readPieces(rec: ort.InferenceSession, pic: Picture, boxes: TextBox[]): Promise<Piece[]> {
+  const read: Piece[] = []
+  for (const box of boxes) {
+    const { text, sure } = await recognise(rec, pic, box)
+    if (text && sure > 0.5) read.push({ ...box, text })
+  }
+  for (const box of gaps(read)) {
+    const { text, sure } = await recognise(rec, pic, box)
+    if (/\d/.test(text) && sure > 0.5) read.push({ ...box, text })
+  }
+  return read
+}
+
+function cut(p: Picture, a: Area): Picture {
+  const x = Math.max(0, Math.floor(a.x)), y = Math.max(0, Math.floor(a.y))
+  const w = Math.min(p.width, Math.ceil(a.x + a.w)) - x, h = Math.min(p.height, Math.ceil(a.y + a.h)) - y
+  const data = new Uint8ClampedArray(w * h * 4)
+  for (let r = 0; r < h; r++) data.set(p.data.subarray(((y + r) * p.width + x) * 4, ((y + r) * p.width + x + w) * 4), r * w * 4)
+  return { width: w, height: h, data }
+}
+
+/** The photo being read, upright, and what the first look at it found. */
+let pic: Picture
+let seen: Piece[] = []
+
+/** First look: the whole picture, turned upright if its text runs sideways. */
+async function readWhole(): Promise<Piece[]> {
   const [det, rec] = await load()
   let boxes = await detect(det, pic)
   const sideways = boxes.filter((b) => b.tall).length
@@ -110,18 +136,57 @@ async function readPicture(pic: Picture): Promise<string[]> {
     const best = tries[0].score >= tries[1].score ? tries[0] : tries[1]
     pic = best.p
     boxes = best.found
+  } else if (boxes.length > 3) {
+    // Upside down, almost nothing reads well.
+    const longest = [...boxes].sort((a, b) => b.w - a.w).slice(0, 6)
+    const sureness = async (p: Picture, list: TextBox[]) => {
+      let sum = 0
+      for (const b of list) sum += (await recognise(rec, p, b)).sure
+      return sum / list.length
+    }
+    const now = await sureness(pic, longest)
+    if (now < 0.75) {
+      const over = turned(turned(pic, true), true)
+      const flipped = await detect(det, over)
+      if (flipped.length && (await sureness(over, [...flipped].sort((a, b) => b.w - a.w).slice(0, 6))) > now) {
+        pic = over
+        boxes = flipped
+      }
+    }
   }
-  const read: (TextBox & { text: string })[] = []
-  for (const box of boxes) {
-    const { text, sure } = await recognise(rec, pic, box)
-    if (text && sure > 0.5) read.push({ ...box, text })
-  }
-  return [...new Set([0, 0.03, -0.03, 0.06, -0.06, 0.1, -0.1, 0.14, -0.14].map((slope) => joinRows(read, slope)))]
+  return (seen = await readPieces(rec, pic, boxes))
 }
 
-self.onmessage = async (e: MessageEvent<Picture>) => {
+/** Later looks: only the nutrition table, at full sharpness, so small print on a big photo is not lost. */
+async function readClose(margin: number): Promise<Piece[]> {
+  const [det, rec] = await load()
+  let area = findTable(seen, pic.width, pic.height, margin)
+  if (!area) {
+    // The table was too small to recognise at all: look through the photo in overlapping quarters.
+    const w = pic.width * 0.6, h = pic.height * 0.6
+    const found: Piece[] = []
+    for (const x of [0, pic.width - w]) {
+      for (const y of [0, pic.height - h]) {
+        const part = cut(pic, { x, y, w, h })
+        for (const b of await readPieces(rec, part, await detect(det, part))) found.push({ ...b, x: b.x + Math.floor(x), y: b.y + Math.floor(y) })
+      }
+    }
+    seen = found
+    area = findTable(seen, pic.width, pic.height, margin)
+  }
+  if (!area) return []
+  const part = cut(pic, area)
+  return readPieces(rec, part, await detect(det, part))
+}
+
+export type Look = { picture: Picture } | { margin: number }
+
+self.onmessage = async (e: MessageEvent<Look>) => {
   try {
-    self.postMessage({ texts: await readPicture(e.data) })
+    if ('picture' in e.data) {
+      pic = e.data.picture
+      self.postMessage({ pieces: await readWhole() })
+    } else self.postMessage({ pieces: await readClose(e.data.margin) })
   } catch (error) {
     models = undefined
     self.postMessage({ error: String(error) })

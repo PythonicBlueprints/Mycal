@@ -1,10 +1,11 @@
 import { chooseRows, combine, type LabelReading, type RawReading } from './label'
-import type { Picture } from './textboxes'
+import type { Look } from './reader.worker'
+import { rowings, type Picture, type Piece } from './textboxes'
 
 /** The part of a photo that holds the table, as fractions of its width and height. */
 export interface Box { x: number; y: number; w: number; h: number }
 
-const MAX_SIDE = 2200
+const MAX_SIDE = 3000
 
 function crop(photo: HTMLCanvasElement, box: Box, shrink: number): Picture {
   const sw = Math.max(1, photo.width * box.w)
@@ -22,8 +23,8 @@ function crop(photo: HTMLCanvasElement, box: Box, shrink: number): Picture {
 
 let worker: Worker | undefined
 
-/** Text found in a picture, one table row per line, matched into rows in several ways. Runs off the main thread, on this device. */
-function readText(picture: Picture): Promise<string[]> {
+/** Pieces of text found in a picture. Runs off the main thread, on this device. */
+function readText(look: Look): Promise<Piece[]> {
   worker ??= new Worker(new URL('./reader.worker.ts', import.meta.url), { type: 'module' })
   const w = worker
   return new Promise((resolve, reject) => {
@@ -36,13 +37,13 @@ function readText(picture: Picture): Promise<string[]> {
     w.onmessage = (e) => {
       clearTimeout(timer)
       if (e.data.error) fail(e.data.error)
-      else resolve(e.data.texts)
+      else resolve(e.data.pieces)
     }
     w.onerror = (e) => {
       clearTimeout(timer)
       fail(e.message || 'The label reader could not start')
     }
-    w.postMessage(picture, [picture.data.buffer])
+    w.postMessage(look, 'picture' in look ? [look.picture.data.buffer] : [])
   })
 }
 
@@ -50,9 +51,17 @@ function readText(picture: Picture): Promise<string[]> {
 export async function readLabel(photo: HTMLCanvasElement, box: Box): Promise<LabelReading> {
   const readings: RawReading[] = []
   try {
-    // A second look at another size often recovers what the first one missed.
-    for (const size of [1, 0.6]) {
-      readings.push(chooseRows(await readText(crop(photo, box, size))))
+    const looks: (() => Look)[] = [
+      () => ({ picture: crop(photo, box, 1) }),
+      // Then just the table, close up, framed in two ways.
+      () => ({ margin: 0 }),
+      () => ({ margin: 3 }),
+      // Another size often recovers what the others missed.
+      () => ({ picture: crop(photo, box, 0.6) }),
+    ]
+    for (const look of looks) {
+      const pieces = await readText(look())
+      if (pieces.length) readings.push(chooseRows(rowings(pieces)))
       if (combine(readings).close) break
     }
   } finally {
