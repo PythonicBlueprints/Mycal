@@ -1,4 +1,6 @@
 import raw from './foods.txt?raw'
+import usda from './usda.txt?raw'
+import world from './world.txt?raw'
 import type { Diet, Food } from '../lib/types'
 
 const DIETS: Record<string, Diet> = { v: 'veg', e: 'egg', n: 'nonveg' }
@@ -28,4 +30,14 @@ export function parseFoods(text: string): Food[] {
     })
 }
 
-export const FOODS = parseFoods(raw)
+const WORLD = parseFoods(world)
+
+export const FOODS: Food[] = [
+  ...parseFoods(raw),
+  ...WORLD,
+  ...parseFoods(usda).map((f) => ({ ...f, usda: true })),
+]
+
+/** World cuisines get their own row of filters, apart from kinds of food. */
+export const CUISINES = [...new Set(WORLD.map((f) => f.group))]
+export const KINDS = [...new Set(FOODS.map((f) => f.group))].filter((g) => !CUISINES.includes(g))

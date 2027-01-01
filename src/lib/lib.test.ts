@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { FOODS } from '../data/foods'
+import { CUISINES, FOODS, KINDS } from '../data/foods'
 import { isValidBarcode, parseProduct } from './barcode'
 import { chooseRows, combine, parseLabel } from './label'
 import { entryNutrients, shiftDay, suggestGoal } from './nutrition'
@@ -20,12 +20,35 @@ describe('food table', () => {
 
   it('has calories that agree with the macros', () => {
     const alcohol = /beer|whisky|wine/i
-    const off = FOODS.filter((f) => !alcohol.test(f.name)).filter((f) => {
+    const off = FOODS.filter((f) => !f.usda && !alcohol.test(f.name)).filter((f) => {
       const { kcal, protein, carbs, fat } = f.per100
       const calc = 4 * protein + 4 * carbs + 9 * fat
       return Math.abs(calc - kcal) > Math.max(6, kcal * 0.06)
     })
     expect(off.map((f) => `${f.name}: ${f.per100.kcal} vs ${4 * f.per100.protein + 4 * f.per100.carbs + 9 * f.per100.fat}`)).toEqual([])
+  })
+
+  it('has plausible USDA rows', () => {
+    // USDA uses food-specific energy factors, and alcohol adds calories no macro shows.
+    // Sour fruit, dried tomato and tater tots use lower carb factors too.
+    const own = /wine|cider|seltzer|mimosa|sangria|vinegar|lemon|lime|sun-dried|potato tots/i
+    const off = FOODS.filter((f) => f.usda && !own.test(f.name)).filter((f) => {
+      const { kcal, protein, carbs, fat } = f.per100
+      return Math.abs(4 * protein + 4 * carbs + 9 * fat - kcal) > Math.max(15, kcal * 0.15)
+    })
+    expect(off.map((f) => `${f.name}: ${f.per100.kcal} vs ${4 * f.per100.protein + 4 * f.per100.carbs + 9 * f.per100.fat}`)).toEqual([])
+  })
+
+  it('never shows meat or fish to vegetarians', () => {
+    const meat = /\b(beef|pork|ham|bacon|chicken|turkey|lamb|mutton|meat|steak|sausage|pepperoni|fish|tuna|salmon|shrimp|prawn|crab|duck|lard|caldo)\b/i
+    const wrong = FOODS.filter((f) => f.diet !== 'nonveg' && !/meatless|no meat|meat substitute|steak sauce/i.test(f.name) && meat.test(f.name))
+    expect(wrong.map((f) => f.name)).toEqual([])
+  })
+
+  it('puts every food in a group and every cuisine on the cuisine row', () => {
+    expect(CUISINES).toHaveLength(21)
+    expect(KINDS[0]).toBe('Breads')
+    for (const c of CUISINES) expect(FOODS.filter((f) => f.group === c).length, c).toBeGreaterThan(3)
   })
 })
 
@@ -52,6 +75,23 @@ describe('search', () => {
     ['biryani', 'Chicken biryani'],
     ['dal', 'Dal tadka'],
     ['chai', 'Chai (milk and sugar)'],
+    ['milk', 'Milk (toned)'],
+    ['egg', 'Boiled egg'],
+    ['paneer', 'Paneer (raw)'],
+    ['rice', 'Steamed white rice'],
+    ['chicken curry', 'Chicken curry'],
+    ['momos', 'Fried momos'],
+    ['jollof', 'Jollof rice'],
+    ['bibimbap', 'Bibimbap (beef and egg)'],
+    ['kimchi', 'Kimchi'],
+    ['pho', 'Pho (beef)'],
+    ['paella', 'Paella (seafood)'],
+    ['moussaka', 'Moussaka'],
+    ['empanada', 'Argentine beef empanada'],
+    ['hummus', 'Hummus'],
+    ['injera', 'Injera'],
+    ['croissant', 'Croissant'],
+    ['brie', 'Brie cheese'],
   ])('%s finds %s', (q, name) => expect(top(q, 5)).toContain(name))
   it('returns nothing for nonsense', () => expect(top('xqzvkk')).toEqual([]))
 })

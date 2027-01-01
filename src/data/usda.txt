@@ -1,0 +1,1507 @@
+# USDA FNDDS 2021-2023 (FoodData Central, fdc.nal.usda.gov). Generated; same columns as foods.txt, per 100 g
+## Chinese
+Kung pao chicken | gong bao | Chinese | n | 129 9.8 6.9 7 1.5 | plate=250; bowl=180
+Sweet and sour chicken |  | Chinese | n | 250 10.1 23.9 12.6 1 | plate=250
+Sweet and sour pork | gu lao rou | Chinese | n | 260 8.9 25.5 13.6 1 | plate=250
+Beef with broccoli | beef broccoli | Chinese | n | 160 10.4 5.1 10.6 1.3 | plate=250
+Chop suey (chicken) |  | Chinese | n | 83 9.8 3.8 3.2 0.8 | plate=250
+Egg foo young | fu yung, chinese omelette | Chinese | e | 125 11.7 5.2 6.2 0.3 | piece=90
+Steamed bun (char siu bao) | bao, pork bun | Chinese | n | 273 11.2 39.8 7.6 1.2 | bun=80
+Steamed plain bun (mantou) | bao, chinese bread | Chinese | v | 268 6.7 54.3 2.9 3.4 | bun=60
+Hot and sour soup |  | Chinese | n | 39 2.6 4.3 1.2 0.5 | bowl=250
+Wonton soup |  | Chinese | n | 33 2.4 3 1.3 0.3 | bowl=350
+Egg drop soup |  | Chinese | e | 27 1.2 4.3 0.6 0.4 | bowl=250
+Congee (plain) | rice porridge, jook, kanji | Chinese | v | 39 0.8 8.4 0.1 0.1 | bowl=300
+Lo mein (beef) |  | Chinese | n | 129 9.7 16.2 2.8 1 | plate=300
+Steak teriyaki |  | Chinese | n | 198 28.9 1.9 8.2 0 | serving=183; US cup=244; 100 g=100
+Beef with sweet and sour sauce |  | Chinese | n | 211 9.3 14.2 12.8 0.6 | serving=189; US cup=252; 100 g=100
+Orange chicken |  | Chinese | n | 262 14.5 22.5 12.7 0.8 | serving=189; chicken leg with sauce=156; US cup=252; chicken thigh with sauce=85; 100 g=100
+Sesame chicken |  | Chinese | n | 293 14.3 26.9 14.2 0.7 | serving=189; chicken leg with sauce=156; US cup=252; chicken thigh with sauce=85; 100 g=100
+Sweet and sour shrimp |  | Chinese | n | 172 5.9 16.2 9.2 0.6 | serving=132; US cup=176; shrimp=12; 100 g=100
+Shrimp teriyaki |  | Chinese | n | 120 21.6 3.3 1.6 0 | serving=113; US cup=201; 100 g=100
+Beef chow mein or chop suey with noodles |  | Chinese | n | 129 10.8 11.2 4.9 1.5 | serving=220; 100 g=100
+Pork chow mein or chop suey with noodles |  | Chinese | n | 143 10.4 11.2 6.4 1.5 | serving=220; 100 g=100
+Sweet and sour pork with rice |  | Chinese | n | 187 9.8 16.5 8.8 0.6 | serving=244; 100 g=100
+Chicken chow mein or chop suey with noodles |  | Chinese | n | 131 9.9 11.2 5.4 1.5 | serving=220; 100 g=100
+Shrimp chow mein or chop suey with noodles |  | Chinese | n | 117 9.1 11.4 4 1.5 | serving=220; 100 g=100
+Szechuan beef |  | Chinese | n | 105 7.1 7.3 5.3 1.5 | serving=163; US cup=217; 100 g=100
+Hunan beef |  | Chinese | n | 105 7.1 7.3 5.3 1.5 | serving=163; US cup=217; 100 g=100
+Beef chow mein or chop suey, no noodles |  | Chinese | n | 82 10.8 3.9 2.6 0.8 | serving=165; US cup=220; 100 g=100
+Kung Pao beef |  | Chinese | n | 216 17.9 4.5 14.4 1 | serving=121; US cup=162; 100 g=100
+Stir fried beef and vegetables in soy sauce |  | Chinese | n | 102 10.7 4.4 4.8 1 | serving=121; US cup=162; 100 g=100
+Kung Pao pork |  | Chinese | n | 219 16.9 4.5 14.8 1 | serving=121; US cup=162; 100 g=100
+Moo Shu pork, without Chinese pancake |  | Chinese | n | 153 10.4 4 10.7 0.9 | serving=113; US cup=151; 100 g=100
+Pork chow mein or chop suey, no noodles |  | Chinese | n | 98 10.3 3.9 4.3 0.8 | serving=165; US cup=220; 100 g=100
+General Tso chicken |  | Chinese | n | 295 12.9 24 16.4 0.9 | serving=110; US cup=146; 100 g=100
+Moo Goo Gai Pan |  | Chinese | n | 69 7.1 4.9 2.4 1.4 | serving=162; US cup=216; 100 g=100
+Almond chicken |  | Chinese | n | 195 15.7 4.5 13.2 1.2 | serving=181; US cup=242; 100 g=100
+Shrimp chow mein or chop suey, no noodles |  | Chinese | n | 69 8.8 4.3 1.7 0.8 | serving=165; US cup=220; 100 g=100
+Kung Pao shrimp |  | Chinese | n | 173 13.9 5.3 10.7 1 | serving=121; US cup=162; 100 g=100
+Pho, no meat soup |  | Chinese | n | 37 1.4 5.9 0.9 0.5 | serving=245; 100 g=100
+Chicken egg foo yung |  | Chinese | n | 137 12.8 4.8 7.4 0.3 | serving=131; US cup=175; patty=86; 100 g=100
+Pork egg foo yung |  | Chinese | n | 149 13.3 4.8 8.2 0.3 | serving=131; US cup=175; patty=86; 100 g=100
+Shrimp egg foo yung |  | Chinese | n | 125 11.7 5.2 6.2 0.3 | serving=131; US cup=175; patty=86; 100 g=100
+Beef egg foo yung |  | Chinese | n | 147 13.8 4.8 8.1 0.3 | serving=131; US cup=175; patty=86; 100 g=100
+Egg roll, meatless |  | Chinese | v | 270 5.6 30 14.1 2.3 | serving=100; egg roll=64
+Egg roll, with shrimp |  | Chinese | n | 258 6.7 27.1 13.6 2 | serving=100; US cup=125; egg roll=64
+Egg roll, with chicken |  | Chinese | n | 266 7.6 27 14.1 2 | serving=100; US cup=125; egg roll=64
+Wonton, dumpling or pot sticker, fried |  | Chinese | n | 192 8.8 14 11.1 1.5 | serving=75; item=25; 100 g=100
+Wonton, dumpling or pot sticker, fried, no meat |  | Chinese | e | 192 8.8 14 11.1 1.5 | serving=75; item=25; 100 g=100
+Puffs, fried, crab meat and cream cheese filled |  | Chinese | n | 314 9.4 35.1 15.1 1.2 | serving=100; order=92; US cup=77; puff=23
+Wonton, dumpling or pot sticker, steamed |  | Chinese | n | 113 6.9 11.1 4.6 1.2 | serving=75; item=25; 100 g=100
+Chow fun noodles with meat and vegetables |  | Chinese | n | 102 7.1 11.5 2.7 0.9 | serving=152; 100 g=100
+Chow fun noodles with vegetables, meatless |  | Chinese | e | 74 1.6 14.5 1 1.1 | serving=152; 100 g=100
+Lo mein, meatless |  | Chinese | e | 121 4.8 20.2 2.4 1.3 | serving=200; 100 g=100
+Lo mein, with shrimp |  | Chinese | n | 121 8.6 16.2 2.2 1 | serving=200; 100 g=100
+Lo mein, with pork |  | Chinese | n | 138 9.5 16.2 3.8 1 | serving=200; 100 g=100
+Lo mein, with chicken |  | Chinese | n | 130 9.2 16.2 3.1 1 | serving=200; 100 g=100
+Pad Thai, meatless |  | Chinese | e | 165 5.8 16.3 9.2 1.8 | serving=200; 100 g=100
+Pad Thai with chicken |  | Chinese | n | 154 8.1 14.4 7.5 1.2 | serving=200; 100 g=100
+Pad Thai with seafood |  | Chinese | n | 147 6.8 15 6.8 1.2 | serving=200; 100 g=100
+Pad Thai with meat |  | Chinese | n | 160 8.2 14.7 7.9 1.2 | serving=200; 100 g=100
+Yat Ga Mein with meat, fish, or poultry |  | Chinese | n | 134 10.4 11.2 5.6 1.5 | serving=205; 100 g=100
+Rice, fried, meatless |  | Chinese | v | 174 3.8 32.5 3.2 1.1 | serving=166; 100 g=100
+Rice, fried, with chicken |  | Chinese | n | 173 7.3 27.6 3.7 0.9 | serving=198; 100 g=100
+Rice, fried, with pork |  | Chinese | n | 179 7.6 27.6 4.2 0.9 | serving=198; 100 g=100
+Rice, fried, with beef |  | Chinese | n | 178 7.9 27.6 4.1 0.9 | serving=198; 100 g=100
+Rice, fried, with shrimp |  | Chinese | n | 166 6.7 27.8 3 0.9 | serving=198; 100 g=100
+Sushi roll, avocado |  | Chinese | v | 93 1.8 17.6 1.5 1.4 | serving=180; US cup=150; piece=30; 100 g=100
+Sushi roll, eel |  | Chinese | n | 116 6 15.3 3 0.7 | serving=180; US cup=150; piece=30; 100 g=100
+Sushi roll, salmon |  | Chinese | n | 103 6.9 15.3 1.3 0.7 | serving=180; US cup=150; piece=30; 100 g=100
+Sushi roll, shrimp |  | Chinese | n | 100 7 15.7 0.6 0.7 | serving=180; US cup=150; piece=30; 100 g=100
+Sushi roll, tuna |  | Chinese | n | 97 7.4 15.3 0.3 0.7 | serving=180; US cup=150; piece=30; 100 g=100
+Sushi, topped with eel |  | Chinese | n | 126 7.6 13.4 4.2 0.6 | serving=210; US cup=140; piece=35; 100 g=100
+Sushi, topped with shrimp |  | Chinese | n | 103 9.1 13.9 0.7 0.6 | serving=210; US cup=140; piece=35; 100 g=100
+Sushi, topped with egg |  | Chinese | e | 119 7.3 10.2 5.2 0.4 | serving=200; US cup=150; piece=50; 100 g=100
+Ramen noodles, water added soup |  | Chinese | n | 66 1.5 9 2.6 0.4 | serving=245; individual container=440; 100 g=100
+Ramen bowl with beef |  | Chinese | n | 137 6.8 15.4 5.2 1 | serving=245; 100 g=100
+Ramen bowl with chicken |  | Chinese | n | 126 7 15.4 3.9 1 | serving=245; 100 g=100
+Ramen bowl with fish |  | Chinese | n | 112 5.8 15.4 2.9 1 | serving=245; 100 g=100
+Ramen bowl, vegetarian |  | Chinese | v | 108 4 15.6 3.3 1.1 | serving=245; 100 g=100
+Ramen bowl with meat and egg |  | Chinese | n | 127 7.1 14 4.6 0.9 | serving=245; 100 g=100
+Ramen bowl, vegetarian with egg |  | Chinese | e | 112 4.8 14.1 4 1 | serving=245; 100 g=100
+Green beans, cooked, Szechuan-style |  | Chinese | v | 106 2.5 8.4 7 3 | serving=93; bean=6; US cup=185; 100 g=100
+Chow mein or chop suey, meatless, no noodles |  | Chinese | e | 43 1.3 5.7 1.7 1.2 | serving=165; US cup=220; 100 g=100
+Chow mein or chop suey, meatless, with noodles |  | Chinese | e | 117 3 15.7 5 2.1 | serving=220; 100 g=100
+Seaweed soup |  | Chinese | n | 37 3.7 1.5 1.9 0.2 | serving=245; 100 g=100
+## Japanese
+Salmon nigiri | sushi | Japanese | n | 107 8.9 13.4 1.7 0.6 | piece=32; 6 pieces=192
+Tuna nigiri | sushi | Japanese | n | 100 9.7 13.4 0.3 0.6 | piece=32; 6 pieces=192
+California roll | sushi, maki | Japanese | n | 94 2.9 18.4 0.7 1 | piece=28; 8 pieces=224
+Cucumber roll | kappa maki, veg sushi | Japanese | v | 93 1.8 17.6 1.5 1.4 | piece=18; 6 pieces=108
+Chicken teriyaki |  | Japanese | n | 163 25.7 1.6 6 0 | serving=180
+Vegetable tempura |  | Japanese | e | 239 3.8 20.4 15.8 1.6 | serving=150
+Miso soup |  | Japanese | n | 24 2.2 2.3 0.8 0.6 | bowl=220
+Edamame | soybean pods | Japanese | v | 140 11.5 8.6 7.6 5 | bowl (shelled)=100
+## Korean
+Kimchi |  | Korean | n | 15 1.1 2.4 0.5 1.6 | serving=50
+Samgyeopsal (grilled pork belly) |  | Korean | n | 404 26.6 0 32.2 0 | serving=150
+Tteokbokki | topokki, rice cake | Korean | n | 131 4.1 19.6 4 0.8 | bowl=300
+## Southeast Asian
+Pho (beef) | pho bo, vietnamese noodle soup | Southeast Asian | n | 77 5.8 5.6 3.3 0.4 | bowl=650
+## Middle Eastern
+Tabbouleh | tabouli | Middle Eastern | v | 127 1.6 9.7 9.7 1.8 | bowl=150
+Pita bread | pitta | Middle Eastern | v | 275 9.1 55.7 1.2 2.2 | pita=60
+Dolma (stuffed grape leaves) | dolmades, warak enab | Middle Eastern | v | 168 2.3 13.9 12 3.1 | piece=25; 5 pieces=125
+Baklava |  | Middle Eastern | v | 440 6.6 37.6 29.3 2.5 | piece=45
+## African
+Fufu | foofoo, cassava | African | v | 166 1.5 33.6 3 3.1 | ball=240
+Injera | ethiopian flatbread | African | v | 93 2.5 19.4 0.7 2.8 | piece=150; half=75
+Couscous (cooked) |  | African | v | 111 3.8 23.1 0.2 1.4 | serving=180
+## Italian
+Cheese ravioli with tomato sauce |  | Italian | e | 98 4 15.2 2.3 1.2 | plate=300
+Minestrone |  | Italian | n | 40 1.7 7.3 0.5 1.5 | bowl=300
+Bruschetta |  | Italian | v | 171 4.3 21.3 7.6 1.5 | piece=50
+Focaccia |  | Italian | v | 249 8.8 35.8 7.9 1.8 | piece=80
+Calzone |  | Italian | n | 343 14.8 31.3 17.7 1.4 | calzone=300
+Aubergine parmigiana | eggplant parmesan, melanzane | Italian | v | 155 7 9 10.5 1.9 | serving=250
+Chicken parmigiana | chicken parmesan, parma | Italian | n | 174 16.2 8.3 8.3 0.8 | serving=250
+Tiramisu |  | Italian | e | 353 5.7 29.4 23.9 0.6 | slice=120
+Pizza, cheese, stuffed crust |  | Italian | e | 274 12.2 30 11.6 1.7 | serving=296; personal size pizza=240; piece=100; medium pizza=800
+Pizza, extra cheese, thin crust |  | Italian | v | 268 12.1 31.7 10.3 2.2 | serving=184; personal size pizza=136; piece=66; small pizza=377; 100 g=100
+Pizza, extra cheese, thick crust |  | Italian | v | 272 11.4 31.8 11 2.1 | serving=282; personal size pizza=232; french bread=154; piece=99; 100 g=100
+Pizza with cheese and extra vegetables, thin crust |  | Italian | v | 208 8.7 26 7.8 2.1 | serving=240; personal size pizza=175; piece=120; small pizza=394; 100 g=100
+Pizza with cheese and extra vegetables, medium crust |  | Italian | v | 221 9.3 27.6 8.2 2.1 | serving=304; personal size pizza=223; piece=152; small pizza=503; 100 g=100
+Pizza with cheese and extra vegetables, thick crust |  | Italian | v | 240 9.5 29.4 9.5 2.1 | serving=310; personal size pizza=252; french bread=171; piece=105; 100 g=100
+Pizza with pepperoni, stuffed crust |  | Italian | n | 296 12.9 27.2 15 1.5 | serving=328; personal size pizza=240; piece=110; medium pizza=883; 100 g=100
+Pizza with extra meat, thin crust |  | Italian | n | 277 14.7 24.2 13.4 1.7 | serving=240; personal size pizza=175; piece=81; small pizza=487; 100 g=100
+Pizza with extra meat, medium crust |  | Italian | n | 274 13.8 26.6 12.4 1.8 | serving=300; personal size pizza=223; piece=150; small pizza=606; 100 g=100
+Pizza with extra meat, thick crust |  | Italian | n | 278 13.3 26.6 13 1.8 | serving=332; personal size pizza=283; french bread=184; piece=177; 100 g=100
+Pizza with extra meat and extra vegetables, thin crust |  | Italian | n | 222 11.4 23.7 9.2 1.9 | serving=258; personal size pizza=189; piece=88; small pizza=526; 100 g=100
+Pizza with extra meat and extra vegetables, thick crust |  | Italian | n | 239 11 26.4 10 1.9 | serving=346; personal size pizza=278; french bread=192; piece=173; 100 g=100
+Pizza with extra meat and extra vegetables, medium crust |  | Italian | n | 233 11.4 26 9.3 2 | serving=318; personal size pizza=235; piece=117; small pizza=641; 100 g=100
+Pizza with beans and vegetables, thin crust |  | Italian | v | 203 9.3 26.9 6.6 3.2 | serving=258; personal size pizza=189; piece=88; small pizza=526; 100 g=100
+Pizza with beans and vegetables, thick crust |  | Italian | v | 225 9.5 28.6 8.2 2.8 | serving=346; personal size pizza=278; french bread=192; piece=181; 100 g=100
+Calzone, with cheese, meatless |  | Italian | v | 389 17.6 29.5 22.5 1.3 | serving=106; calzone=424; 100 g=100
+Pizza rolls |  | Italian | n | 345 9.2 53.4 10.5 1.3 | serving=85; US cup=119; bagel bite=22; pizza bite=14; 100 g=100
+Gnocchi, cheese |  | Italian | e | 178 8.5 9.4 12 0.2 | serving=70; 100 g=100
+Gnocchi, potato |  | Italian | e | 135 2.4 17.2 6.3 1 | serving=188; piece=26; 100 g=100
+Lasagna with meat |  | Italian | n | 139 7.5 16.2 5 1.6 | serving=250; piece=206; 100 g=100
+Lasagna with meat and spinach |  | Italian | n | 207 13.3 13.8 10.8 1.1 | serving=250; piece=206; lasagna=1235; 100 g=100
+Lasagna with chicken |  | Italian | n | 205 13.7 14 10.4 1 | serving=250; piece=232; 100 g=100
+Lasagna, with chicken, and spinach |  | Italian | n | 201 13.5 13.8 10.1 1.1 | serving=250; piece=206; lasagna=1235; 100 g=100
+Lasagna, meatless |  | Italian | v | 130 6.5 13.8 5.3 1.7 | serving=250; piece=256; lasagna=2048; 100 g=100
+Lasagna, meatless, with vegetables |  | Italian | v | 188 11.2 14.5 9.4 1.2 | serving=250; piece=256; lasagna=2048; 100 g=100
+Ravioli, cheese and spinach filled, with tomato sauce |  | Italian | e | 117 5.2 16.8 3.4 1.2 | serving=250; piece=38; 100 g=100
+Cheese Manicotti with tomato sauce |  | Italian | e | 153 7.6 16.2 6.6 0.9 | serving=235; manicotti=143; 100 g=100
+Manicotti, vegetable- and cheese-filled, with tomato sauce, meatless |  | Italian | e | 135 6.4 15.9 5.2 1 | serving=235; manicotti=143; 100 g=100
+Meat Tortellini with tomato sauce |  | Italian | n | 134 6.6 15.8 4.9 1 | serving=210; 100 g=100
+Cheese Tortellini with tomato sauce |  | Italian | e | 149 6.2 23 3.6 1.6 | serving=250; 100 g=100
+Spinach Tortellini with tomato sauce |  | Italian | e | 121 4.5 16.1 4.4 1.2 | serving=200; 100 g=100
+Macaroni or pasta salad with tuna |  | Italian | n | 200 6.7 20.9 9.9 1.2 | serving=136; US cup=204; 100 g=100
+Macaroni or pasta salad with chicken |  | Italian | n | 213 7.8 20.9 10.8 1.2 | serving=136; US cup=204; 100 g=100
+Macaroni or pasta salad with cheese |  | Italian | e | 246 6.9 21.8 14.4 1.3 | serving=136; US cup=204; 100 g=100
+Noodle pudding |  | Italian | e | 209 5.9 31 7.4 1.6 | serving=100; US cup=200
+Spaghetti sauce |  | Italian | v | 51 1.4 8.1 1.5 1.8 | serving=65; US cup=260; 100 g=100
+Vodka sauce with tomatoes and cream |  | Italian | v | 75 1.1 3.6 6.6 1.3 | serving=65; US cup=260; 100 g=100
+## French
+Ratatouille |  | French | v | 67 1.1 5.8 4.7 1.9 | serving=200
+French onion soup |  | French | n | 108 5.5 11.8 4.5 1.1 | bowl=300
+Crepe (plain) |  | French | e | 224 8.8 22 11.3 0.6 | crepe=60
+Bouillabaisse | fish stew | French | n | 67 8.2 1.6 3 0.3 | bowl=400
+Baguette | french bread | French | v | 272 10.8 51.9 2.4 2.2 | piece=60; half=125
+Pain au chocolat | chocolate croissant | French | v | 421 7.4 49.4 22.8 3.3 | piece=70
+## British & Irish
+Shepherd's pie | cottage pie | British & Irish | n | 123 7.6 8.7 6.3 1.5 | serving=300
+Roast beef |  | British & Irish | n | 206 29.1 0 9.7 0 | 3 slices=100
+Trifle |  | British & Irish | n | 169 3.5 23.2 7.2 0.4 | serving=150
+## Spanish & Portuguese
+Paella (seafood) |  | Spanish & Portuguese | n | 143 8 16.4 4.8 0.7 | plate=350
+Gazpacho | cold tomato soup | Spanish & Portuguese | v | 26 0.8 4.5 0.6 1 | bowl=250
+Churros |  | Spanish & Portuguese | e | 419 6 48.9 22.2 2.6 | piece=30; 5 pieces=150
+## Central European
+Bratwurst | german sausage | Central European | n | 333 13.7 2.9 29.2 0 | sausage=100
+Soft pretzel | brezel | Central European | v | 345 8 69.4 4 1.7 | pretzel=90
+Sauerkraut |  | Central European | v | 40 0.9 4.2 2.5 2.8 | serving=140
+Potato pancakes | latkes, kartoffelpuffer, rosti | Central European | e | 196 4.5 20.6 10.8 2.2 | piece=60
+German potato salad |  | Central European | n | 108 2.9 17.2 3.2 1.9 | serving=180
+Black Forest cake |  | Central European | e | 228 3.5 31.3 10.7 1.7 | slice=120
+Apple strudel | apfelstrudel | Central European | v | 281 2 37.2 14.1 0.8 | slice=130
+Cheese fondue | swiss | Central European | v | 276 19.3 1.9 21.2 0 | serving=150; 100 g=100
+## Eastern European
+Borscht (vegetarian) | beetroot soup | Eastern European | v | 20 0.5 3.9 0.4 0.8 | bowl=350
+Pierogi (potato and cheese) | polish dumplings | Eastern European | e | 195 5.3 29.6 6.1 0.9 | piece=35; 6 pieces=210
+Beef stroganoff |  | Eastern European | n | 150 10.1 6.2 9.3 0.7 | serving=250
+Chicken Kiev | kyiv | Eastern European | n | 280 21.3 5.5 19.2 0.1 | piece=170
+Cabbage rolls (golubtsi) | sarma, golabki | Eastern European | n | 114 8.3 8.8 5.1 1.3 | roll=150
+Kielbasa | polish sausage | Eastern European | n | 337 12.4 5 29.7 0 | serving=85
+## Greek
+Gyro (pork, pita) | gyros | Greek | n | 184 11.2 18.8 6.8 1 | wrap=280
+Spanakopita | spinach pie | Greek | v | 212 8.3 10.4 15.2 1 | piece=130
+Tzatziki |  | Greek | v | 91 5.2 4.1 6 0.2 | tablespoon=15; bowl=100
+## Nordic
+Swedish meatballs with cream sauce | kottbullar | Nordic | n | 170 12.5 6.3 10.3 0.2 | serving=220
+Cinnamon bun | kanelbulle, cinnamon roll | Nordic | e | 372 6.2 50.9 16.4 2.4 | bun=85
+## Mexican
+Tacos (beef) | carne asada | Mexican | n | 249 15.5 15.3 13.9 2.1 | taco=90
+Tacos (fish) |  | Mexican | n | 275 11.6 23 15.3 2.5 | taco=110
+Tacos (bean) | veg taco | Mexican | v | 167 5 24 6.2 4.5 | taco=90
+Burrito (beef) |  | Mexican | n | 267 13.3 28.3 10.7 2 | burrito=350
+Burrito bowl (chicken) | chipotle | Mexican | n | 155 12.5 14.2 5 0.2 | bowl=500
+Enchiladas (chicken) |  | Mexican | n | 178 10 14.6 9 2.3 | piece=140
+Enchiladas (cheese) |  | Mexican | v | 165 6.4 17.3 8.2 3.1 | piece=130
+Fajitas (chicken) |  | Mexican | n | 206 11.3 18 9.8 1.5 | serving=300
+Chicken tamale |  | Mexican | n | 174 7.4 15.8 9 2.4 | tamale=140
+Pozole |  | Mexican | n | 43 3.4 4.6 1.2 0.9 | bowl=450
+Chilaquiles |  | Mexican | e | 195 10.6 14.9 10.7 2.1 | plate=300
+Huevos rancheros |  | Mexican | e | 121 6.7 8.8 6.7 1.7 | plate=300
+Chiles rellenos |  | Mexican | e | 228 7.8 10.4 17.2 0.7 | piece=150
+Guacamole | avocado dip | Mexican | v | 155 1.9 8.4 14.2 6.5 | tablespoon=15; bowl=100
+Salsa (tomato) | pico de gallo | Mexican | v | 17 0.7 3.7 0.1 1.1 | tablespoon=16; bowl=100
+Refried beans | frijoles | Mexican | n | 90 5 13.6 2 3.7 | serving=125
+Mexican rice | spanish rice | Mexican | v | 115 2.9 19.6 2.6 1.1 | serving=180
+Corn tortilla |  | Mexican | v | 218 5.7 44.6 2.9 6.3 | tortilla=26
+Flour tortilla |  | Mexican | v | 306 8.2 49.4 8 3.5 | tortilla=45
+Tres leches cake |  | Mexican | e | 270 6.4 42 8.7 0.3 | slice=130
+Beef taco filling: beef, cheese, tomato, taco sauce |  | Mexican | n | 181 13 6.4 11.3 0.9 | serving=153; US cup=204; 100 g=100
+Gordita/sope shell, plain, no filling |  | Mexican | v | 260 3.9 37.2 11.2 2.9 | serving=47; US cup=100
+Taco shell, corn |  | Mexican | v | 476 6.4 63.5 21.8 6.7 | serving=54; medium=28; small=18; 100 g=100
+Taco shell, flour |  | Mexican | v | 511 8.8 53.2 29.1 3.8 | serving=45; small=33; large=71; 100 g=100
+Frito pie |  | Mexican | n | 328 10 26.3 21 2.9 | serving=150; 100 g=100
+Mexican pizza |  | Mexican | n | 249 15.5 15.3 13.9 2.1 | serving=100; US cup=120
+Enchilada, beef |  | Mexican | n | 191 9.8 14.6 10.5 2.3 | serving=150; US cup=170; 100 g=100
+Enchilada, pork |  | Mexican | n | 192 9.5 14.6 10.7 2.3 | serving=150; US cup=170; 100 g=100
+Tamale, beef |  | Mexican | n | 174 7.4 15.8 9 2.4 | serving=140; US cup=170; 100 g=100
+Tamale, pork |  | Mexican | n | 174 7.4 15.8 9 2.4 | serving=140; US cup=170; 100 g=100
+Tamale, no meat |  | Mexican | v | 186 3.5 26.7 7.2 3.2 | serving=140; US cup=170; 100 g=100
+Nachos, cheese only |  | Mexican | v | 266 4.5 27.8 15.7 2 | serving=125; US cup=135; chip=7; item=250; 100 g=100
+Nachos, beef or pork |  | Mexican | n | 265 10.7 19.9 16 1.4 | serving=125; US cup=135; chip=7; item=250; 100 g=100
+Nachos, beef or pork, with beans |  | Mexican | n | 220 9.3 18.3 12.4 2 | serving=125; US cup=135; chip=7; order=250; 100 g=100
+Nachos, chicken |  | Mexican | n | 242 11.2 19.9 13.3 1.4 | serving=125; US cup=135; chip=7; order=250; 100 g=100
+Nachos, chicken, with beans |  | Mexican | n | 203 9.6 18.3 10.5 2 | serving=125; US cup=135; chip=7; item=250; 100 g=100
+Nachos, with beans |  | Mexican | v | 210 4.6 23.3 11.4 2.5 | serving=125; US cup=135; chip=7; item=250; 100 g=100
+Gordita, cheese only |  | Mexican | v | 324 10.6 22.4 21.6 1.7 | serving=125; US cup=120; 100 g=100
+Gordita, with beans |  | Mexican | v | 207 5.8 20.2 11.8 2.9 | serving=175; US cup=120; 100 g=100
+Gordita, meat |  | Mexican | n | 296 17 13.1 19.4 1 | serving=175; US cup=120; 100 g=100
+Gordita, meat, with beans |  | Mexican | n | 252 11.4 16.6 15.6 2 | serving=175; US cup=120; 100 g=100
+Chimichanga, meat |  | Mexican | n | 324 12.1 25.8 18.8 1.8 | serving=190; US cup=120; 100 g=100
+Chimichanga, with beans |  | Mexican | v | 260 7.4 26.8 13.8 4.4 | serving=190; US cup=120; 100 g=100
+Chimichanga, chicken |  | Mexican | n | 304 12.5 25.8 16.4 1.8 | serving=190; US cup=120; 100 g=100
+Quesadilla, cheese only |  | Mexican | v | 316 13.4 28.6 16.2 2 | serving=60; triangular piece=30; US cup=95; full circle=120; 100 g=100
+Quesadilla, beef or pork |  | Mexican | n | 305 14.1 27.3 15.1 1.9 | serving=70; US cup=95; triangular piece=35; full circle=140; 100 g=100
+Quesadilla, chicken |  | Mexican | n | 287 14.4 27.3 13 1.9 | serving=70; US cup=95; triangular piece=35; full circle=140; 100 g=100
+Quesadilla, with vegetables |  | Mexican | v | 253 8.1 29.2 11.3 2.2 | serving=70; US cup=95; triangular piece=35; full circle=140; 100 g=100
+Quesadilla, beef or pork, with vegetables |  | Mexican | n | 279 11.1 28.2 13.2 2.1 | serving=80; US cup=95; triangular piece=40; full circle=160; 100 g=100
+Quesadilla, chicken, with vegetables |  | Mexican | n | 270 11.3 28.2 12.1 2.1 | serving=80; US cup=95; triangular piece=40; full circle=160; 100 g=100
+Taquito, cheese only |  | Mexican | v | 309 11.2 32.2 15.3 3.3 | serving=70; large taquito=105; US cup=120; 100 g=100
+Taquito, beef or pork |  | Mexican | n | 287 12.2 31.6 12.5 3.3 | serving=70; large taquito=105; US cup=120; 100 g=100
+Taquito, chicken |  | Mexican | n | 269 12.5 31.6 10.4 3.3 | serving=70; flauta=105; US cup=120; 100 g=100
+Fajita, beef or pork |  | Mexican | n | 231 12.1 18 12.2 1.5 | serving=95; US cup=120; 100 g=100
+Fajita, shrimp |  | Mexican | n | 189 8.3 18.4 8.9 1.5 | serving=95; US cup=120; 100 g=100
+Fajita, vegetable |  | Mexican | v | 166 3.2 20.4 7.8 2 | serving=95; US cup=120; 100 g=100
+Pupusa, cheese only |  | Mexican | v | 256 11.7 22.4 13.2 2.9 | serving=100; US cup=170
+Pupusa, meat |  | Mexican | n | 232 11.5 23 10.4 2.6 | serving=130; US cup=170; 100 g=100
+Pupusa, meat, with beans |  | Mexican | n | 230 8.6 27.3 9.7 4.2 | serving=130; US cup=170; 100 g=100
+Chiles rellenos, filled with meat and cheese |  | Mexican | n | 230 9 9.7 17.2 0.7 | serving=143; US cup=176; 100 g=100
+## Latin American
+Cheese empanada | empanadas | Latin American | e | 265 5.8 31.5 13.2 3.4 | piece=85
+Dulce de leche |  | Latin American | v | 315 6.8 55.4 7.3 0 | tablespoon=19
+Ceviche | peruvian | Latin American | n | 63 10.5 3.6 0.8 0.5 | serving=200
+Pupusa (cheese and bean) | salvadoran | Latin American | v | 229 5.6 31.5 9 5.8 | pupusa=120
+Gallo pinto | costa rican rice and beans | Latin American | v | 167 6.1 25.8 4.4 5.2 | serving=200
+## Caribbean
+Cuban sandwich | cubano | Caribbean | n | 228 15.9 16.3 10.7 0.8 | sandwich=260
+## American
+Mac and cheese | macaroni cheese | American | v | 223 8.7 23.1 10.5 1.2 | bowl=220
+Cheeseburger |  | American | n | 296 17.9 18.7 16.2 0.6 | burger=180
+Clam chowder | new england | American | n | 93 3.1 9.2 4.8 1 | bowl=300
+Gumbo | louisiana | American | n | 89 8.2 6.5 3.4 0.9 | bowl=350
+Jambalaya | louisiana | American | n | 161 13.8 8.7 8 0.7 | plate=350
+Club sandwich |  | American | n | 222 15.1 23.1 7.5 1 | sandwich=270
+BLT sandwich | bacon lettuce tomato | American | n | 231 10.9 29.7 7.5 1.7 | sandwich=170
+Grilled cheese sandwich |  | American | v | 343 11 28.1 20.8 1.2 | sandwich=120
+Peanut butter and jelly sandwich | pbj | American | v | 361 11.4 45.2 16.6 2.8 | sandwich=110
+Tuna salad sandwich |  | American | n | 218 9.9 18.3 11.8 1 | sandwich=190
+Mashed potato |  | American | v | 114 2.1 17.6 4.1 1.2 | serving=200
+Coleslaw |  | American | e | 117 0.9 10.4 8 1.9 | serving=120
+Biscuits and gravy |  | American | n | 224 6.2 17 14.7 0.8 | serving=250
+Waffle |  | American | e | 373 8.7 41.5 18.8 2.5 | waffle=75
+French toast |  | American | e | 273 10.4 32.3 11.4 1.2 | slice=65
+Apple pie |  | American | v | 296 2.7 37.6 15.3 1.8 | slice=125
+Pumpkin pie |  | American | e | 249 4.8 36.3 9.8 1.7 | slice=130
+Brownie |  | American | e | 405 4.8 63.9 16.3 2.1 | piece=55
+Chocolate chip cookie |  | American | e | 492 5.1 65.4 24.7 2 | cookie=30
+Glazed doughnut | donut | American | e | 421 6.1 47.9 22.7 2.1 | doughnut=60
+## Cheese & dairy
+Milk, whole |  | Cheese & dairy | v | 61 3.3 4.6 3.2 0 | serving=244; 100 g=100
+Milk, lactose free, whole |  | Cheese & dairy | v | 61 3.3 4.6 3.2 0 | serving=244; 100 g=100
+Buttermilk |  | Cheese & dairy | v | 43 3.5 4.8 1.1 0 | serving=244; 100 g=100
+Kefir |  | Cheese & dairy | v | 52 3.6 7.5 1 0 | serving=244; 100 g=100
+Goat milk |  | Cheese & dairy | v | 69 3.6 4.5 4.1 0 | serving=244; 100 g=100
+Soy milk, sweetened |  | Cheese & dairy | v | 53 3.4 5.2 2 0 | serving=244; 100 g=100
+Soy milk, chocolate |  | Cheese & dairy | v | 64 3.4 8.3 2 0.1 | serving=244; 100 g=100
+Almond milk, sweetened |  | Cheese & dairy | v | 30 0.5 4.3 1.2 0 | serving=244; 100 g=100
+Almond milk, chocolate |  | Cheese & dairy | v | 43 0.6 7.4 1.2 0.1 | serving=244; 100 g=100
+Rice milk |  | Cheese & dairy | v | 47 0.3 9.2 1 0.3 | serving=244; 100 g=100
+Oat milk |  | Cheese & dairy | v | 45 0.7 5.4 2.3 0.5 | serving=244; 100 g=100
+Coconut milk |  | Cheese & dairy | v | 31 0.2 2.9 2.1 0 | serving=244; 100 g=100
+Yogurt, whole milk, plain |  | Cheese & dairy | v | 78 3.8 5.6 4.5 0 | serving=170; US cup=245; 100 g=100
+Yogurt, Greek, whole milk, plain |  | Cheese & dairy | v | 94 8.8 4.8 4.4 0 | serving=150; US cup=245; 100 g=100
+Yogurt, whole milk, fruit |  | Cheese & dairy | v | 106 3.3 14.4 3.9 0.2 | serving=170; US cup=245; 100 g=100
+Yogurt, Greek, whole milk, fruit |  | Cheese & dairy | v | 114 7.8 11.8 3.9 0.1 | serving=150; US cup=245; 100 g=100
+Yogurt, Greek, with oats |  | Cheese & dairy | v | 149 9.2 20 3.7 1.5 | serving=150; US cup=245; 100 g=100
+Yogurt, liquid |  | Cheese & dairy | v | 74 3.6 12.6 1.1 0.1 | serving=150; US cup=245; 100 g=100
+Yogurt parfait, with fruit |  | Cheese & dairy | v | 104 5.2 16.1 2.2 1.3 | serving=150; 100 g=100
+Cream, half and half |  | Cheese & dairy | v | 131 3.1 4.3 11.5 0 | serving=20; US cup=240; 100 g=100
+Cream, half and half, flavored |  | Cheese & dairy | v | 130 3.1 4.5 11.3 0 | serving=30; US cup=240; 100 g=100
+Cream, heavy |  | Cheese & dairy | v | 343 2 3.8 35.6 0 | serving=20; US cup=240; 100 g=100
+Blue or Roquefort cheese |  | Cheese & dairy | v | 353 21.4 2.3 28.7 0 | serving=21; cracker-size slice=9; 100 g=100
+Brick cheese |  | Cheese & dairy | v | 371 23.2 2.8 29.7 0 | serving=21; cracker-size slice=9; US cup=132; 100 g=100
+Camembert cheese |  | Cheese & dairy | v | 300 19.8 0.5 24.3 0 | serving=21; US cup=246; 100 g=100
+Brie cheese |  | Cheese & dairy | v | 334 20.8 0.5 27.7 0 | serving=21; US cup=240; 100 g=100
+Cheddar cheese |  | Cheese & dairy | v | 409 23.3 2.4 34 0 | serving=21; stick=28; cracker-size slice=9; US cup=132; 100 g=100
+Colby cheese |  | Cheese & dairy | v | 394 23.8 2.6 32.1 0 | serving=21; stick=28; cracker-size slice=9; US cup=244; 100 g=100
+Colby Jack cheese |  | Cheese & dairy | v | 393 23.2 2.2 32.4 0 | serving=21; stick=28; cracker-size slice=9; US cup=132; 100 g=100
+Feta cheese |  | Cheese & dairy | v | 273 19.7 5.6 19.1 0 | serving=21; 100 g=100
+Fontina cheese |  | Cheese & dairy | v | 389 25.6 1.6 31.1 0 | serving=21; cracker-size slice=9; US cup=132; 100 g=100
+Goat cheese |  | Cheese & dairy | v | 364 21.6 0.1 29.8 0 | serving=21; 100 g=100
+Gouda or Edam cheese |  | Cheese & dairy | v | 356 24.9 2.2 27.4 0 | serving=21; cracker-size slice=9; US cup=132; 100 g=100
+Gruyere cheese |  | Cheese & dairy | v | 413 29.8 0.4 32.3 0 | serving=21; cracker-size slice=9; US cup=132; 100 g=100
+Limburger cheese |  | Cheese & dairy | v | 327 20 0.5 27.2 0 | serving=21; box=113; US cup=134; 100 g=100
+Monterey cheese |  | Cheese & dairy | v | 392 22.6 1.9 32.6 0 | serving=21; cracker-size slice=9; US cup=132; 100 g=100
+Mozzarella cheese (part skim) |  | Cheese & dairy | v | 296 23.7 4.4 20.4 0 | serving=21; stick=28; cracker-size slice=9; string=5; 100 g=100
+Muenster cheese |  | Cheese & dairy | v | 368 23.4 1.1 30 0 | serving=21; cracker-size slice=9; US cup=132; 100 g=100
+Parmesan cheese, grated |  | Cheese & dairy | v | 412 29.9 8.4 28.8 0 | serving=6; US cup=100
+Parmesan cheese |  | Cheese & dairy | v | 412 29.9 8.4 28.8 0 | serving=5; 100 g=100
+Port du Salut cheese |  | Cheese & dairy | v | 356 24.9 2.2 27.4 0 | serving=21; cracker-size slice=9; US cup=113; 100 g=100
+Provolone cheese |  | Cheese & dairy | v | 357 23.4 2.5 28.1 0 | serving=21; cracker-size slice=9; US cup=132; 100 g=100
+Swiss cheese |  | Cheese & dairy | v | 393 27 1.4 31 0 | serving=21; cracker-size slice=9; US cup=244; 100 g=100
+Mexican blend cheese |  | Cheese & dairy | v | 362 21.9 2.4 29.3 0 | serving=21; US cup=244; 100 g=100
+Queso Anejo, aged Mexican cheese |  | Cheese & dairy | v | 373 21.4 4.6 30 0 | serving=21; 100 g=100
+Queso Asadero |  | Cheese & dairy | v | 297 22.1 2.4 22.1 0 | serving=21; cracker-size slice=9; US cup=113; 100 g=100
+Queso Fresco |  | Cheese & dairy | v | 298 18.9 3 23.4 0 | serving=21; cracker-size slice=9; US cup=135; 100 g=100
+Queso cotija |  | Cheese & dairy | v | 351 23.8 2.7 27.2 0 | serving=21; tablespoon=6; US cup=100
+Cottage cheese |  | Cheese & dairy | v | 103 11.6 4.6 4.2 0 | serving=105; US cup=210; 100 g=100
+Farmer's cheese |  | Cheese & dairy | v | 148 11 4.3 9.7 0 | serving=105; US cup=210; 100 g=100
+Ricotta cheese |  | Cheese & dairy | v | 148 9.6 6 9.5 0 | serving=123; US cup=246; 100 g=100
+American cheese |  | Cheese & dairy | v | 340 16.8 7.2 27.2 0 | serving=21; stick=28; cracker-size slice=9; US cup=113; 100 g=100
+Cheese ball |  | Cheese & dairy | v | 441 17.9 4.8 38.9 1.2 | serving=30; tablespoon=15; 100 g=100
+Yogurt, soy |  | Cheese & dairy | v | 90 4.8 12.3 2.6 0.9 | serving=170; US cup=245; 100 g=100
+Coconut milk, used in cooking |  | Cheese & dairy | v | 230 2.3 5.5 23.8 2.2 | serving=30; 100 g=100
+Yogurt, coconut milk |  | Cheese & dairy | v | 108 2.4 12.9 5.6 1.2 | serving=150; US cup=226; 100 g=100
+Yogurt, almond milk |  | Cheese & dairy | v | 128 3 13 7 1.5 | serving=150; US cup=226; 100 g=100
+Lard |  | Cheese & dairy | n | 902 0 0 100 0 | serving=12; US cup=192; 100 g=100
+Honey butter |  | Cheese & dairy | v | 485 0.5 48.5 33.8 0.1 | serving=14; US cup=224; 100 g=100
+## Sauces & pickles
+Chipotle dip, yogurt based |  | Sauces & pickles | v | 189 7.9 3.3 16 0 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Onion dip, yogurt based |  | Sauces & pickles | v | 160 6.8 4.1 12.9 0.2 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Ranch dip, yogurt based |  | Sauces & pickles | e | 195 8.5 4.1 16.1 0.3 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Spinach dip, yogurt based |  | Sauces & pickles | v | 159 7 3.6 13 0.3 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Vegetable dip, yogurt based |  | Sauces & pickles | v | 191 8.2 3.8 16 0.3 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Chipotle dip, regular |  | Sauces & pickles | v | 426 2 3.1 45.1 0 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Onion dip, regular |  | Sauces & pickles | v | 346 2.1 3.9 35.8 0.2 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Ranch dip, regular |  | Sauces & pickles | e | 432 2.5 3.9 45.2 0.3 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Spinach dip, regular |  | Sauces & pickles | e | 345 2.4 3.4 35.8 0.3 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Vegetable dip, regular |  | Sauces & pickles | v | 429 2.2 3.6 45.1 0.3 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Artichoke dip |  | Sauces & pickles | e | 331 3.9 5.8 32.7 0.9 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Spinach and artichoke dip |  | Sauces & pickles | e | 329 4.2 5.1 32.8 1.2 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Seafood dip |  | Sauces & pickles | n | 337 6.2 4.2 32.8 0.2 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Cheese dip with chili pepper |  | Sauces & pickles | v | 143 3.1 11.1 9.5 0.7 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Cheese dip |  | Sauces & pickles | v | 163 3.1 7.9 13.3 0.3 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Welsh rarebit |  | Sauces & pickles | v | 165 7.5 6.3 12.3 0.1 | serving=22; tablespoon=15; 100 g=100
+Cheese sauce |  | Sauces & pickles | v | 163 3.1 7.9 13.3 0.3 | serving=32; dipping-size container=28; tablespoon=16; 100 g=100
+Fish sauce |  | Sauces & pickles | n | 35 5.1 3.6 0 0 | serving=5; tablespoon=16; 100 g=100
+Oyster sauce |  | Sauces & pickles | n | 51 1.4 10.9 0.2 0.3 | serving=16; 100 g=100
+Mole sauce |  | Sauces & pickles | n | 75 1 10.8 3.8 1 | serving=32; tablespoon=16; 100 g=100
+Layer dip |  | Sauces & pickles | n | 146 5.4 6.7 11.3 2.1 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Hummus, flavored |  | Sauces & pickles | v | 241 7.2 14.6 17.1 5.3 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Black bean sauce |  | Sauces & pickles | v | 168 6.3 17.4 8.4 2.6 | serving=32; tablespoon=16; 100 g=100
+Miso sauce |  | Sauces & pickles | n | 429 3.4 14 41 1.2 | serving=16; 100 g=100
+Miso |  | Sauces & pickles | v | 198 12.8 25.4 6 5.4 | serving=12; US cup=275; 100 g=100
+Natto |  | Sauces & pickles | v | 211 19.4 12.7 11 5.4 | serving=7; US cup=176; 100 g=100
+Hoisin sauce |  | Sauces & pickles | v | 220 3.3 44.1 3.4 2.8 | serving=16; 100 g=100
+Soy sauce |  | Sauces & pickles | v | 53 8.1 4.9 0.6 0.8 | serving=16; individual packet=9; 100 g=100
+Teriyaki sauce |  | Sauces & pickles | v | 89 5.9 15.6 0 0.1 | serving=16; individual packet=9; 100 g=100
+Worcestershire sauce |  | Sauces & pickles | n | 77 0 19.2 0 0 | serving=5; tablespoon=16; 100 g=100
+Peanut sauce |  | Sauces & pickles | v | 257 6.3 22 16 1.8 | serving=32; tablespoon=16; 100 g=100
+Lemon juice |  | Sauces & pickles | v | 22 0.3 6.9 0.2 0.3 | serving=8; 100 g=100
+Lime juice |  | Sauces & pickles | v | 25 0.4 8.4 0.1 0.4 | serving=8; 100 g=100
+Guacamole with tomatoes |  | Sauces & pickles | v | 145 1.9 8.1 13.1 6.1 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Vinegar |  | Sauces & pickles | v | 21 0 0.9 0 0 | serving=30; tablespoon=15; packet=9; 100 g=100
+Tomato, green, pickled |  | Sauces & pickles | v | 40 1 9.1 0.2 0.9 | serving=30; whole=74; US cup=142; 100 g=100
+Tomato chili sauce |  | Sauces & pickles | v | 92 2.5 19.8 0.3 2.4 | serving=17; 100 g=100
+Salsa, red |  | Sauces & pickles | v | 34 1.4 6.7 0.2 1.8 | serving=32; tablespoon=16; packet=9; US cup=256; 100 g=100
+Salsa, red, homemade |  | Sauces & pickles | v | 34 1.4 6.7 0.2 1.8 | serving=32; US cup=234; 100 g=100
+Taco sauce |  | Sauces & pickles | v | 11 1.2 0.7 0.7 0.5 | serving=9; tablespoon=16; dipping-size container=28; 100 g=100
+Enchilada sauce, red |  | Sauces & pickles | v | 30 0.6 4.9 0.9 0.5 | serving=32; tablespoon=16; 100 g=100
+Enchilada sauce, green |  | Sauces & pickles | v | 38 1.1 6.4 0.9 1.9 | serving=32; tablespoon=16; 100 g=100
+Salsa verde |  | Sauces & pickles | v | 38 1.1 6.4 0.9 1.9 | serving=30; tablespoon=15; US cup=246; 100 g=100
+Hot Thai sauce |  | Sauces & pickles | v | 74 1 16.6 0.7 0.5 | serving=5; packet=9; tablespoon=16; 100 g=100
+Barbecue sauce |  | Sauces & pickles | v | 172 0.8 40.8 0.6 0.9 | serving=34; dipping-size container=28; tablespoon=17; packet=9; 100 g=100
+Buffalo sauce |  | Sauces & pickles | v | 11 1.2 0.8 0.7 0.6 | serving=32; dipping-size container=28; tablespoon=16; 100 g=100
+Steak sauce |  | Sauces & pickles | v | 95 1.2 22 0.2 1.5 | serving=17; 100 g=100
+Cocktail sauce |  | Sauces & pickles | v | 128 1.4 28.2 1.1 1.8 | serving=34; dipping-size container=28; tablespoon=17; packet=12; 100 g=100
+Garlic (raw) |  | Sauces & pickles | v | 143 6.6 28.2 0.4 2.7 | serving=5; clove=3; US cup=135; 100 g=100
+Peppers, hot (raw) |  | Sauces & pickles | v | 34 1.4 7.7 0.4 2.2 | serving=15; slice=5; US cup=150; 100 g=100
+Garlic, cooked |  | Sauces & pickles | v | 142 6.6 28 0.4 2.7 | serving=5; clove=3; 100 g=100
+Peppers, hot, cooked |  | Sauces & pickles | v | 59 1.4 7.7 3.1 2.2 | serving=15; US cup=150; 100 g=100
+Pimiento |  | Sauces & pickles | v | 28 1.4 6.2 0.4 2.3 | serving=12; strip=1; whole pimiento=66; US cup=192; 100 g=100
+Yeast extract spread |  | Sauces & pickles | v | 185 23.9 20.4 0.9 6.5 | serving=9; 100 g=100
+Eggplant dip |  | Sauces & pickles | v | 183 4.8 8.2 15 3.9 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Green beans, pickled |  | Sauces & pickles | v | 54 1.6 11 0.2 2.5 | serving=30; US cup=145; 100 g=100
+Beets, pickled |  | Sauces & pickles | v | 65 0.8 16.3 0.1 0.8 | serving=30; whole=25; slice=10; US cup=170; 100 g=100
+Celery, pickled |  | Sauces & pickles | v | 35 0.4 7.6 0.1 1.3 | serving=30; US cup=150; 100 g=100
+Relish, corn |  | Sauces & pickles | v | 111 1.7 25.7 0.9 1.5 | serving=15; 100 g=100
+Cauliflower, pickled |  | Sauces & pickles | v | 41 1.6 9 0.2 1.7 | serving=30; floweret=13; US cup=125; 100 g=100
+Cabbage, green, pickled |  | Sauces & pickles | v | 46 0.8 10.2 0.2 2.1 | serving=30; US cup=150; 100 g=100
+Cabbage, red, pickled |  | Sauces & pickles | v | 49 1 10.5 0.2 1.7 | serving=30; US cup=150; 100 g=100
+Pickles, dill |  | Sauces & pickles | v | 14 0.5 2 0.4 1 | serving=30; stacker=21; half=40; slice=7; 100 g=100
+Relish, pickle |  | Sauces & pickles | v | 130 0.4 35.1 0.5 1.1 | serving=15; individual packet=9; 100 g=100
+Pickles, sweet |  | Sauces & pickles | v | 91 0.6 21.2 0.4 1 | serving=30; stacker=21; spear=40; slice=7; 100 g=100
+Eggplant, pickled |  | Sauces & pickles | v | 41 0.8 9.7 0.2 2.5 | serving=30; US cup=95; 100 g=100
+Ginger root, pickled |  | Sauces & pickles | v | 20 0.3 4.8 0.1 2.6 | serving=30; US cup=240; 100 g=100
+Horseradish |  | Sauces & pickles | v | 48 1.2 11.3 0.7 3.3 | serving=5; tablespoon=15; 100 g=100
+Mushrooms, pickled |  | Sauces & pickles | v | 46 2.4 8.3 0.3 1.4 | serving=30; whole=13; piece/slice=6; US cup=155; 100 g=100
+Mustard |  | Sauces & pickles | v | 69 4.2 5.3 3.4 4.3 | serving=5; tablespoon=15; 100 g=100
+Honey mustard dip |  | Sauces & pickles | e | 275 1.8 25.2 18 1 | serving=60; individual container=70; tablespoon=15; 100 g=100
+Okra, pickled |  | Sauces & pickles | v | 48 1.6 11 0.2 2.7 | serving=30; pod=11; 100 g=100
+Olives, green |  | Sauces & pickles | v | 145 1 3.8 15.3 3.3 | serving=15; olive=4; US cup=135; 100 g=100
+Olives, black |  | Sauces & pickles | v | 116 0.8 6 10.9 1.6 | serving=15; olive=5; US cup=135; 100 g=100
+Olives, stuffed |  | Sauces & pickles | v | 141 1.1 5 12.9 4 | serving=15; olive=5; US cup=135; 100 g=100
+Olive tapenade |  | Sauces & pickles | v | 282 0.7 4.2 30 1.8 | serving=32; tablespoon=16; 100 g=100
+Hot pepper sauce |  | Sauces & pickles | v | 12 1.3 0.8 0.8 0.6 | serving=5; packet=9; tablespoon=16; 100 g=100
+Peppers, sweet, pickled |  | Sauces & pickles | v | 43 0.7 9.6 0.1 0.9 | serving=30; US cup=150; 100 g=100
+Peppers, hot, pickled |  | Sauces & pickles | v | 22 0.8 4.6 0.4 2.6 | serving=30; whole=15; slice=2; US cup=150; 100 g=100
+Radishes, pickled |  | Sauces & pickles | v | 34 0.6 7.7 0.1 1.3 | serving=30; US cup=150; 100 g=100
+Seaweed, pickled |  | Sauces & pickles | v | 54 2.9 11.4 0.4 0.6 | serving=30; US cup=100
+Vegetables, pickled |  | Sauces & pickles | v | 46 0.9 10.2 0.2 1.6 | serving=30; US cup=160; 100 g=100
+Turnip, pickled |  | Sauces & pickles | v | 44 0.8 10.2 0.1 1.5 | serving=30; slice=7; US cup=155; 100 g=100
+Wasabi paste |  | Sauces & pickles | v | 292 2.2 46.1 10.9 6.1 | serving=5; tablespoon=16; 100 g=100
+Zucchini, pickled |  | Sauces & pickles | v | 35 1 7.4 0.3 0.8 | serving=30; US cup=170; 100 g=100
+Garlic sauce |  | Sauces & pickles | v | 683 1.4 2.9 74 0.3 | serving=32; dipping-size container=28; tablespoon=16; 100 g=100
+Lemon-butter sauce |  | Sauces & pickles | v | 671 0.8 0.7 74 0 | serving=32; tablespoon=16; 100 g=100
+Hollandaise sauce |  | Sauces & pickles | e | 546 5.4 1 58 0 | serving=32; tablespoon=16; 100 g=100
+Sandwich spread |  | Sauces & pickles | n | 389 0.9 22.4 34 0.4 | serving=10; tablespoon=15; US cup=245; 100 g=100
+Tartar sauce |  | Sauces & pickles | e | 211 1 13.3 16.7 0.5 | serving=28; tablespoon=14; packet=12; 100 g=100
+Horseradish sauce |  | Sauces & pickles | e | 503 1.1 10 50.9 1 | serving=32; tablespoon=16; packet=12; 100 g=100
+Pesto sauce |  | Sauces & pickles | v | 580 8.6 5.7 59.2 1 | serving=32; tablespoon=16; 100 g=100
+Fry sauce |  | Sauces & pickles | e | 535 1 7.3 56.2 0.1 | serving=15; dipping-size container=28; 100 g=100
+Curry sauce |  | Sauces & pickles | v | 95 1.4 5 8.2 1.4 | serving=32; tablespoon=16; 100 g=100
+Almond oil |  | Sauces & pickles | v | 884 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Coconut oil |  | Sauces & pickles | v | 895 0 0.8 99.1 0 | serving=14; US cup=224; 100 g=100
+Corn oil |  | Sauces & pickles | v | 900 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Flaxseed oil |  | Sauces & pickles | v | 884 0.1 0 100 0 | serving=14; US cup=224; 100 g=100
+Olive oil |  | Sauces & pickles | v | 900 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Peanut oil |  | Sauces & pickles | v | 900 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Canola oil |  | Sauces & pickles | v | 900 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Safflower oil |  | Sauces & pickles | v | 900 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Sesame oil |  | Sauces & pickles | v | 884 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Soybean oil |  | Sauces & pickles | v | 900 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Sunflower oil |  | Sauces & pickles | v | 900 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Walnut oil |  | Sauces & pickles | v | 884 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Wheat germ oil |  | Sauces & pickles | v | 884 0 0 100 0 | serving=14; US cup=224; 100 g=100
+Blue or roquefort cheese dressing |  | Sauces & pickles | v | 484 1.4 4.8 51.1 0.4 | serving=31; packet=44; tablespoon=15; dipping-size container=57; 100 g=100
+Bacon and tomato dressing |  | Sauces & pickles | n | 326 1.8 2 35 0.2 | serving=30; tablespoon=15; US cup=240; 100 g=100
+Caesar dressing |  | Sauces & pickles | n | 542 2.2 3.3 57.8 0.5 | serving=29; tablespoon=15; packet=44; dipping-size container=57; 100 g=100
+Coleslaw dressing |  | Sauces & pickles | e | 404 0.8 22.4 34.5 0 | serving=31; tablespoon=16; US cup=250; 100 g=100
+French or Catalina dressing |  | Sauces & pickles | v | 419 0.9 18.8 39.1 2.4 | serving=31; packet=44; tablespoon=16; dipping-size container=57; 100 g=100
+Honey mustard dressing |  | Sauces & pickles | e | 464 0.9 23.3 40.8 0.4 | serving=31; packet=44; tablespoon=16; dipping-size container=57; 100 g=100
+Vegan mayonnaise |  | Sauces & pickles | v | 232 0.3 16 19.2 0 | serving=9; tablespoon=14; dipping-size container=28; US cup=225; 100 g=100
+Russian dressing |  | Sauces & pickles | e | 355 0.7 31.9 26.2 0.7 | serving=31; packet=44; tablespoon=15; dipping-size container=57; 100 g=100
+Mayonnaise-type salad dressing |  | Sauces & pickles | e | 250 0.7 14.8 21.6 0 | serving=10; packet=12; tablespoon=15; dipping-size container=28; 100 g=100
+Avocado dressing |  | Sauces & pickles | v | 427 1.9 7.4 43.3 0.1 | serving=31; tablespoon=15; US cup=245; 100 g=100
+Creamy Italian dressing |  | Sauces & pickles | v | 268 0.6 11.2 24.6 0 | serving=30; packet=44; tablespoon=15; US cup=240; 100 g=100
+Poppy seed dressing |  | Sauces & pickles | e | 399 0.9 23.7 33.3 0.3 | serving=29; tablespoon=15; US cup=235; 100 g=100
+Sesame dressing |  | Sauces & pickles | v | 443 3.1 8.6 45.2 1 | serving=29; tablespoon=15; packet=44; US cup=235; 100 g=100
+Ranch dressing |  | Sauces & pickles | e | 430 1.3 5.9 44.5 0 | serving=30; packet=44; tablespoon=15; dipping-size container=70; 100 g=100
+Thousand Island dressing |  | Sauces & pickles | e | 379 1.1 14.6 35.1 0.8 | serving=31; packet=44; tablespoon=16; dipping-size container=57; 100 g=100
+Fruit dressing |  | Sauces & pickles | v | 219 2.5 12.4 18 0.1 | serving=31; tablespoon=15; US cup=246; 100 g=100
+Korean dressing or marinade |  | Sauces & pickles | v | 348 3.2 12.7 31.4 0.5 | serving=30; tablespoon=15; US cup=246; 100 g=100
+Sweet and sour sauce |  | Sauces & pickles | v | 154 0.3 38.2 0 0.1 | serving=32; dipping-size container=28; tablespoon=16; packet=9; 100 g=100
+Duck sauce |  | Sauces & pickles | n | 245 0.4 60.7 0.1 0.6 | serving=32; tablespoon=16; packet=9; 100 g=100
+## Desserts & bakery
+Ice cream, chocolate |  | Desserts & bakery | v | 216 3.8 28.2 11 1.2 | serving=135; scoop=120; individual container=75; medium ice cream cup=240; 100 g=100
+Ice cream, soft serve, vanilla |  | Desserts & bakery | v | 180 4.8 29.5 4.8 0.3 | serving=175; 100 g=100
+Ice cream, soft serve, chocolate |  | Desserts & bakery | v | 187 5 25.7 7.2 0.8 | serving=175; 100 g=100
+Gelato, vanilla |  | Desserts & bakery | v | 249 3.5 22.3 16.2 0 | serving=175; scoop=160; medium ice cream cup=320; large ice cream cup=480; 100 g=100
+Gelato, chocolate |  | Desserts & bakery | v | 251 4.7 19.8 17 0.9 | serving=175; small ice cream cup=160; medium ice cream cup=320; large ice cream cup=480; 100 g=100
+Ice cream bar, vanilla |  | Desserts & bakery | v | 358 2.1 37.1 25.3 1.1 | serving=85; bar=75; US cup=133; 100 g=100
+Ice cream candy bar |  | Desserts & bakery | v | 323 4.4 30.9 20.2 0.6 | serving=50; 100 g=100
+Ice cream bar, chocolate |  | Desserts & bakery | v | 329 4.4 25.2 23.9 1.5 | serving=85; bar=75; 100 g=100
+Ice cream sandwich, vanilla |  | Desserts & bakery | e | 264 4.3 35.9 11.8 1.4 | serving=75; 100 g=100
+Ice cream sandwich, chocolate |  | Desserts & bakery | e | 270 4.5 39.3 11.8 1.8 | serving=75; 100 g=100
+Ice cream cookie sandwich |  | Desserts & bakery | e | 317 4.6 43.4 14.1 1.7 | serving=75; 100 g=100
+Ice cream cone, scooped, vanilla |  | Desserts & bakery | v | 215 3.7 25.8 10.8 0.8 | serving=125; 100 g=100
+Ice cream cone, scooped, chocolate |  | Desserts & bakery | v | 224 4 30.2 10.8 1.3 | serving=125; 100 g=100
+Ice cream cone, soft serve, vanilla |  | Desserts & bakery | v | 189 4.9 31.4 4.9 0.4 | serving=125; 100 g=100
+Ice cream cone, soft serve, chocolate |  | Desserts & bakery | v | 196 5.1 27.8 7.2 0.9 | serving=125; 100 g=100
+Banana split |  | Desserts & bakery | v | 199 2.4 32.6 6.9 1 | serving=490; 100 g=100
+Ice cream, fried |  | Desserts & bakery | v | 282 3.9 32.8 15.2 1.2 | serving=135; 100 g=100
+Creamsicle |  | Desserts & bakery | v | 165 1.5 32.8 3.1 0 | serving=65; 100 g=100
+Fudgesicle |  | Desserts & bakery | v | 163 2.6 30 3.7 1 | serving=65; 100 g=100
+Sherbet |  | Desserts & bakery | v | 144 1.1 30.4 2 1.3 | serving=175; small ice cream cup=160; individual container=75; push up=50; 100 g=100
+Bread pudding |  | Desserts & bakery | e | 156 5.6 23.5 4.9 1 | serving=100; US cup=200
+Custard |  | Desserts & bakery | e | 97 5.1 11 3.6 0 | serving=130; US cup=260; 100 g=100
+Flan |  | Desserts & bakery | e | 178 5.2 28.2 4.9 0 | serving=130; US cup=260; 100 g=100
+Rice pudding |  | Desserts & bakery | e | 108 3.2 18.4 2.1 0.3 | serving=130; snack size container=110; US cup=260; 100 g=100
+Banana pudding |  | Desserts & bakery | e | 160 2.6 28 4.3 0.7 | serving=130; US cup=190; 100 g=100
+Mousse |  | Desserts & bakery | e | 212 4.2 16.2 15.1 0.6 | serving=85; US cup=170; 100 g=100
+Meringues |  | Desserts & bakery | e | 324 7.2 75.3 0 0 | serving=22; 100 g=100
+Cinnamon bun, frosted |  | Desserts & bakery | e | 452 4.5 48.6 26.6 1.2 | serving=90; little debbie=66; small=54; papa john stick=42; 100 g=100
+Pan Dulce, with fruit, no frosting |  | Desserts & bakery | e | 372 6.2 50.9 16.4 2.4 | serving=90; small=54; large=153; 100 g=100
+Croissant, cheese |  | Desserts & bakery | e | 414 9.2 47 20.9 2.6 | serving=70; croissant=57; 100 g=100
+Croissant, fruit |  | Desserts & bakery | e | 396 7.8 47 19.7 3 | serving=70; croissant=57; 100 g=100
+Brioche |  | Desserts & bakery | e | 427 9 36.3 27.5 1.5 | serving=70; piece=77; 100 g=100
+Spanish coffee bread |  | Desserts & bakery | e | 348 7.9 58.8 9.1 1.9 | serving=85; 100 g=100
+Bagel |  | Desserts & bakery | v | 264 10.6 52.4 1.3 1.6 | serving=105; large=131; small=69; bagel thin=46; 100 g=100
+English muffin |  | Desserts & bakery | v | 227 8.9 44.2 1.7 3.5 | serving=58; crumpet=45; sandwich size muffin=92; 100 g=100
+Anisette toast |  | Desserts & bakery | e | 373 7.6 67 8.4 1.4 | serving=18; piece=10; 100 g=100
+Panettone |  | Desserts & bakery | e | 325 9.8 53.8 8.4 2.3 | serving=27; 100 g=100
+American biscuit, from refrigerated dough |  | Desserts & bakery | e | 324 6.8 49 11.2 2.8 | serving=45; 100 g=100
+American biscuit, wheat |  | Desserts & bakery | e | 362 7.5 43.9 18.2 4.5 | serving=45; 100 g=100
+American biscuit, cheese |  | Desserts & bakery | e | 374 8.7 38.8 20.4 2.2 | serving=45; 100 g=100
+Biscuit with fruit |  | Desserts & bakery | e | 363 6.7 46.5 17 2.7 | serving=45; 100 g=100
+Scone |  | Desserts & bakery | e | 382 6.7 48.1 18.4 1.2 | serving=70; 100 g=100
+Scone, with fruit |  | Desserts & bakery | e | 374 6.3 51.2 16.5 1.5 | serving=70; 100 g=100
+Cornbread, prepared from mix |  | Desserts & bakery | e | 330 6.6 54.5 9.6 2.3 | serving=60; square cornbread=541; 100 g=100
+Cornbread muffin, stick, round |  | Desserts & bakery | e | 305 5.9 51 8.4 3.4 | serving=113; large=154; small=66; round=45; 100 g=100
+Corn flour patty or tart, fried |  | Desserts & bakery | e | 218 4 41.2 4.6 3 | serving=20; patty=10; 100 g=100
+Corn pone, baked |  | Desserts & bakery | v | 214 3.5 39.7 4.3 1.9 | serving=61; pone=377; 100 g=100
+Corn pone, fried |  | Desserts & bakery | v | 254 3.3 37.8 9.8 1.8 | serving=61; 100 g=100
+Hush puppy |  | Desserts & bakery | e | 296 6.2 40.2 13.2 2.9 | serving=66; hush puppy=22; US cup=152; 100 g=100
+Johnnycake |  | Desserts & bakery | e | 277 8 43.8 7.5 1.8 | serving=49; 100 g=100
+Spoonbread |  | Desserts & bakery | e | 166 6.7 18.6 7.1 0.7 | serving=94; US cup=187; 100 g=100
+Arepa Dominicana |  | Desserts & bakery | e | 267 5.7 30.5 14 2.4 | serving=115; 100 g=100
+Fruit muffin |  | Desserts & bakery | e | 375 4.5 53 16.1 1.1 | serving=130; large=180; small=70; 100 calorie package=27; 100 g=100
+Chocolate chip muffin |  | Desserts & bakery | e | 402 5.8 55.4 19 1.8 | serving=130; large=180; small=70; 100 calorie package=25; 100 g=100
+Chocolate muffin |  | Desserts & bakery | e | 395 6.5 50.9 18.8 1.9 | serving=130; large=180; small=70; bite size=10; 100 g=100
+Wheat muffin |  | Desserts & bakery | e | 372 6.9 45.7 18 1.8 | serving=130; large=180; small=70; bite size=10; 100 g=100
+Oatmeal muffin |  | Desserts & bakery | e | 370 6.4 43.9 18.9 1.5 | serving=130; large=180; small=70; bite size=10; 100 g=100
+Plain muffin |  | Desserts & bakery | e | 374 5.9 52 16.2 0.8 | serving=130; large=180; small=70; bite size=10; 100 g=100
+Cheese muffin |  | Desserts & bakery | e | 367 9.7 30.5 23 1 | serving=130; large=180; small=70; bite size=10; 100 g=100
+Pumpkin muffin |  | Desserts & bakery | e | 305 5 43.2 12.9 1.4 | serving=130; large=180; small=70; bite size=10; 100 g=100
+Zucchini muffin |  | Desserts & bakery | e | 306 5 42.6 13.1 0.9 | serving=130; large=180; small=70; bite size=10; 100 g=100
+Carrot muffin |  | Desserts & bakery | e | 314 5 44.4 13.2 1.4 | serving=130; large=180; small=70; 100 calorie package=30; 100 g=100
+Popover |  | Desserts & bakery | e | 268 11 35.3 9.2 1.1 | serving=31; 100 g=100
+Boston Brown bread |  | Desserts & bakery | e | 274 10.7 47.5 4.5 4 | serving=45; 100 g=100
+Nut bread |  | Desserts & bakery | e | 403 6.6 49.7 20.1 1.2 | serving=49; 100 g=100
+Pumpkin bread |  | Desserts & bakery | e | 305 5 43.2 12.9 1.4 | serving=60; 100 g=100
+Fruit bread |  | Desserts & bakery | e | 374 6 47.3 18.1 1.2 | serving=41; individual loaf=57; 100 g=100
+Zucchini bread |  | Desserts & bakery | e | 306 5 42.6 13.1 0.9 | serving=40; 100 g=100
+Irish soda bread |  | Desserts & bakery | e | 301 6.5 51.1 9 2.3 | serving=74; loaf=537; 100 g=100
+Angel food cake |  | Desserts & bakery | e | 257 6.1 58.7 0.3 0.2 | serving=60; US cup=50; 100 g=100
+Apple cake |  | Desserts & bakery | e | 376 2.4 52.5 17.5 0.9 | serving=200; US cup=120; cupcake=90; 100 g=100
+Banana cake |  | Desserts & bakery | e | 379 2.5 53.1 17.5 1 | serving=200; US cup=120; cupcake=90; 100 g=100
+Boston cream pie |  | Desserts & bakery | e | 252 2.4 42.9 8.5 1.4 | serving=115; US cup=70; 100 g=100
+Carrot cake |  | Desserts & bakery | e | 374 2.5 51.8 17.5 1.1 | serving=200; US cup=120; cupcake=90; 100 g=100
+Coconut cake |  | Desserts & bakery | e | 368 2.5 54.5 15.7 1.3 | serving=200; US cup=120; cupcake=90; 100 g=100
+Cheesecake, plain |  | Desserts & bakery | e | 399 5.3 34.8 26.5 0.5 | serving=175; US cup=180; 100 g=100
+Cheesecake, fruit |  | Desserts & bakery | e | 387 4.8 38.2 23.9 0.6 | serving=200; US cup=180; 100 g=100
+Cheesecake, chocolate |  | Desserts & bakery | e | 394 5.7 35.5 26.1 1.6 | serving=175; US cup=180; 100 g=100
+Chocolate with white icing cake |  | Desserts & bakery | e | 355 2.8 54.4 14.6 1.2 | serving=175; large piece/slice=170; regular=115; US cup=100
+Chocolate with chocolate icing cake |  | Desserts & bakery | e | 345 3.3 52.2 15.2 1.6 | serving=175; large piece/slice=170; US cup=100; regular cupcake=90
+German chocolate cake |  | Desserts & bakery | e | 360 3.7 49.9 17.6 2.4 | serving=200; US cup=120; cupcake=90; 100 g=100
+Flourless chocolate cake |  | Desserts & bakery | e | 410 4.9 37.9 29.4 2.4 | serving=115; US cup=120; 100 g=100
+Cream cake |  | Desserts & bakery | e | 286 3.8 30 17 0.4 | serving=200; US cup=120; cupcake=90; 100 g=100
+Fruit cake |  | Desserts & bakery | e | 324 2.9 61.6 9.1 3.7 | serving=115; US cup=120; 100 g=100
+Gingerbread cake |  | Desserts & bakery | e | 276 3.6 45.3 9.2 1 | serving=115; US cup=100
+Ice cream cake |  | Desserts & bakery | e | 283 3 39.3 12.7 0.5 | serving=34; US cup=138; 100 g=100
+Jelly roll cake |  | Desserts & bakery | e | 285 3.1 64.5 1.5 0.8 | serving=100
+Lemon cake |  | Desserts & bakery | e | 339 2.4 51.9 13.5 0.4 | serving=175; US cup=100; cupcake=90
+Marble cake |  | Desserts & bakery | e | 347 3.1 52.6 15.1 1.2 | serving=175; US cup=100; cupcake=90
+Peanut butter cake |  | Desserts & bakery | e | 382 6.1 47.5 19.8 2 | serving=175; US cup=100; cupcake=90
+Pound cake |  | Desserts & bakery | e | 353 5 53.6 14 0.6 | serving=115; US cup=100
+Pumpkin cake |  | Desserts & bakery | e | 373 2.5 51.6 17.5 1.1 | serving=200; US cup=120; cupcake=90; 100 g=100
+Red velvet cake |  | Desserts & bakery | e | 355 2.8 54.4 14.6 1.2 | serving=200; US cup=120; cupcake=90; 100 g=100
+Spice cake |  | Desserts & bakery | e | 410 2.7 56.4 19.4 0.9 | serving=175; US cup=100; cupcake=90
+Sponge cake |  | Desserts & bakery | e | 290 5.4 61 2.7 0.5 | serving=65; US cup=50; 100 g=100
+Strawberry cake |  | Desserts & bakery | e | 326 2.2 50.2 12.9 0.5 | serving=175; US cup=100; cupcake=90
+Torte |  | Desserts & bakery | e | 241 3.3 33.9 10.4 0.9 | serving=200; US cup=120; 100 g=100
+Pineapple upside down cake |  | Desserts & bakery | e | 273 2.4 39.1 12.2 0.7 | serving=115; US cup=120; 100 g=100
+White with white icing cake |  | Desserts & bakery | e | 359 2.4 55 14.3 0.4 | serving=175; regular=115; US cup=100; large piece/slice=260
+White with chocolate icing cake |  | Desserts & bakery | e | 349 2.9 52.8 15 0.8 | serving=175; large piece/slice=170; regular=115; US cup=100
+Strawberry shortcake |  | Desserts & bakery | e | 214 3.3 40.1 4.7 0.9 | serving=175; US cup=150; 100 g=100
+Zucchini cake |  | Desserts & bakery | e | 371 2.5 51.1 17.5 0.9 | serving=200; US cup=120; cupcake=90; 100 g=100
+Almond cookie |  | Desserts & bakery | e | 514 5.4 63.8 26.2 1.3 | serving=60; large=45; medium=30; small=20; 100 g=100
+Applesauce cookie |  | Desserts & bakery | e | 450 6.2 68.7 18.1 2.8 | serving=60; large=45; medium=30; small=20; 100 g=100
+Biscotti cookie |  | Desserts & bakery | e | 373 7.6 67 8.4 1.4 | serving=64; cookie=32; 100 g=100
+Brownie, without icing |  | Desserts & bakery | e | 405 4.8 63.9 16.3 2.1 | serving=50; small=30; large=90; 100 g=100
+Butterscotch brownie |  | Desserts & bakery | e | 405 4.8 63.9 16.3 2.1 | serving=50; small=30; large=90; 100 g=100
+Chocolate chip sandwich cookie |  | Desserts & bakery | e | 425 2.9 63.5 17.6 0 | serving=42; large sandwich=36; little debbie cookie=34; sandwich=14; 100 g=100
+Chocolate or fudge cookie |  | Desserts & bakery | e | 433 6.6 72.7 14.2 3.4 | serving=60; large=45; medium=30; small=20; 100 g=100
+Chocolate sandwich cookie |  | Desserts & bakery | e | 464 5.2 71 19.1 2.9 | serving=42; large sandwich=36; sandwich=14; oreo sandwich=11; 100 g=100
+Chocolate and vanilla sandwich cookie |  | Desserts & bakery | e | 464 5.2 71 19.1 2.9 | serving=42; large sandwich=36; sandwich=14; 100 g=100
+Chocolate wafer |  | Desserts & bakery | e | 433 6.6 72.7 14.2 3.4 | serving=18; 100 calorie package=23; medium=10; small=5; 100 g=100
+Graham cracker s'more |  | Desserts & bakery | n | 465 6.4 69 18.6 2.8 | serving=42; bar=22; suddenly s'mores cookie=19; large s'mores cookie=84; 100 g=100
+Cookie bar, with chocolate, nuts, and graham crackers |  | Desserts & bakery | e | 492 5.1 65.4 24.7 2 | serving=38; small bar=25; large bar=56; 100 g=100
+Coconut cookie |  | Desserts & bakery | e | 460 3 61.2 22.6 5.1 | serving=60; large=45; medium=30; small=20; 100 g=100
+Fruit-filled bar cookie |  | Desserts & bakery | v | 348 3.7 70.9 7.3 4.6 | serving=38; small bar=25; newton bar=22; large bar=56; 100 g=100
+Fig bar cookie |  | Desserts & bakery | e | 348 3.7 70.9 7.3 4.6 | serving=32; fig bar=43; newton bar=16; mini fig newton=6; 100 g=100
+Fortune cookie |  | Desserts & bakery | e | 378 4.2 84 2.7 1.6 | serving=24; cookie=8; 100 g=100
+Gingersnap cookie |  | Desserts & bakery | e | 416 5.6 76.9 9.8 2.2 | serving=60; large=45; medium=30; small=20; 100 g=100
+Granola cookie |  | Desserts & bakery | e | 464 9.8 66.7 17.6 3.1 | serving=60; large=45; medium=30; small=20; 100 g=100
+Ladyfinger cookie |  | Desserts & bakery | e | 365 10.6 59.7 9.1 1 | serving=25; breakfast treat=24; anisette sponge=13; ladyfinger=8; 100 g=100
+Lemon bar |  | Desserts & bakery | e | 437 5.1 62.6 18.9 0.8 | serving=38; small bar=25; large bar=56; 100 g=100
+Macaroon |  | Desserts & bakery | e | 460 3 61.2 22.6 5.1 | serving=48; cookie=24; 100 g=100
+Meringue cookie |  | Desserts & bakery | e | 350 5.7 81.3 0.3 0 | serving=15; cookie=5; 100 g=100
+Molasses cookie |  | Desserts & bakery | e | 430 5.6 73.8 12.8 1 | serving=60; large=45; medium=30; small=20; 100 g=100
+Lebkuchen cookie |  | Desserts & bakery | e | 430 5.6 73.8 12.8 1 | serving=48; cookie=24; 100 g=100
+Oatmeal cookie |  | Desserts & bakery | e | 450 6.2 68.7 18.1 2.8 | serving=60; large=45; medium=30; small=20; 100 g=100
+Peanut butter cookie |  | Desserts & bakery | e | 473 8.9 58.2 23.8 2.1 | serving=60; large=45; medium=30; small=20; 100 g=100
+Pfeffernusse cookie |  | Desserts & bakery | e | 514 5.4 63.8 26.2 1.3 | serving=26; cookie=13; 100 g=100
+Pizzelle cookie |  | Desserts & bakery | e | 417 8.1 79 6.9 3 | serving=26; wafer=13; 100 g=100
+Pumpkin cookie |  | Desserts & bakery | e | 450 6.2 68.7 18.1 2.8 | serving=60; large bar=56; large cookie=45; medium bar=38; 100 g=100
+Raisin cookie |  | Desserts & bakery | e | 401 4.1 68 13.6 1.2 | serving=60; large=45; medium=30; small=20; 100 g=100
+Shortbread cookie |  | Desserts & bakery | e | 514 5.4 63.8 26.2 1.3 | serving=60; large=45; medium=30; small=20; 100 g=100
+Pocky |  | Desserts & bakery | v | 447 10 51.1 22.5 5 | serving=35; stick=4; 100 g=100
+Animal cookie |  | Desserts & bakery | e | 446 6.9 74.1 13.8 1.1 | serving=20; single serving bag=28; arrowroot biscuit=5; cracker=4; 100 g=100
+Animal cookie, frosted |  | Desserts & bakery | e | 509 3 70.1 24.1 0.9 | serving=20; animal cookie=5; 100 g=100
+Butter or sugar cookie |  | Desserts & bakery | e | 464 5.3 67.3 19.6 1.3 | serving=60; large=45; US cup=85; medium=30; 100 g=100
+Sugar wafer |  | Desserts & bakery | e | 502 3.8 70.6 23.2 1.6 | serving=24; large=9; medium=8; small=4; 100 g=100
+Toffee bar cookie |  | Desserts & bakery | e | 492 5.1 65.4 24.7 2 | serving=38; small bar=25; large bar=56; 100 g=100
+Japanese tea cookie |  | Desserts & bakery | e | 378 4.2 84 2.7 1.6 | serving=15; large=11; medium=5; small=2; 100 g=100
+Vanilla wafer |  | Desserts & bakery | e | 455 4.9 72.6 16.4 1.6 | serving=16; large=6; medium=4; small=3; 100 g=100
+Rugelach cookie |  | Desserts & bakery | e | 348 3.7 70.9 7.3 4.6 | serving=46; medium roll-up cookie=23; 100 g=100
+Tart |  | Desserts & bakery | v | 316 3 42.6 16.1 2.6 | serving=125; 100 g=100
+Berry pie |  | Desserts & bakery | e | 306 3.2 39.5 15.4 3.6 | serving=150; mini/small slice=75; US cup=250; regular pie=1200; 100 g=100
+Blueberry pie |  | Desserts & bakery | e | 300 2.8 38 15.5 2.5 | serving=150; mini/small slice=75; US cup=250; regular pie=1200; 100 g=100
+Cherry pie |  | Desserts & bakery | e | 311 3 40.9 15.3 1.9 | serving=150; mini/small slice=75; large slice=250; regular pie=1200; 100 g=100
+Lemon pie |  | Desserts & bakery | e | 280 2.4 31.5 16.2 0.7 | serving=150; US cup=250; pie=1600; 100 g=100
+Key lime pie |  | Desserts & bakery | e | 322 5.8 42.2 14.9 0.3 | serving=150; US cup=250; pie=1600; 100 g=100
+Peach pie |  | Desserts & bakery | e | 296 2.8 37.1 15.3 1.9 | serving=150; mini/small slice=75; US cup=250; regular pie=1200; 100 g=100
+Strawberry pie |  | Desserts & bakery | e | 289 2.9 44.2 11.6 2.2 | serving=150; US cup=250; pie=1600; 100 g=100
+Banana cream pie |  | Desserts & bakery | e | 284 2.4 32.4 16.2 0.7 | serving=150; US cup=250; pie=1600; 100 g=100
+Chocolate cream pie |  | Desserts & bakery | e | 291 2.8 32.5 16.7 0.7 | serving=150; US cup=250; pie=1600; 100 g=100
+Coconut cream pie |  | Desserts & bakery | e | 297 2.5 32 17.8 1.1 | serving=150; US cup=250; pie=1600; 100 g=100
+Custard pie |  | Desserts & bakery | e | 210 5.5 20.8 11.6 1.6 | serving=150; US cup=250; pie=1600; 100 g=100
+Peanut butter cream pie |  | Desserts & bakery | e | 421 5.9 33.1 30.1 1.1 | serving=150; US cup=250; pie=1600; 100 g=100
+Pineapple cream pie |  | Desserts & bakery | e | 274 2.4 31.2 15.6 0.7 | serving=150; US cup=250; pie=1600; 100 g=100
+Sweet potato pie |  | Desserts & bakery | e | 269 5 41.1 9.8 1.3 | serving=150; mini/small slice=75; large slice=250; regular pie=1200; 100 g=100
+Vanilla cream pie |  | Desserts & bakery | e | 286 2.5 32.3 16.3 0.7 | serving=150; US cup=250; pie=1600; 100 g=100
+Lemon meringue pie |  | Desserts & bakery | e | 294 4.5 43.7 11.3 1.1 | serving=150; US cup=250; pie=1600; 100 g=100
+Pecan pie |  | Desserts & bakery | e | 449 6 49.5 25.2 1.9 | serving=150; mini/small slice=75; US cup=250; regular pie=1200; 100 g=100
+Oatmeal pie |  | Desserts & bakery | e | 396 6.1 56.9 16 2.2 | serving=150; US cup=250; pie=1600; 100 g=100
+Apple Cobbler |  | Desserts & bakery | e | 217 2 33.6 8.7 1.6 | serving=125; US cup=250; 100 g=100
+Berry Cobbler |  | Desserts & bakery | e | 231 2.7 36.2 8.9 4 | serving=125; US cup=250; 100 g=100
+Cherry Cobbler |  | Desserts & bakery | e | 237 2.4 38.1 8.7 1.8 | serving=125; US cup=250; 100 g=100
+Peach Cobbler |  | Desserts & bakery | e | 217 2.2 33 8.7 1.7 | serving=125; US cup=250; 100 g=100
+Apple Crisp |  | Desserts & bakery | e | 215 2.8 30.2 9.6 2.7 | serving=125; US cup=250; 100 g=100
+Fritter, plain |  | Desserts & bakery | e | 378 6.6 27.5 26.9 0.9 | serving=100
+Fritter, fruit |  | Desserts & bakery | e | 403 6.3 37.3 25.6 1.2 | serving=100
+Berry Crisp |  | Desserts & bakery | e | 228 3.4 32.8 9.8 5 | serving=125; US cup=250; 100 g=100
+Cherry Crisp |  | Desserts & bakery | e | 234 3.1 34.7 9.6 2.8 | serving=125; US cup=250; 100 g=100
+Peach Crisp |  | Desserts & bakery | e | 214 3 29.6 9.6 2.7 | serving=125; US cup=250; 100 g=100
+Cream puff, eclair, custard or cream filled, not iced |  | Desserts & bakery | e | 264 4.8 12.9 21.5 0.4 | serving=70; eclair=90; cream puff=100
+Cream puff, eclair, custard or cream filled, iced |  | Desserts & bakery | e | 334 4.4 37.4 18.5 0.9 | serving=70; eclair=78; cream puff=112; tasty-klair pie=113; 100 g=100
+Cream puff, no filling or icing |  | Desserts & bakery | e | 360 9 22.8 25.9 0.8 | serving=70; cream puff=27; 100 g=100
+Sopaipilla, without syrup or honey |  | Desserts & bakery | e | 367 5.8 41.5 20.2 1.4 | serving=70; sopaipilla=10; 100 g=100
+Sopaipilla with syrup or honey |  | Desserts & bakery | e | 361 4.4 51.7 16.2 1.1 | serving=70; sopaipilla=12; 100 g=100
+Crepe, chocolate filled |  | Desserts & bakery | e | 170 4.9 22.9 6.5 0.2 | serving=80; 100 g=100
+Crepe, fruit filled |  | Desserts & bakery | e | 188 4.6 26.6 7.1 1.2 | serving=80; 100 g=100
+Tamale, sweet |  | Desserts & bakery | n | 259 2.2 35.6 12.6 2.3 | serving=70; tamale=35; 100 g=100
+Berry Strudel |  | Desserts & bakery | e | 291 2.4 39.2 14.2 2.7 | serving=125; 100 g=100
+Cherry Strudel |  | Desserts & bakery | e | 296 2.2 40.7 14.1 1 | serving=125; 100 g=100
+Cheese Strudel |  | Desserts & bakery | e | 358 5.8 39.1 19.8 0.4 | serving=125; 100 g=100
+Peach Strudel |  | Desserts & bakery | e | 281 2.1 36.7 14.1 0.9 | serving=125; 100 g=100
+Basbousa |  | Desserts & bakery | v | 282 4.8 43.8 9.9 0.8 | serving=80; 100 g=100
+Turnover, fruit |  | Desserts & bakery | e | 316 3 42.6 16.1 2.6 | serving=75; 100 g=100
+Pastry, fruit-filled |  | Desserts & bakery | e | 400 4.8 54.4 19.6 4 | serving=70; pastry=78; 100 g=100
+Pastry, cookie type, fried |  | Desserts & bakery | e | 397 6 35.5 25.7 1 | serving=70; pastry=46; 100 g=100
+Pastry, Italian, with cheese |  | Desserts & bakery | e | 267 7.5 35.1 10.9 0.8 | serving=70; pastry=85; 100 g=100
+Pastry, puff |  | Desserts & bakery | e | 558 7.4 45.7 38.5 1.5 | serving=70; patty shell=47; pastry=11; 100 g=100
+Pastry, puff, custard or cream filled, iced or not iced |  | Desserts & bakery | e | 410 5.7 30.1 29.7 0.8 | serving=70; cream horn=57; napoleon=85; 100 g=100
+Cheese pastry puffs |  | Desserts & bakery | e | 265 9.3 13.4 19.5 0.4 | serving=70; US cup=16; puff=6; 100 g=100
+Pastry, mainly flour and water, fried |  | Desserts & bakery | e | 434 7.8 59.2 18.1 3.7 | serving=70; ear=90; taco bell order=35; US cup=28; 100 g=100
+Empanada, fruit |  | Desserts & bakery | e | 260 2.7 37 11.5 1.8 | serving=75; 100 g=100
+Danish pastry, plain or spice |  | Desserts & bakery | e | 403 7 44.6 22.4 1.3 | serving=70; small=56; toaster strudel=53; pecan swirl=28; 100 g=100
+Danish pastry, with fruit |  | Desserts & bakery | e | 371 5.4 47.8 18.5 1.9 | serving=70; small=56; toaster strudel=53; medium=113; 100 g=100
+Danish pastry, with cheese |  | Desserts & bakery | e | 374 8 37.2 21.9 1 | serving=70; small=56; medium=113; large=142; 100 g=100
+Doughnut, cake type, plain |  | Desserts & bakery | e | 434 5.3 47.1 24.9 1.7 | serving=60; 100 g=100
+Doughnut, chocolate |  | Desserts & bakery | e | 417 5.2 52 22.4 3.7 | serving=75; 100 g=100
+Doughnut, chocolate, with chocolate icing |  | Desserts & bakery | e | 413 5.4 51 22.7 3.9 | serving=75; 100 g=100
+Doughnut holes |  | Desserts & bakery | e | 426 5.5 49.5 22.9 1.8 | serving=15; 100 g=100
+Beignet |  | Desserts & bakery | e | 417 5.5 53.7 20.2 1.9 | serving=45; 100 g=100
+Doughnut, yeast type, with chocolate icing |  | Desserts & bakery | e | 416 5.1 51 21.7 1.9 | serving=75; 100 g=100
+Doughnut, jelly |  | Desserts & bakery | e | 390 4.9 52.3 18.2 1.9 | serving=80; 100 g=100
+Doughnut, custard-filled |  | Desserts & bakery | e | 363 5.2 42.9 18.9 1.7 | serving=80; 100 g=100
+Breakfast tart |  | Desserts & bakery | e | 385 4 71.8 9 1.8 | serving=70; pop tart=54; package=108; crisp=13; 100 g=100
+Graham crackers |  | Desserts & bakery | v | 430 6.7 77.7 10.6 3.4 | serving=18; 100 calorie package=21; large rectangular piece=15; stick=3; 100 g=100
+Graham crackers, chocolate covered |  | Desserts & bakery | e | 500 4 66.8 25.8 2.2 | serving=18; 100 calorie package=21; cracker=25; keebler deluxe graham=10; 100 g=100
+Cuban crackers |  | Desserts & bakery | v | 430 5.6 73.8 12.8 1 | serving=18; cracker=5; 100 g=100
+Graham crackers, sandwich, with filling |  | Desserts & bakery | e | 483 4.5 72.1 20 1.5 | serving=18; grahamful=25; sandwich=5; individual package=45; 100 g=100
+Fruit pancakes |  | Desserts & bakery | e | 232 5.9 30.6 9.5 2.4 | serving=100; large pancake=90; medium pancake=50; extra large pancake=150
+Pumpkin pancakes |  | Desserts & bakery | e | 241 6.4 31 10.1 2.3 | serving=100; large pancake=90; extra large pancake=150; medium pancake=50
+Chocolate pancakes |  | Desserts & bakery | e | 341 7.7 41.2 15.9 2.4 | serving=100; large pancake=90; extra large pancake=150; medium pancake=50
+Fruit waffle |  | Desserts & bakery | e | 307 6.9 36.2 14.9 2.8 | serving=75; small waffle=40; large waffle=125; thick / belgian waffle=135; 100 g=100
+Chocolate waffle |  | Desserts & bakery | e | 437 9.1 48.6 22.7 2.9 | serving=75; small waffle=40; large waffle=125; thick / belgian waffle=135; 100 g=100
+Cinnamon waffle |  | Desserts & bakery | e | 373 8.7 41.7 18.8 2.7 | serving=75; small waffle=40; large waffle=125; thick / belgian waffle=135; 100 g=100
+French toast sticks |  | Desserts & bakery | e | 278 7.5 40.6 9.2 1.3 | serving=90; stick=45; 100 g=100
+Chinese pancake |  | Desserts & bakery | e | 207 4 45.4 0.4 0.7 | serving=28; 100 g=100
+Dumpling, no meat |  | Desserts & bakery | e | 125 3.5 20.5 3.4 0.7 | serving=75; item=25; 100 g=100
+Funnel cake with sugar |  | Desserts & bakery | e | 353 7.9 43.5 16.6 1 | serving=70; cake=90; 100 g=100
+Pastry, cheese-filled |  | Desserts & bakery | e | 274 9.9 15.4 19.2 0.4 | serving=70; pastry=28; 100 g=100
+Casabe, cassava bread |  | Desserts & bakery | v | 299 2.5 71.2 0.5 3.4 | serving=100
+Fritter, corn |  | Desserts & bakery | e | 404 7.4 33.6 27.1 1.6 | serving=70; US cup=105; fritter=35; 100 g=100
+Sugar, white, granulated or lump |  | Desserts & bakery | v | 401 0 99.6 0.3 0 | serving=8; individual packet=4; cube=2; US cup=200; 100 g=100
+Sugar, white, confectioner's, powdered |  | Desserts & bakery | v | 389 0 99.8 0 0 | serving=5; US cup=120; 100 g=100
+Sugar, brown |  | Desserts & bakery | v | 380 0.1 98.1 0 0 | serving=9; 100 g=100
+Sugar, cinnamon |  | Desserts & bakery | v | 390 0.3 98.3 0.4 3.7 | serving=8; US cup=200; 100 g=100
+Pancake syrup |  | Desserts & bakery | v | 265 0 69.6 0.1 0 | serving=40; tablespoon=20; single serving container=60; US cup=320; 100 g=100
+Corn syrup |  | Desserts & bakery | v | 283 0 76.8 0.2 0 | serving=40; tablespoon=20; US cup=320; 100 g=100
+Blueberry syrup |  | Desserts & bakery | v | 341 0 85.1 0 0.1 | serving=40; tablespoon=20; US cup=320; 100 g=100
+Chocolate syrup |  | Desserts & bakery | v | 269 0 67.2 0 0 | serving=40; tablespoon=20; US cup=320; 100 g=100
+Agave liquid sweetener |  | Desserts & bakery | v | 310 0.1 76.4 0.5 0.2 | serving=20; 100 g=100
+Molasses |  | Desserts & bakery | v | 290 0 74.7 0.1 0 | serving=20; US cup=320; 100 g=100
+Chocolate hazelnut spread |  | Desserts & bakery | v | 539 5.4 62.4 29.7 5.4 | serving=40; tablespoon=20; 100 g=100
+Fruit butter |  | Desserts & bakery | v | 173 0.4 42.5 0.3 1.5 | serving=20; 100 g=100
+Marmalade |  | Desserts & bakery | v | 246 0.3 66.3 0 0.7 | serving=20; individual packet=14; 100 g=100
+Guava paste |  | Desserts & bakery | v | 292 0.1 72.6 0.3 1.1 | serving=20; small piece=16; medium piece=32; 100 g=100
+Sweet potato paste |  | Desserts & bakery | v | 305 0.5 75.1 0.3 0.9 | serving=20; 100 g=100
+Bean paste, sweetened |  | Desserts & bakery | v | 226 6.2 50 0.5 5.3 | serving=20; 100 g=100
+Haupia |  | Desserts & bakery | v | 274 2 23.5 20.4 2 | serving=107; piece=23; US cup=213; 100 g=100
+Almonds, chocolate covered candy |  | Desserts & bakery | v | 560 13 44 38.8 6.4 | serving=55; piece=4; US cup=160; 100 g=100
+Chocolate candy |  | Desserts & bakery | v | 535 7.7 59.4 29.7 3.4 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+Chocolate candy with nuts |  | Desserts & bakery | v | 545 11 51.8 33.7 4.4 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+Chocolate candy with cereal |  | Desserts & bakery | v | 511 7.6 59.7 29.4 3.3 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+Chocolate candy, cookie filled |  | Desserts & bakery | v | 510 5.7 64.7 25.4 1 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+Chocolate chips |  | Desserts & bakery | v | 480 4.2 63.9 30 5.9 | serving=15; piece=1; US cup=225; 100 g=100
+Dark chocolate candy |  | Desserts & bakery | v | 550 5.1 60 32.2 7.2 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+Dark chocolate candy with nuts |  | Desserts & bakery | v | 560 8.3 52.2 36.3 7.9 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+White chocolate candy |  | Desserts & bakery | v | 539 5.9 59.2 32.1 0.2 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+Chocolate candy, fudge |  | Desserts & bakery | v | 396 1.7 79.4 7.9 0.8 | serving=30; US cup=160; 100 g=100
+Chocolate candy, caramel filled |  | Desserts & bakery | v | 474 6.4 66.4 21 2 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+Chocolate candy, caramel filled with nuts |  | Desserts & bakery | v | 484 7.4 63.6 23.1 2.5 | serving=45; piece=15; large/king size=90; US cup=160; 100 g=100
+Chocolate candy, coconut filled |  | Desserts & bakery | v | 500 5.4 56.9 27.8 4.1 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+Chocolate candy, cream filled |  | Desserts & bakery | v | 366 2.2 80.4 9.3 2.1 | serving=45; fun/snack size=15; large/king size=90; US cup=160; 100 g=100
+Chocolate candy, nougat filled |  | Desserts & bakery | e | 446 3.3 74.5 15 1.2 | serving=55; fun/snack size=15; piece=8; large/king size=110; 100 g=100
+Chocolate candy, nougat filled with nuts |  | Desserts & bakery | e | 483 6.5 63.2 22.7 2.2 | serving=55; fun/snack size=15; piece=8; large/king size=110; 100 g=100
+Chocolate candy, peanut butter filled |  | Desserts & bakery | v | 487 7.8 64.1 24.7 2.8 | serving=45; fun/snack size=15; piece=8; large/king size=90; 100 g=100
+Chocolate candy with dried fruit |  | Desserts & bakery | v | 390 4.1 68.4 14.8 3.1 | serving=45; fun/snack size=15; piece=2; large/king size=90; 100 g=100
+Licorice candy |  | Desserts & bakery | v | 396 0 98.9 0 0.1 | serving=60; fun/snack size=15; stick=10; piece=5; 100 g=100
+Marshmallow |  | Desserts & bakery | n | 318 1.8 81.3 0.2 0.1 | serving=30; US cup=40; piece=8; 100 g=100
+Caramel candy |  | Desserts & bakery | v | 384 3.1 82.4 5.7 0 | serving=60; fun/snack size=15; piece=5; large/king size=120; 100 g=100
+Nougat with nuts |  | Desserts & bakery | e | 444 8.4 72.6 13.3 3.6 | serving=60; fun/snack size=15; piece=10; large/king size=120; 100 g=100
+Peanuts, chocolate covered candy |  | Desserts & bakery | v | 556 14.3 44.1 37.7 5.4 | serving=55; fun/snack size=15; piece=4; US cup=160; 100 g=100
+Peanut brittle |  | Desserts & bakery | v | 486 7.6 71.2 19 2.5 | serving=30; piece=10; US cup=160; 100 g=100
+Mint candy |  | Desserts & bakery | v | 394 0 98.3 0.1 0 | serving=6; piece=2; 100 g=100
+Gummy candy |  | Desserts & bakery | n | 396 0 98.9 0 0.1 | serving=60; piece=2; large/king size=120; US cup=160; 100 g=100
+Hard candy |  | Desserts & bakery | v | 394 0 98 0.2 0 | serving=15; piece=5; pouch/regular size=60; large/king size=120; 100 g=100
+Lollipop |  | Desserts & bakery | v | 394 0 98 0.2 0 | serving=10; 100 g=100
+Cotton candy |  | Desserts & bakery | v | 401 0 99.6 0.3 0 | serving=30; US cup=10; 100 g=100
+Chocolate candy, candy shell |  | Desserts & bakery | v | 492 4.3 71.2 21.1 2.8 | serving=45; fun/snack size=15; piece=2; large/king size=90; 100 g=100
+Chocolate candy, candy shell with nuts |  | Desserts & bakery | v | 506 11 60.2 25.4 3.4 | serving=45; fun/snack size=15; piece=2; large/king size=90; 100 g=100
+## Meat & poultry
+Beef steak, chuck |  | Meat & poultry | n | 225 26 0.2 13.4 0 | serving=160; US cup=135; thin=120; thick=240; 100 g=100
+Beef steak, cube |  | Meat & poultry | n | 187 28.8 0 7.1 0 | serving=160; US cup=135; thin=120; thick=240; 100 g=100
+Beef steak, flank |  | Meat & poultry | n | 243 29.1 0 14.1 0 | serving=160; US cup=135; thin=120; thick=240; 100 g=100
+Beef steak, round |  | Meat & poultry | n | 166 29.7 0 4.2 0 | serving=160; US cup=135; thin=120; thick=240; 100 g=100
+Beef steak, tenderloin |  | Meat & poultry | n | 196 30.5 0 8.2 0 | serving=160; US cup=135; thin=120; thick=240; 100 g=100
+Beef steak, country fried |  | Meat & poultry | n | 306 19.9 7.9 21 0.3 | serving=160; US cup=135; thin=120; thick=240; 100 g=100
+Beef, oxtails |  | Meat & poultry | n | 257 25.9 0 16.5 0 | serving=85; US cup=135; tail bone=30; tail=240; 100 g=100
+Beef, shortribs |  | Meat & poultry | n | 253 18.2 12.1 14.1 0.3 | serving=140; US cup=135; rib=70; 100 g=100
+Beef, pot roast |  | Meat & poultry | n | 251 28.4 0 15.4 0 | serving=60; thick slice=90; US cup=135; 100 g=100
+Beef, stew meat |  | Meat & poultry | n | 251 28.4 0 15.4 0 | serving=135; 100 g=100
+Beef, corned |  | Meat & poultry | n | 251 18.2 0.5 19 0 | serving=60; piece/slice=30; US cup=135; 100 g=100
+Beef, brisket |  | Meat & poultry | n | 231 29.4 0 12 0 | serving=60; thick slice=90; US cup=135; 100 g=100
+Beef, sandwich steak |  | Meat & poultry | n | 326 18.3 0 27.6 0 | serving=60; steak=30; US cup=110; 100 g=100
+Beef, ground (raw) |  | Meat & poultry | n | 213 18.4 0 14.9 0 | serving=85; US cup=225; 100 g=100
+Beef, ground |  | Meat & poultry | n | 261 25.6 0 16.8 0 | serving=85; US cup=125; 100 g=100
+Beef, ground, patty |  | Meat & poultry | n | 272 25.4 0 18.2 0 | serving=85; small patty=65; large patty=120; US cup=125; 100 g=100
+Beef, bacon, cooked |  | Meat & poultry | n | 449 31.3 1.4 34.4 0 | serving=13; US cup=84; 100 g=100
+Beef, dried, chipped, uncooked |  | Meat & poultry | n | 153 31.1 2.8 1.9 0 | serving=40; slice=9; US cup=121; 100 g=100
+Beef, dried, chipped, cooked in fat |  | Meat & poultry | n | 225 28.1 2.5 11.3 0 | serving=43; US cup=128; 100 g=100
+Beef jerky |  | Meat & poultry | n | 410 33.2 11 25.6 1.8 | serving=30; giant jerk=18; super jerk=10; big jerk=7; 100 g=100
+Pork, ground |  | Meat & poultry | n | 299 26.9 0 21.2 0 | serving=85; US cup=125; 100 g=100
+Pork, carnitas |  | Meat & poultry | n | 271 24.6 0 18.3 0 | serving=135; 100 g=100
+Pork jerky |  | Meat & poultry | n | 412 35 9.7 24.7 0 | serving=42; strip=5; US cup=126; 100 g=100
+Pork, chop, stuffed |  | Meat & poultry | n | 190 18.4 7.8 9 1 | serving=180; US cup=135; 100 g=100
+Pork, tenderloin |  | Meat & poultry | n | 134 24.6 0.1 3.4 0 | serving=60; slice=30; US cup=135; 100 g=100
+Ham |  | Meat & poultry | n | 117 19 1.6 3.9 0 | serving=60; thick slice=90; US cup=135; 100 g=100
+Ham, prosciutto |  | Meat & poultry | n | 195 27.8 0.3 8.3 0 | serving=57; US cup=56; thin slice=9; 100 g=100
+Ham, ground |  | Meat & poultry | n | 167 20.9 0.5 8.4 0 | serving=85; US cup=125; 100 g=100
+Pork, roast |  | Meat & poultry | n | 181 26.6 0 7.5 0 | serving=60; thick slice=90; US cup=135; 100 g=100
+Pork, roll |  | Meat & poultry | n | 329 13.1 4.5 28.4 0 | serving=60; slice=30; 100 g=100
+Canadian bacon, cooked |  | Meat & poultry | n | 146 28.3 1.8 2.8 0 | serving=46; slice=23; 100 g=100
+Pork bacon, smoked or cured, cooked |  | Meat & poultry | n | 468 33.9 1.7 35.1 0 | serving=16; thick slice=12; medium slice=8; thin slice=5; 100 g=100
+Bacon or side pork, fresh, cooked |  | Meat & poultry | n | 468 33.9 1.7 35.1 0 | serving=16; medium slice=8; 100 g=100
+Pork, ribs |  | Meat & poultry | n | 254 16.2 12.1 15.1 0.3 | serving=105; US cup=135; rib=35; 100 g=100
+Pork, cracklings |  | Meat & poultry | n | 569 45 0 41.7 0 | serving=90; 100 g=100
+Pork, pig's feet |  | Meat & poultry | n | 236 21.8 0 15.9 0 | serving=85; US cup=80; 100 g=100
+Pork, pig's feet, pickled |  | Meat & poultry | n | 140 11.6 0 10 0 | serving=85; 100 g=100
+Pork, ham hocks |  | Meat & poultry | n | 268 14.6 1.1 22.8 0 | serving=85; US cup=140; 100 g=100
+Pork skin rinds |  | Meat & poultry | n | 544 61.3 0 31.3 0 | serving=30; small single serving bag=28; medium single serving bag=57; rind=1; 100 g=100
+Lamb, chop |  | Meat & poultry | n | 264 27.4 0 16.3 0 | serving=90; US cup=135; 100 g=100
+Lamb, ground |  | Meat & poultry | n | 281 24.6 0 19.5 0 | serving=85; US cup=125; 100 g=100
+Goat |  | Meat & poultry | n | 142 26.9 0 3 0 | serving=85; US cup=135; 100 g=100
+Veal, chop |  | Meat & poultry | n | 158 29.5 0.1 4.4 0 | serving=90; US cup=135; 100 g=100
+Veal, ground |  | Meat & poultry | n | 213 25.6 1.5 11.7 0 | serving=85; US cup=125; 100 g=100
+Rabbit |  | Meat & poultry | n | 204 30.1 0 8.3 0 | serving=85; US cup=135; 100 g=100
+Venison, steak |  | Meat & poultry | n | 149 30 0 2.4 0 | serving=85; US cup=135; 100 g=100
+Venison/deer jerky |  | Meat & poultry | n | 398 32.2 14.7 22.4 0 | serving=47; strip=14; US cup=140; 100 g=100
+Venison sausage |  | Meat & poultry | n | 312 20.2 0 25.1 0 | serving=35; slice=15; US cup=135; 100 g=100
+Bison |  | Meat & poultry | n | 178 25.2 0 8.6 0 | serving=85; US cup=135; 100 g=100
+Ostrich |  | Meat & poultry | n | 174 25.9 0 7 0 | serving=85; US cup=135; 100 g=100
+Chicken wing, baked, broiled, or roasted, from raw |  | Meat & poultry | n | 252 23.6 0 16.7 0 | serving=70; wing=35; drummette=22; 100 g=100
+Chicken wing, stewed |  | Meat & poultry | n | 247 22.6 0 16.7 0 | serving=90; wing=45; drummette=22; 100 g=100
+Chicken wing, grilled without sauce |  | Meat & poultry | n | 265 23.1 0 18.4 0 | serving=70; wing=35; drummette=22; 100 g=100
+Chicken wing, grilled with sauce |  | Meat & poultry | n | 250 19 7.3 15.5 0.2 | serving=110; wing=55; drummette=22; 100 g=100
+Chicken wing, sauteed |  | Meat & poultry | n | 265 23.1 0 18.4 0 | serving=70; wing=35; drummette=22; 100 g=100
+Chicken skin |  | Meat & poultry | n | 450 20.2 0 40.3 0 | serving=30; 100 g=100
+Chicken feet |  | Meat & poultry | n | 215 19.4 0.2 14.6 0 | serving=85; foot=35; 100 g=100
+Chicken fillet, grilled |  | Meat & poultry | n | 151 22.3 2.4 5.8 0 | serving=100; nugget=16
+Chicken, ground |  | Meat & poultry | n | 201 27.1 0 10.3 0 | serving=85; patty=60; US cup=130; 100 g=100
+Turkey, ground |  | Meat & poultry | n | 211 26.9 0 11.5 0 | serving=85; patty=60; US cup=130; 100 g=100
+Turkey, nuggets |  | Meat & poultry | n | 236 22.2 17.1 8.7 1.1 | serving=85; US cup=140; nugget=20; 100 g=100
+Turkey bacon, cooked |  | Meat & poultry | n | 368 29.5 4.2 25.9 0 | serving=22; thick slice=14; medium slice=11; thin slice=8; 100 g=100
+Goose, wild, roasted |  | Meat & poultry | n | 304 25.1 0 21.8 0 | serving=85; US cup=140; 100 g=100
+Dove, fried |  | Meat & poultry | n | 223 23.1 1.5 13.8 0 | serving=85; dove=110; US cup=140; 100 g=100
+Quail, cooked |  | Meat & poultry | n | 226 25 0 14 0 | serving=85; quail=75; US cup=135; 100 g=100
+Pheasant, cooked |  | Meat & poultry | n | 238 32.3 0 12 0 | serving=85; pheasant leg=75; US cup=135; 100 g=100
+Liver, beef |  | Meat & poultry | n | 174 26.3 5.1 4.6 0 | serving=85; US cup=125; 100 g=100
+Liver, chicken |  | Meat & poultry | n | 189 20 6.5 8.7 0.2 | serving=85; US cup=140; liver=22; 100 g=100
+Liver, paste or pate |  | Meat & poultry | n | 201 13.4 6.5 13.1 0 | serving=85; US cup=210; 100 g=100
+Heart (offal) |  | Meat & poultry | n | 164 28.2 0.1 4.7 0 | serving=85; US cup=145; heart=3; 100 g=100
+Kidney |  | Meat & poultry | n | 157 27 0 4.6 0 | serving=85; US cup=140; kidney=230; 100 g=100
+Sweetbreads |  | Meat & poultry | n | 124 22.5 0 3.1 0 | serving=85; pair=190; 100 g=100
+Tongue |  | Meat & poultry | n | 282 19.1 0 22.1 0 | serving=85; 100 g=100
+Tripe |  | Meat & poultry | n | 89 12.6 0 3.9 0 | serving=85; US cup=140; 100 g=100
+Chitterlings |  | Meat & poultry | n | 231 12.4 0 20.2 0 | serving=85; US cup=125; 100 g=100
+Gizzard |  | Meat & poultry | n | 153 30.2 0 2.7 0 | serving=85; US cup=145; gizzard=22; 100 g=100
+Hot dog, beef |  | Meat & poultry | n | 310 11.7 2.9 28 0 | serving=57; footlong=88; US cup=150; 100 g=100
+Hot dog, meat and poultry |  | Meat & poultry | n | 277 9.7 5 24.2 0 | serving=57; footlong=88; US cup=150; 100 g=100
+Hot dog, turkey |  | Meat & poultry | n | 223 12.2 3.8 17.3 0 | serving=57; footlong=88; US cup=150; 100 g=100
+Beef sausage |  | Meat & poultry | n | 341 13.3 3.4 28.7 0 | serving=60; bun-size=75; patty=35; breakfast size link=20; 100 g=100
+Beef sausage with cheese |  | Meat & poultry | n | 341 13.6 3.8 28.5 0 | serving=60; link=76; 100 g=100
+Blood sausage |  | Meat & poultry | n | 379 14.6 1.3 34.5 0 | serving=60; slice=8; 100 g=100
+Bratwurst, with cheese |  | Meat & poultry | n | 334 14 3.3 29 0 | serving=60; bun-size=75; 100 g=100
+Bologna |  | Meat & poultry | n | 281 10.3 6.3 23.8 0 | serving=57; US cup=140; 100 g=100
+Chorizo |  | Meat & poultry | n | 341 19.3 2.6 28.1 0 | serving=60; piece=75; patty=35; breakfast size link=20; 100 g=100
+Knockwurst |  | Meat & poultry | n | 307 11.1 3.2 27.7 0 | serving=60; bun-size=75; 100 g=100
+Mortadella |  | Meat & poultry | n | 311 16.4 3 25.4 0 | serving=30; 100 g=100
+Italian sausage |  | Meat & poultry | n | 317 18.2 2.1 26.2 0 | serving=60; bun-size=75; patty=35; breakfast size link=20; 100 g=100
+Pork sausage |  | Meat & poultry | n | 325 18.5 1.4 27.2 0 | serving=60; bun-size=75; patty=35; breakfast size link=20; 100 g=100
+Pork and beef sausage |  | Meat & poultry | n | 333 15.9 2.4 28 0 | serving=60; piece=75; patty=35; breakfast size link=20; 100 g=100
+Scrapple, cooked |  | Meat & poultry | n | 227 8.6 15 14.8 0.3 | serving=60; slice=25; 100 g=100
+Thuringer |  | Meat & poultry | n | 362 17.4 3.3 30.4 0 | serving=57; slice=8; US cup=140; 100 g=100
+Turkey sausage |  | Meat & poultry | n | 193 19.6 1.1 12.2 0 | serving=60; piece=75; patty=35; breakfast size link=20; 100 g=100
+Turkey and pork sausage |  | Meat & poultry | n | 307 22.7 0.7 23 0 | serving=60; bun-size=75; patty=35; breakfast size link=20; 100 g=100
+Pickled sausage |  | Meat & poultry | n | 314 18.1 2.1 26 0 | serving=60; sausage=14; 100 g=100
+Ham luncheon meat, loaf type |  | Meat & poultry | n | 117 18 1.6 4.4 0 | serving=56; US cup=140; 100 g=100
+Spam |  | Meat & poultry | n | 315 13.4 4.6 26.6 0 | serving=57; US cup=140; 100 g=100
+Liverwurst |  | Meat & poultry | n | 327 14.5 3.1 28.5 0 | serving=56; US cup=213; 100 g=100
+Luncheon meat, loaf type |  | Meat & poultry | n | 225 11.2 8.5 16 1.5 | serving=56; US cup=140; 100 g=100
+Chicken salad spread |  | Meat & poultry | n | 200 11.6 7.4 13.5 0 | serving=42; US cup=208; 100 g=100
+Ham salad spread |  | Meat & poultry | n | 216 8.7 10.6 15.5 0 | serving=42; US cup=253; 100 g=100
+Beef burgundy |  | Meat & poultry | n | 148 18.5 4.2 6 0.8 | serving=183; US cup=244; 100 g=100
+Guisada, beef |  | Meat & poultry | n | 115 10.8 2.5 6.6 0.5 | serving=255; 100 g=100
+Chili with meat and beans |  | Meat & poultry | n | 118 9.8 10.2 4.3 3 | serving=255; 100 g=100
+Chili with meat |  | Meat & poultry | n | 139 13.3 2.4 8.2 0.5 | serving=255; 100 g=100
+Creamed chipped or dried beef |  | Meat & poultry | n | 133 7.7 7.6 8.1 0.1 | serving=186; US cup=246; 100 g=100
+Beef curry |  | Meat & poultry | n | 113 7.6 6.5 6.6 1.4 | serving=240; 100 g=100
+Beef curry with rice |  | Meat & poultry | n | 119 5.6 15.1 4 1 | serving=200; 100 g=100
+Barbecue beef, with sauce |  | Meat & poultry | n | 228 19.8 12.2 10.8 0.3 | serving=180; US cup=240; slice=60; 100 g=100
+Steak tartare |  | Meat & poultry | n | 216 17.4 0.3 15.6 0.2 | serving=169; US cup=225; 100 g=100
+Barbecue pork, with sauce |  | Meat & poultry | n | 226 17.6 12.2 11.3 0.3 | serving=180; US cup=240; slice=60; 100 g=100
+Ham stroganoff |  | Meat & poultry | n | 131 7.6 5.2 8.8 0.7 | serving=183; US cup=244; 100 g=100
+Guisada, pork |  | Meat & poultry | n | 118 10.3 2.5 7.1 0.5 | serving=255; 100 g=100
+Pork with chili and tomatoes |  | Meat & poultry | n | 95 11.6 2.7 4 0.9 | serving=177; US cup=236; 100 g=100
+Veal scallopini |  | Meat & poultry | n | 241 18.7 1.5 17.5 0.4 | serving=105; slice with sauce=96; US cup=140; 100 g=100
+Veal Marsala |  | Meat & poultry | n | 175 17.8 6.7 8.5 0.5 | serving=96; 100 g=100
+Veal parmigiana |  | Meat & poultry | n | 204 15.3 8.3 11.9 0.8 | serving=157; patty with sauce and cheese=182; US cup=209; 100 g=100
+Veal cordon bleu |  | Meat & poultry | n | 219 23.7 9.3 9.7 0.6 | serving=229; 100 g=100
+Chicken cacciatore |  | Meat & poultry | n | 174 13.2 6.9 10.6 1.1 | serving=244; chicken leg with sauce=197; chicken thigh with sauce=107; chicken drumstick with sauce=90; 100 g=100
+Chili with chicken and beans |  | Meat & poultry | n | 99 10.2 10.2 2.1 3 | serving=255; 100 g=100
+Chili with chicken |  | Meat & poultry | n | 100 14.1 2.4 3.7 0.5 | serving=255; 100 g=100
+Chili, white |  | Meat & poultry | n | 95 9.9 9.7 1.9 2.4 | serving=255; 100 g=100
+Chicken fricassee |  | Meat & poultry | n | 121 10.7 3.5 7.2 0.1 | serving=244; 100 g=100
+Barbecue chicken |  | Meat & poultry | n | 167 19 12.2 4.6 0.3 | serving=180; US cup=240; 100 g=100
+Chicken curry with rice |  | Meat & poultry | n | 116 5 15.1 4 1 | serving=200; 100 g=100
+Chicken with mole sauce |  | Meat & poultry | n | 137 19 3.2 5.6 0.3 | serving=244; 100 g=100
+Chicken cordon bleu |  | Meat & poultry | n | 210 22.6 9.3 9.2 0.6 | serving=140; roll=229; 100 g=100
+Beef roast, hash |  | Meat & poultry | n | 140 13.2 10.7 5.1 1 | serving=142; US cup=190; 100 g=100
+Corned beef hash |  | Meat & poultry | n | 164 8.7 9.3 10.2 1.1 | serving=165; US cup=220; large can=716; 100 g=100
+Chili with macaroni |  | Meat & poultry | n | 126 9 14.4 3.6 2.8 | serving=255; 100 g=100
+Beef stroganoff with noodles |  | Meat & poultry | n | 129 7.8 9 6.8 0.7 | serving=320; US cup=256; package=1408; 100 g=100
+Beef wellington |  | Meat & poultry | n | 368 19.2 10.2 27.4 0.4 | serving=87; slice=116; 100 g=100
+Corned beef patty |  | Meat & poultry | n | 164 8.7 9.3 10.2 1.1 | serving=100
+Ham or pork with stuffing |  | Meat & poultry | n | 143 6.3 10.4 8.3 0.4 | serving=150; stuffed pork chop=155; US cup=200; 100 g=100
+Ham croquette |  | Meat & poultry | n | 273 18 2.6 20.7 0.2 | serving=105; US cup=140; croquette=62; 100 g=100
+Pork stew |  | Meat & poultry | n | 109 8.3 6.3 5.4 1.3 | serving=255; 100 g=100
+Lamb or mutton loaf |  | Meat & poultry | n | 192 14 7.4 11.6 0.3 | serving=70; small=86; medium slice=108; US cup=140; 100 g=100
+Chicken hash |  | Meat & poultry | n | 110 9.6 8.3 4.1 1.3 | serving=190; 100 g=100
+Chicken tetrazzini |  | Meat & poultry | n | 119 12 7 4.8 0.5 | serving=307; US cup=246; 100 g=100
+Chicken with dumplings |  | Meat & poultry | n | 144 15.7 8 5.5 0.3 | serving=244; 100 g=100
+Chicken with stuffing |  | Meat & poultry | n | 172 20 11.7 4.9 0.5 | serving=200; 100 g=100
+Chicken cake, patty, or croquette |  | Meat & poultry | n | 262 20.8 2.6 18.8 0.2 | serving=140; cake=85; croquette=62; 100 g=100
+Beef stew |  | Meat & poultry | n | 107 8.8 6.3 5.1 1.3 | serving=255; 100 g=100
+Stuffed grape leaves with beef and rice |  | Meat & poultry | n | 228 8.2 11.3 17 3.1 | serving=202; US cup=162; roll=21; 100 g=100
+Pot pie (beef) |  | Meat & poultry | n | 271 8.9 24 15.4 2 | serving=250; slice=210; US cup=200; pie=1260; 100 g=100
+Stuffed grape leaves with lamb and rice |  | Meat & poultry | n | 271 8.2 11.9 21.5 3.3 | serving=202; US cup=162; roll=21; 100 g=100
+Lamb stew |  | Meat & poultry | n | 117 8.2 6.3 6.4 1.3 | serving=255; 100 g=100
+Chicken stew |  | Meat & poultry | n | 84 9.2 6.3 2.3 1.3 | serving=255; 100 g=100
+Pot pie (chicken) |  | Meat & poultry | n | 255 9.2 24 13.5 2 | serving=250; slice=210; US cup=200; pie=1260; 100 g=100
+Swiss steak |  | Meat & poultry | n | 115 15.5 3.7 4.4 0.9 | serving=187; medium piece with sauce=170; large piece with sauce=227; US cup=249; 100 g=100
+Pepper steak |  | Meat & poultry | n | 145 11.9 4.3 9.1 0.7 | serving=163; US cup=217; 100 g=100
+Beef, ground, with egg and onion |  | Meat & poultry | n | 228 21.9 1.1 14.5 0.1 | serving=143; large patty=113; US cup=190; medium patty=85; 100 g=100
+Beef salad |  | Meat & poultry | n | 261 17.8 2.9 19.3 0.4 | serving=136; US cup=182; 100 g=100
+Cabbage with ham hocks |  | Meat & poultry | n | 75 7.8 4.9 2.6 1.7 | serving=150; US cup=200; 100 g=100
+Frankfurters or hot dogs and sauerkraut |  | Meat & poultry | n | 198 7.6 3.4 17.3 1.1 | serving=110; frankfurter with sauerkraut=120; US cup=147; 100 g=100
+Pork hash |  | Meat & poultry | n | 186 12.9 2 13.7 0.5 | serving=142; US cup=190; 100 g=100
+Chicken creole, without rice |  | Meat & poultry | n | 103 13.8 3 4.2 1.1 | serving=246; 100 g=100
+Chicken divan |  | Meat & poultry | n | 140 15.5 4 7.3 1.3 | serving=236; 100 g=100
+Chicken salad with egg |  | Meat & poultry | n | 228 13.8 2.7 18.1 0.4 | serving=113; US cup=226; 100 g=100
+Antipasto with ham, fish, cheese, vegetables |  | Meat & poultry | n | 158 11.6 3.8 10.7 1.1 | serving=402; US cup=115; 100 g=100
+Livers, chicken, chopped, with eggs and onion |  | Meat & poultry | n | 226 12.9 2.9 17.7 0.4 | serving=156; US cup=208; 100 g=100
+Liver, beef or calves, and onions |  | Meat & poultry | n | 129 16.7 7 3.6 0.5 | serving=151; slice with onions=143; US cup=202; 100 g=100
+Bacon bits |  | Meat & poultry | n | 476 32 28.6 25.9 10.2 | serving=4; tablespoon=7; 100 g=100
+Chicken cornbread |  | Meat & poultry | n | 167 13.8 9.4 8.2 0.4 | serving=92; piece=67; 100 g=100
+Adobo, with noodles |  | Meat & poultry | n | 172 16.9 8.1 7.7 0.4 | serving=224; 100 g=100
+Adobo, with rice |  | Meat & poultry | n | 181 17.7 8.9 7.9 0.2 | serving=244; 100 g=100
+## Fish & seafood
+Raw fish |  | Fish & seafood | n | 94 17.2 0 2.3 0 | serving=85; US cup=135; 100 g=100
+Smoked fish |  | Fish & seafood | n | 116 25.2 0 1 0 | serving=85; US cup=135; 100 g=100
+Fish sticks |  | Fish & seafood | n | 277 11 21.7 16.2 1.5 | serving=85; stick=20; 100 g=100
+Anchovy |  | Fish & seafood | n | 210 28.9 0 9.7 0 | serving=85; can=45; anchovy=4; 100 g=100
+Carp |  | Fish & seafood | n | 213 20 7.8 10.7 0.3 | serving=90; US cup=135; whole fish=270; 100 g=100
+Catfish, baked or broiled |  | Fish & seafood | n | 189 18.9 0 11.9 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Catfish, grilled |  | Fish & seafood | n | 171 19.3 0 9.8 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Catfish, fried |  | Fish & seafood | n | 255 13.5 11.7 16.7 0.5 | serving=90; US cup=135; whole fish=270; 100 g=100
+Catfish, steamed |  | Fish & seafood | n | 150 19.2 0 7.5 0 | serving=90; large fillet=135; whole fish=270; 100 g=100
+Cod, baked or broiled |  | Fish & seafood | n | 126 19 0 5 0 | serving=140; US cup=135; steak=210; whole fish=420; 100 g=100
+Cod, grilled |  | Fish & seafood | n | 108 19.4 0 2.8 0 | serving=140; US cup=135; large fillet=210; whole fish=420; 100 g=100
+Cod, fried |  | Fish & seafood | n | 217 13.5 11.7 12.5 0.5 | serving=140; US cup=135; large fillet=210; whole fish=420; 100 g=100
+Cod, steamed |  | Fish & seafood | n | 87 19.3 0 0.5 0 | serving=140; US cup=135; steak=210; whole fish=420; 100 g=100
+Croaker |  | Fish & seafood | n | 189 19.9 7.8 8.2 0.3 | serving=90; US cup=135; whole fish=270; 100 g=100
+Eel |  | Fish & seafood | n | 273 20.6 7.8 17.1 0.3 | serving=85; US cup=135; 100 g=100
+Flounder, baked or broiled |  | Fish & seafood | n | 128 15.4 0 6.9 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Flounder, grilled |  | Fish & seafood | n | 109 15.7 0 4.7 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Flounder, fried |  | Fish & seafood | n | 217 11.4 11.7 13.6 0.5 | serving=90; US cup=135; whole fish=270; 100 g=100
+Flounder, steamed |  | Fish & seafood | n | 88 15.7 0 2.4 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Haddock, baked or broiled |  | Fish & seafood | n | 126 20.3 0 5.1 0 | serving=140; US cup=135; large fillet=210; whole fish=420; 100 g=100
+Haddock, grilled |  | Fish & seafood | n | 108 20.7 0 2.8 0 | serving=140; US cup=135; steak=210; whole fish=420; 100 g=100
+Haddock, fried |  | Fish & seafood | n | 217 14.3 11.7 12.5 0.5 | serving=140; US cup=135; large fillet=210; whole fish=420; 100 g=100
+Haddock, steamed |  | Fish & seafood | n | 87 20.6 0 0.6 0 | serving=140; US cup=135; steak=210; whole fish=420; 100 g=100
+Halibut |  | Fish & seafood | n | 175 20.7 7.8 6.2 0.3 | serving=140; US cup=135; steak=210; whole fish=420; 100 g=100
+Herring |  | Fish & seafood | n | 245 20.1 7.8 14.3 0.3 | serving=85; fillet=90; US cup=135; whole fish=270; 100 g=100
+Pickled fish |  | Fish & seafood | n | 262 14.2 9.6 18 0 | serving=85; US cup=135; 100 g=100
+Mackerel, baked or broiled |  | Fish & seafood | n | 237 24.9 0 14.3 0 | serving=140; US cup=135; large fillet=210; 100 g=100
+Mackerel, grilled |  | Fish & seafood | n | 221 25.4 0 12.3 0 | serving=140; US cup=135; large fillet=210; 100 g=100
+Mackerel, fried |  | Fish & seafood | n | 284 17.2 11.7 18.2 0.5 | serving=140; US cup=135; large fillet=210; 100 g=100
+Mullet |  | Fish & seafood | n | 202 21.6 7.8 8.8 0.3 | serving=140; US cup=135; whole fish=420; 100 g=100
+Perch, baked or broiled |  | Fish & seafood | n | 139 19 0 6.5 0 | serving=90; large fillet=135; whole fish=270; 100 g=100
+Perch, grilled |  | Fish & seafood | n | 121 19.4 0 4.2 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Perch, fried |  | Fish & seafood | n | 224 13.6 11.7 13.3 0.5 | serving=90; large fillet=135; whole fish=270; 100 g=100
+Perch, steamed |  | Fish & seafood | n | 115 24.5 0 1.2 0 | serving=90; large fillet=135; whole fish=270; 100 g=100
+Pike |  | Fish & seafood | n | 172 21.5 7.8 5.6 0.3 | serving=140; US cup=135; steak=210; 100 g=100
+Pompano, baked or broiled |  | Fish & seafood | n | 244 23 0 16.3 0 | serving=90; large fillet=135; whole fish=270; 100 g=100
+Pompano, grilled |  | Fish & seafood | n | 228 23.4 0 14.3 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Pompano, fried |  | Fish & seafood | n | 289 16 11.7 19.4 0.5 | serving=90; large fillet=135; whole fish=270; 100 g=100
+Pompano, steamed |  | Fish & seafood | n | 207 23.4 0 12 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Snapper |  | Fish & seafood | n | 185 22.8 7.8 6.3 0.3 | serving=90; US cup=135; whole fish=270; 100 g=100
+Salmon (raw) |  | Fish & seafood | n | 188 20.4 0 11.2 0 | serving=85; US cup=135; 100 g=100
+Salmon, baked or broiled |  | Fish & seafood | n | 274 25.4 0 18.4 0 | serving=140; US cup=135; large fillet=210; 100 g=100
+Salmon, grilled |  | Fish & seafood | n | 259 25.9 0 16.5 0 | serving=140; US cup=135; large fillet=210; 100 g=100
+Salmon, fried |  | Fish & seafood | n | 307 17.4 11.7 20.7 0.5 | serving=140; US cup=135; steak=210; 100 g=100
+Salmon, steamed |  | Fish & seafood | n | 237 25.8 0 14.1 0 | serving=140; US cup=135; large fillet=210; 100 g=100
+Salmon, smoked |  | Fish & seafood | n | 117 18.3 0 4.3 0 | serving=85; US cup=135; 100 g=100
+Bass, baked or broiled |  | Fish & seafood | n | 161 22.9 0 7 0 | serving=90; large fillet=135; 100 g=100
+Bass, grilled |  | Fish & seafood | n | 143 23.4 0 4.8 0 | serving=90; US cup=135; 100 g=100
+Bass, fried |  | Fish & seafood | n | 238 15.9 11.7 13.7 0.5 | serving=90; US cup=135; 100 g=100
+Bass, steamed |  | Fish & seafood | n | 123 23.3 0 2.5 0 | serving=90; large fillet=135; 100 g=100
+Shark |  | Fish & seafood | n | 216 23.3 7.8 9.6 0.3 | serving=140; US cup=135; steak=210; 100 g=100
+Swordfish |  | Fish & seafood | n | 231 21.9 7.8 11.8 0.3 | serving=140; US cup=135; steak=210; 100 g=100
+Trout, baked or broiled |  | Fish & seafood | n | 216 24.8 0 12.2 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Trout, grilled |  | Fish & seafood | n | 199 25.3 0 10.1 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Trout, fried |  | Fish & seafood | n | 271 17.1 11.7 16.9 0.5 | serving=90; large fillet=135; whole fish=270; 100 g=100
+Trout, steamed |  | Fish & seafood | n | 178 25.2 0 7.8 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Tuna (raw) |  | Fish & seafood | n | 109 24.4 0 0.5 0 | serving=85; US cup=135; 100 g=100
+Tuna, cooked |  | Fish & seafood | n | 176 30.3 0 5.1 0 | serving=90; steak=135; 100 g=100
+Whiting, baked or broiled |  | Fish & seafood | n | 153 22.8 0 6.2 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Whiting, grilled |  | Fish & seafood | n | 134 23.2 0 3.9 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Whiting, fried |  | Fish & seafood | n | 233 15.8 11.7 13.2 0.5 | serving=90; large fillet=135; whole fish=270; 100 g=100
+Whiting, steamed |  | Fish & seafood | n | 114 23.1 0 1.7 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Tilapia, baked or broiled |  | Fish & seafood | n | 160 25 0 6.7 0 | serving=90; large fillet=135; whole fish=270; 100 g=100
+Tilapia, grilled |  | Fish & seafood | n | 142 25.5 0 4.4 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Tilapia, fried |  | Fish & seafood | n | 237 17.2 11.7 13.5 0.5 | serving=90; US cup=135; whole fish=270; 100 g=100
+Tilapia, steamed |  | Fish & seafood | n | 121 25.4 0 2.1 0 | serving=90; US cup=135; whole fish=270; 100 g=100
+Frog legs |  | Fish & seafood | n | 220 14.4 11.7 12.4 0.5 | serving=85; leg=25; 100 g=100
+Octopus |  | Fish & seafood | n | 226 13.2 13.4 13 0.5 | serving=85; US cup=135; 100 g=100
+Caviar |  | Fish & seafood | n | 264 24.6 4 17.9 0 | serving=16; 100 g=100
+Calamari, cooked |  | Fish & seafood | n | 155 19.4 3.8 6.2 0 | serving=85; US cup=135; item=15; 100 g=100
+Calamari, fried |  | Fish & seafood | n | 234 13.8 14.1 13.2 0.5 | serving=85; US cup=135; item=15; 100 g=100
+Abalone |  | Fish & seafood | n | 177 21.2 7.5 6.1 0 | serving=85; US cup=135; 100 g=100
+Clams (raw) |  | Fish & seafood | n | 86 14.7 3.6 1 0 | serving=85; clam=15; US cup=225; 100 g=100
+Clams, baked or broiled |  | Fish & seafood | n | 148 18.2 4.4 5.7 0 | serving=85; US cup=135; clam=15; 100 g=100
+Clams, fried |  | Fish & seafood | n | 230 13.1 14.4 12.9 0.5 | serving=85; US cup=135; clam=15; strip=5; 100 g=100
+Clams, steamed or boiled |  | Fish & seafood | n | 109 18.6 4.5 1.2 0 | serving=85; US cup=135; clam=15; 100 g=100
+Crab |  | Fish & seafood | n | 83 17.9 0 0.7 0 | serving=85; crab=40; US cup=135; leg=15; 100 g=100
+Crab, soft shell |  | Fish & seafood | n | 227 15.5 11.7 12.7 0.5 | serving=65; 100 g=100
+Crayfish, fried |  | Fish & seafood | n | 223 14.1 11.7 12.9 0.5 | serving=85; US cup=135; crayfish=15; 100 g=100
+Crayfish, cooked |  | Fish & seafood | n | 97 20.2 0 1.2 0 | serving=85; US cup=135; crayfish=15; 100 g=100
+Lobster |  | Fish & seafood | n | 97 20.9 0 0.9 0 | serving=85; tail=100; claw=50; US cup=135
+Mussels |  | Fish & seafood | n | 109 15.1 4.7 2.8 0 | serving=85; US cup=135; mussel=15; 100 g=100
+Oysters (raw) |  | Fish & seafood | n | 51 5.7 2.7 1.7 0 | serving=85; oyster=15; US cup=225; 100 g=100
+Oysters, baked or broiled |  | Fish & seafood | n | 104 7.1 3.4 6.7 0 | serving=85; US cup=135; oyster=15; 100 g=100
+Oysters, steamed |  | Fish & seafood | n | 65 7.2 3.4 2.2 0 | serving=85; US cup=135; oyster=15; 100 g=100
+Oysters, fried |  | Fish & seafood | n | 203 6.3 13.8 13.5 0.5 | serving=85; US cup=135; oyster=15; 100 g=100
+Scallops, baked or broiled |  | Fish & seafood | n | 126 15 4 5.1 0 | serving=85; US cup=135; scallop=15; 100 g=100
+Scallops, grilled |  | Fish & seafood | n | 108 15.3 4 2.9 0 | serving=85; US cup=135; scallop=15; 100 g=100
+Scallops, steamed or boiled |  | Fish & seafood | n | 87 15.2 4 0.6 0 | serving=85; US cup=135; scallop=15; 100 g=100
+Scallops, fried |  | Fish & seafood | n | 217 11.1 14.1 12.5 0.5 | serving=85; US cup=135; scallop=15; 100 g=100
+Shrimp, baked or broiled |  | Fish & seafood | n | 129 16.9 1.1 5.8 0 | serving=85; US cup=135; prawn=20; large/jumbo shrimp=15; 100 g=100
+Shrimp, grilled |  | Fish & seafood | n | 110 17.3 1.2 3.5 0 | serving=85; US cup=135; prawn=20; large/jumbo shrimp=15; 100 g=100
+Shrimp, steamed or boiled |  | Fish & seafood | n | 90 17.2 1.1 1.3 0 | serving=85; US cup=135; prawn=20; large/jumbo shrimp=15; 100 g=100
+Shrimp, fried |  | Fish & seafood | n | 218 12.3 12.4 12.9 0.5 | serving=85; US cup=135; prawn=20; large/jumbo shrimp=15; 100 g=100
+Shrimp, dried |  | Fish & seafood | n | 250 51 0 3.4 0 | serving=85; US cup=135; 100 g=100
+Escargot |  | Fish & seafood | n | 158 20 2.5 6.9 0 | serving=85; snail=5; 100 g=100
+Fish timbale or mousse |  | Fish & seafood | n | 149 10.1 2 11 0 | serving=88; US cup=175; 100 g=100
+Shrimp cocktail |  | Fish & seafood | n | 99 13.2 7.9 1.2 0.4 | serving=125; shrimp with sauce=15; US cup=250; 100 g=100
+Seafood thermidor |  | Fish & seafood | n | 251 10.6 4.7 21.2 0.1 | serving=125; US cup=250; 100 g=100
+Seafood sauce |  | Fish & seafood | n | 203 8.5 2.5 17.4 0.1 | serving=32; tablespoon=16; 100 g=100
+Shrimp with lobster sauce |  | Fish & seafood | n | 151 16.8 2.2 7.8 0 | serving=92; US cup=185; 100 g=100
+Shrimp scampi |  | Fish & seafood | n | 192 15.4 2.3 13 0.2 | serving=125; shrimp=15; US cup=250; 100 g=100
+Fish curry with rice |  | Fish & seafood | n | 107 4 15.2 3.4 1 | serving=200; 100 g=100
+Fish stew |  | Fish & seafood | n | 46 7.6 2.8 0.4 0.5 | serving=255; 100 g=100
+Crab, cake |  | Fish & seafood | n | 214 14.4 4.5 15 0.3 | serving=85; 100 g=100
+Fish cake or patty |  | Fish & seafood | n | 212 13.6 10.4 12.6 1.2 | serving=85; 100 g=100
+Gefilte fish |  | Fish & seafood | n | 82 10.4 8.7 0.4 0.4 | serving=125; piece with broth=68; US cup=250; 100 g=100
+Salmon cake or patty |  | Fish & seafood | n | 285 16.1 4.5 22.1 0.3 | serving=85; 100 g=100
+Shrimp and noodles with tomato sauce |  | Fish & seafood | n | 134 6.5 15.4 5.2 1.1 | serving=280; US cup=224; 100 g=100
+Tuna cake or patty |  | Fish & seafood | n | 206 15.3 2.6 14.9 0.2 | serving=120; 100 g=100
+Clam cake or patty |  | Fish & seafood | n | 246 19 6.8 15.4 0.2 | serving=120; 100 g=100
+Flounder with crab stuffing |  | Fish & seafood | n | 136 15.1 5.7 5.5 0.3 | serving=135; piece=210; 100 g=100
+Lobster with bread stuffing, baked |  | Fish & seafood | n | 177 15 9.8 8.3 0.5 | serving=135; lobster=400; 100 g=100
+Clams Casino |  | Fish & seafood | n | 162 11.8 10.3 7.9 1 | serving=85; clam=30; 100 g=100
+Shrimp, cake or patty |  | Fish & seafood | n | 218 13.9 5.3 15.3 0.3 | serving=85; 100 g=100
+Shrimp with crab stuffing |  | Fish & seafood | n | 174 16.4 6.2 9 0.3 | serving=70; stuffed shrimp=16; US cup=140; 100 g=100
+Shrimp toast |  | Fish & seafood | n | 222 8.5 12 15.4 0.8 | serving=48; 100 g=100
+Shrimp creole, with rice |  | Fish & seafood | n | 123 10.1 11.9 3.6 0.8 | serving=304; US cup=243; 100 g=100
+Crab salad |  | Fish & seafood | n | 188 9.4 1.3 15.9 0.4 | serving=104; US cup=208; 100 g=100
+Lobster salad |  | Fish & seafood | n | 187 10.3 1.2 15.4 0.4 | serving=91; US cup=182; 100 g=100
+Salmon salad |  | Fish & seafood | n | 213 10.8 2.7 17.4 0.4 | serving=104; US cup=208; 100 g=100
+Shrimp salad |  | Fish & seafood | n | 196 10.7 1.3 16.2 0.4 | serving=91; US cup=182; 100 g=100
+Seafood salad |  | Fish & seafood | n | 190 10.1 1.2 15.8 0.4 | serving=104; US cup=208; 100 g=100
+Tuna salad with cheese |  | Fish & seafood | n | 214 11.3 2.9 17.6 0.4 | serving=119; US cup=238; 100 g=100
+Tuna salad with egg |  | Fish & seafood | n | 190 10.3 2.7 15.4 0.4 | serving=119; US cup=238; 100 g=100
+Fish, tofu and vegetable tempura |  | Fish & seafood | n | 177 4 4.5 16 1.1 | serving=134; US cup=63; 100 g=100
+Oysters Rockefeller |  | Fish & seafood | n | 134 7.6 9.4 7.5 1.9 | serving=85; oyster=30; 100 g=100
+Lomi salmon |  | Fish & seafood | n | 60 7.5 3.3 1.9 1 | serving=117; US cup=234; 100 g=100
+Shrimp creole, no rice |  | Fish & seafood | n | 124 14.3 4.5 5.2 1 | serving=123; US cup=246; 100 g=100
+Lau lau |  | Fish & seafood | n | 140 15.2 0 8.3 0 | serving=135; lau lau=214; 100 g=100
+Gumbo, no rice |  | Fish & seafood | n | 83 8.5 4 3.7 0.9 | serving=122; US cup=244; 100 g=100
+Lobster gumbo |  | Fish & seafood | n | 59 6.2 4.6 1.8 0.9 | serving=122; US cup=244; 100 g=100
+Shrimp gumbo |  | Fish & seafood | n | 61 6.5 4.6 1.9 0.9 | serving=122; US cup=244; 100 g=100
+Bacalaitos fritos |  | Fish & seafood | n | 281 14.4 36.1 8.6 1.2 | serving=85; fritter=35; 100 g=100
+## Vegetables
+Greens with ham or pork |  | Vegetables | n | 47 4.9 4.7 1.4 3.6 | serving=108; US cup=144; 100 g=100
+Vegetarian stew |  | Vegetables | v | 33 0.7 3.1 2.1 1.1 | serving=185; US cup=247; 100 g=100
+Stuffed pepper, with meat |  | Vegetables | n | 198 9.2 4.2 15.9 0.7 | serving=99; US cup=198; 100 g=100
+Stuffed pepper, with rice and meat |  | Vegetables | n | 178 7.8 9.9 11.7 0.7 | serving=99; US cup=198; 100 g=100
+Stuffed pepper, with rice, meatless |  | Vegetables | e | 166 3.8 12 11.3 0.7 | serving=99; US cup=198; 100 g=100
+Stuffed tomato, with rice and meat |  | Vegetables | n | 99 4.8 9.9 4.5 1 | serving=99; tomato with filling=149; US cup=198; 100 g=100
+Stuffed tomato, with rice, meatless |  | Vegetables | e | 77 1.6 13 2.1 1.1 | serving=99; tomato with filling=149; US cup=198; 100 g=100
+Potato, french fries, with cheese |  | Vegetables | v | 260 3.3 29.8 14.2 2.6 | serving=130; US cup=92; fry=8; 100 g=100
+Potato, french fries, with chili and cheese |  | Vegetables | n | 221 4.7 24.9 11.4 2.7 | serving=227; US cup=124; fry=10; 100 g=100
+Potato, french fries, with chili |  | Vegetables | n | 241 5.2 30.8 10.8 3.6 | serving=130; US cup=92; fry=8; 100 g=100
+Potato, home fries, with vegetables |  | Vegetables | v | 173 1.7 15.6 11.8 1.5 | serving=100; US cup=200
+Potato skins, with cheese |  | Vegetables | v | 199 6.1 16.3 12.4 1.5 | serving=113; 100 g=100
+Potato skins, with cheese and bacon |  | Vegetables | n | 215 7.6 15.5 13.7 1.4 | serving=113; 100 g=100
+Potato patty |  | Vegetables | v | 171 3.9 13.5 11.3 1.5 | serving=80; patty=55; US cup=160; 100 g=100
+Potato, baked, peel eaten |  | Vegetables | v | 93 2.5 21 0.1 2.2 | serving=285; small=230; large=400; US cup=130; 100 g=100
+Potato, baked, peel eaten, with cheese |  | Vegetables | v | 153 4.1 17.4 7.7 1.7 | serving=315; small=260; large=445; US cup=160; 100 g=100
+Plantain (raw) |  | Vegetables | v | 122 1.3 31.9 0.3 1.7 | serving=180; 100 g=100
+Cassava, cooked |  | Vegetables | v | 191 1.4 39.6 3 1.9 | serving=80; US cup=160; 100 g=100
+Yuca fries |  | Vegetables | v | 269 1.2 34.7 13.9 1.6 | serving=70; US cup=140; 100 g=100
+Taro, cooked |  | Vegetables | v | 141 1.6 27.6 3 4.3 | serving=80; US cup=160; 100 g=100
+Beet greens (raw) |  | Vegetables | v | 22 2.2 4.3 0.1 3.7 | serving=19; leaf=32; US cup=38; 100 g=100
+Beet greens, cooked |  | Vegetables | v | 48 2.3 4.5 2.9 3.9 | serving=75; US cup=150; 100 g=100
+Broccoli raab (raw) |  | Vegetables | v | 22 3.2 2.9 0.5 2.7 | serving=20; US cup=40; 100 g=100
+Broccoli raab, cooked |  | Vegetables | v | 46 3.2 2.9 3.1 2.7 | serving=85; US cup=170; 100 g=100
+Chard (raw) |  | Vegetables | v | 19 1.8 3.7 0.2 1.6 | serving=18; US cup=36; leaf=48; 100 g=100
+Chard, cooked |  | Vegetables | v | 44 1.9 3.9 3 1.7 | serving=75; US cup=150; 100 g=100
+Collards (raw) |  | Vegetables | v | 32 3 5.4 0.6 4 | serving=18; US cup=36; 100 g=100
+Cress (raw) |  | Vegetables | v | 32 2.6 5.5 0.7 1.1 | serving=6; sprig=1; US cup=50; 100 g=100
+Cress, cooked |  | Vegetables | v | 58 2.7 5.7 3.5 1.1 | serving=70; US cup=140; 100 g=100
+Dandelion greens (raw) |  | Vegetables | v | 45 2.7 9.2 0.7 3.5 | serving=28; US cup=55; 100 g=100
+Dandelion greens, cooked |  | Vegetables | v | 71 2.8 9.6 3.5 3.6 | serving=55; US cup=110; 100 g=100
+Romaine lettuce (raw) |  | Vegetables | v | 21 1 4.1 0.1 1.8 | serving=18; leaf=13; US cup=35; head=376; 100 g=100
+Caesar salad, with romaine, no dressing |  | Vegetables | n | 77 4 7.5 3.4 1.8 | serving=79; 100 g=100
+Escarole, cooked |  | Vegetables | v | 37 1.1 3 2.7 2.7 | serving=68; US cup=135; head=321; 100 g=100
+Kale (raw) |  | Vegetables | v | 43 2.9 4.4 1.5 4.1 | serving=13; leaf=10; US cup=25; baby leaf=1; 100 g=100
+Lambsquarter, cooked |  | Vegetables | v | 54 3.1 4.8 3.2 2 | serving=93; US cup=185; 100 g=100
+Mustard greens (raw) |  | Vegetables | v | 27 2.9 4.7 0.4 3.2 | serving=28; US cup=56; 100 g=100
+Poke greens, cooked |  | Vegetables | v | 42 2.2 3 2.9 1.5 | serving=75; US cup=150; 100 g=100
+Radicchio (raw) |  | Vegetables | v | 23 1.4 4.5 0.2 0.9 | serving=20; leaf=8; US cup=40; 100 g=100
+Spinach (raw) |  | Vegetables | v | 27 2.9 2.4 0.6 1.6 | serving=13; leaf=10; US cup=25; 100 g=100
+Spinach, creamed |  | Vegetables | e | 90 2.4 6.1 6.1 1.2 | serving=100; US cup=200
+Taro leaves, cooked |  | Vegetables | v | 68 5.2 7 3.5 3.9 | serving=75; US cup=150; 100 g=100
+Watercress (raw) |  | Vegetables | v | 11 2.3 1.3 0.1 0.5 | serving=17; sprig=2; US cup=34; 100 g=100
+Watercress, cooked |  | Vegetables | v | 36 2.4 1.4 2.8 0.5 | serving=71; US cup=142; 100 g=100
+Fried broccoli |  | Vegetables | e | 223 4.3 22.4 12.9 1.7 | serving=43; floweret=13; US cup=85; 100 g=100
+Broccoli, chinese (raw) |  | Vegetables | v | 26 1.2 4.7 0.8 2.6 | serving=18; US cup=36; 100 g=100
+Broccoli, Chinese, cooked |  | Vegetables | v | 50 1.2 4.7 3.4 2.6 | serving=44; US cup=88; 100 g=100
+Carrots (raw) |  | Vegetables | v | 44 0.9 9.7 0.2 2.9 | serving=60; single serving bag=80; baby carrot=10; piece/slice=5; 100 g=100
+Carrots, raw, salad |  | Vegetables | v | 212 1.2 17.6 15.7 2.6 | serving=88; US cup=175; 100 g=100
+Carrots, raw, salad with apples |  | Vegetables | v | 181 0.8 8.6 16 2.3 | serving=86; US cup=171; 100 g=100
+Carrots, glazed, cooked |  | Vegetables | v | 97 0.9 17.3 2.8 2.9 | serving=80; baby carrot=10; piece/slice=5; US cup=160; 100 g=100
+Pumpkin, cooked |  | Vegetables | v | 52 1.1 6.8 2.8 0.5 | serving=115; US cup=250; 100 g=100
+Winter squash (raw) |  | Vegetables | v | 26 1 6.5 0.1 0.5 | serving=70; US cup=140; 100 g=100
+Sweet potato, candied |  | Vegetables | v | 187 1.2 37.7 3.5 2.2 | serving=100; piece=45; US cup=250
+Sweet potato tots |  | Vegetables | v | 191 2.3 37.3 9.3 6 | serving=65; piece=8; US cup=130; 100 g=100
+Tomatoes (raw) |  | Vegetables | v | 20 0.8 4 0.3 1.2 | serving=90; plum tomato=60; whole=125; slice=20; 100 g=100
+Tomatoes, fresh, cooked |  | Vegetables | v | 50 1.1 4.7 3.4 1.5 | serving=120; whole=110; US cup=240; 100 g=100
+Tomatoes, scalloped |  | Vegetables | v | 110 2.7 14.1 5 1.9 | serving=120; US cup=240; 100 g=100
+Fried green tomatoes |  | Vegetables | e | 216 3.7 21.8 12.8 1.3 | serving=90; slice=35; US cup=180; 100 g=100
+Sun-dried tomatoes |  | Vegetables | v | 258 14.1 55.8 3 12.3 | serving=28; piece=5; US cup=55; 100 g=100
+Alfalfa sprouts (raw) |  | Vegetables | v | 23 4 2.1 0.7 1.9 | serving=17; US cup=33; 100 g=100
+Artichoke |  | Vegetables | v | 53 2.9 12 0.3 5.7 | serving=75; heart=30; whole=125; US cup=150; 100 g=100
+Asparagus (raw) |  | Vegetables | v | 20 2.2 3.9 0.1 2.1 | serving=68; spear=16; piece=4; US cup=135; 100 g=100
+Bean sprouts (raw) |  | Vegetables | v | 30 3 5.9 0.2 1.8 | serving=45; US cup=90; 100 g=100
+Green beans (raw) |  | Vegetables | v | 40 2 7.4 0.3 3 | serving=55; US cup=100; bean=6
+Beets (raw) |  | Vegetables | v | 43 1.6 9.6 0.2 2.8 | serving=68; whole=80; US cup=135; 100 g=100
+Broccoflower (raw) |  | Vegetables | v | 31 3 6.1 0.3 3.2 | serving=32; floweret=25; US cup=64; 100 g=100
+Brussels sprouts (raw) |  | Vegetables | v | 43 3.4 8.9 0.3 3.8 | serving=45; sprout=20; US cup=90; 100 g=100
+Cabbage, green (raw) |  | Vegetables | v | 31 1 6.4 0.2 2.5 | serving=45; leaf=25; US cup=90; head=900; 100 g=100
+Cabbage, Chinese (raw) |  | Vegetables | v | 13 1.5 2.2 0.2 1 | serving=45; leaf=15; US cup=90; head=840; 100 g=100
+Cabbage, red (raw) |  | Vegetables | v | 34 1.2 6.8 0.2 2.1 | serving=45; leaf=25; US cup=90; head=840; 100 g=100
+Cactus (raw) |  | Vegetables | v | 16 1.3 3.3 0.1 2.2 | serving=75; pad=30; US cup=150; 100 g=100
+Cauliflower (raw) |  | Vegetables | v | 25 1.9 5 0.3 2 | serving=55; floweret=13; US cup=110; 100 g=100
+Celery (raw) |  | Vegetables | v | 17 0.5 3.3 0.2 1.6 | serving=60; stalk=40; stick=4; US cup=120; 100 g=100
+Fennel bulb (raw) |  | Vegetables | v | 31 1.2 7.3 0.2 3.1 | serving=25; fennel bulb=235; 100 g=100
+Corn (raw) |  | Vegetables | v | 86 3.3 18.7 1.4 2 | serving=75; regular ear=105; US cup=150; 100 g=100
+Cucumber (raw) |  | Vegetables | v | 16 0.6 3 0.2 0.5 | serving=60; piece/slice=10; US cup=120; regular=200; 100 g=100
+Eggplant (raw) |  | Vegetables | v | 25 1 5.9 0.2 3 | serving=40; US cup=80; whole=500; 100 g=100
+Jicama (raw) |  | Vegetables | v | 38 0.7 8.8 0.1 4.9 | serving=65; slice=6; US cup=130; whole=660; 100 g=100
+Kohlrabi (raw) |  | Vegetables | v | 27 1.7 6.2 0.1 3.6 | serving=68; slice=15; US cup=135; 100 g=100
+Lettuce (raw) |  | Vegetables | v | 20 0.9 3.7 0.1 1.3 | serving=18; leaf=8; US cup=35; head=539; 100 g=100
+Lettuce, Boston (raw) |  | Vegetables | v | 18 0.9 3.3 0.1 0.9 | serving=13; leaf=8; US cup=25; head=163; 100 g=100
+Lettuce, arugula (raw) |  | Vegetables | v | 25 2.6 3.6 0.7 1.6 | serving=10; leaf=2; US cup=20; 100 g=100
+Mixed salad greens (raw) |  | Vegetables | v | 21 1.3 3.4 0.2 1.4 | serving=18; US cup=35; 100 g=100
+Mushrooms (raw) |  | Vegetables | v | 31 2.9 4.1 0.3 1.7 | serving=35; whole=18; piece/slice=6; US cup=70; 100 g=100
+Onions, green (raw) |  | Vegetables | v | 32 1.8 7.3 0.2 2.6 | serving=15; US cup=100
+Onions (raw) |  | Vegetables | v | 38 0.9 8.5 0.1 1.7 | serving=15; ring=5; whole=148; US cup=160; 100 g=100
+Green peas (raw) |  | Vegetables | v | 81 5.4 14.4 0.4 5.7 | serving=73; US cup=145; 100 g=100
+Peppers, sweet, green (raw) |  | Vegetables | v | 23 0.7 4.8 0.1 0.9 | serving=20; ring=10; regular=120; US cup=150; 100 g=100
+Peppers, sweet, red (raw) |  | Vegetables | v | 31 0.9 6.7 0.1 1.2 | serving=20; ring=10; regular=120; US cup=150; 100 g=100
+Peppers, banana (raw) |  | Vegetables | v | 27 1.7 5.3 0.5 3.4 | serving=45; US cup=150; 100 g=100
+Radish |  | Vegetables | v | 16 0.7 3.4 0.1 1.6 | serving=58; whole=5; US cup=115; slice=1; 100 g=100
+Rutabaga (raw) |  | Vegetables | v | 37 1.1 8.6 0.2 2.3 | serving=70; US cup=140; whole=385; 100 g=100
+Seaweed (raw) |  | Vegetables | v | 41 3.5 7.9 0.5 0.7 | serving=10; US cup=80; 100 g=100
+Snowpeas (raw) |  | Vegetables | v | 42 2.8 7.5 0.2 2.6 | serving=33; snow pea=3; US cup=65; 100 g=100
+Summer squash, yellow (raw) |  | Vegetables | v | 19 1 3.9 0.3 1 | serving=58; slice=10; US cup=115; whole=200; 100 g=100
+Summer squash, green (raw) |  | Vegetables | v | 17 1.2 3.1 0.3 1 | serving=58; slice=10; US cup=115; whole=200; 100 g=100
+Turnip (raw) |  | Vegetables | v | 28 0.9 6.4 0.1 1.8 | serving=65; slice=15; whole=120; US cup=130; 100 g=100
+Broccoli salad with cauliflower, cheese, bacon bits, and dressing |  | Vegetables | n | 270 5.8 10.4 22.8 1.6 | serving=77; US cup=154; 100 g=100
+Broccoli slaw salad |  | Vegetables | e | 123 2 10.4 8.1 1.9 | serving=93; US cup=186; 100 g=100
+Coleslaw, with fruit |  | Vegetables | e | 113 0.9 13.6 6.3 2.1 | serving=110; US cup=220; 100 g=100
+Cucumber and vegetable namasu |  | Vegetables | v | 56 0.5 12.2 0.2 0.6 | serving=78; US cup=155; 100 g=100
+Lettuce, wilted, with bacon dressing |  | Vegetables | n | 84 2.8 3.4 6.3 1 | serving=63; US cup=125; 100 g=100
+Greek Salad, no dressing |  | Vegetables | v | 48 2.8 4.3 2.3 1.5 | serving=105; 100 g=100
+Spinach salad, no dressing |  | Vegetables | n | 84 7 2.1 5.1 1.2 | serving=74; 100 g=100
+Cobb salad, no dressing |  | Vegetables | n | 93 11.3 2.6 4.3 1.2 | serving=105; 100 g=100
+Bamboo shoots, cooked |  | Vegetables | v | 41 1.7 3.1 2.9 1.4 | serving=78; US cup=155; 100 g=100
+Fried green beans |  | Vegetables | e | 223 4 22.9 12.9 2 | serving=73; bean=12; US cup=145; 100 g=100
+Yellow string beans, cooked |  | Vegetables | v | 50 1.4 6.2 2.7 2.9 | serving=73; bean=6; cut piece=2; US cup=145; 100 g=100
+Bean sprouts, cooked |  | Vegetables | v | 116 9.8 6.1 6.9 3.3 | serving=58; US cup=115; 100 g=100
+Bitter melon, cooked |  | Vegetables | v | 41 0.8 4.2 2.7 1.9 | serving=65; whole=120; US cup=130; 100 g=100
+Breadfruit, cooked |  | Vegetables | v | 123 1 26.3 2.8 4.7 | serving=85; piece=35; US cup=170; 100 g=100
+Broccoflower, cooked |  | Vegetables | v | 55 3 6.2 3 3.2 | serving=45; floweret=25; US cup=90; 100 g=100
+Burdock, cooked |  | Vegetables | v | 100 1.6 18.1 2.9 3.4 | serving=65; US cup=130; 100 g=100
+Cabbage, red, cooked |  | Vegetables | v | 58 1.3 6.8 2.9 2.1 | serving=78; US cup=155; 100 g=100
+Cabbage, savoy, cooked |  | Vegetables | v | 51 2 6.2 2.8 3.1 | serving=78; US cup=155; 100 g=100
+Celery, cooked |  | Vegetables | v | 42 0.5 3.5 2.9 1.7 | serving=78; stalk=42; US cup=155; 100 g=100
+Fennel bulb, cooked |  | Vegetables | v | 62 1.4 8.3 3.2 3.5 | serving=78; fennel bulb=218; 100 g=100
+Chayote, cooked |  | Vegetables | v | 44 0.9 4.7 2.9 1.8 | serving=83; US cup=165; whole=230; 100 g=100
+Corn, creamed |  | Vegetables | v | 72 1.7 18.1 0.4 1.2 | serving=125; US cup=250; 100 g=100
+Cucumber, cooked |  | Vegetables | v | 45 0.7 3.4 3.2 0.6 | serving=93; slice=10; US cup=185; 100 g=100
+Kohlrabi, cooked |  | Vegetables | v | 51 1.7 6.3 2.8 3.6 | serving=85; US cup=170; 100 g=100
+Leeks |  | Vegetables | v | 88 1.6 14.7 3 1.9 | serving=85; slice=7; US cup=170; 100 g=100
+Lotus root, cooked |  | Vegetables | v | 87 1.5 15.5 2.6 3 | serving=63; slice=10; US cup=125; 100 g=100
+Lettuce, cooked |  | Vegetables | v | 49 1.1 4.2 3.1 1.5 | serving=43; US cup=86; 100 g=100
+Onions, pearl, cooked |  | Vegetables | v | 50 0.7 6.5 2.6 1.4 | serving=93; pearl onion=5; US cup=185; 100 g=100
+Onions, green, cooked |  | Vegetables | v | 63 2.1 8.4 3.2 3 | serving=15; US cup=225; 100 g=100
+Palm hearts, cooked |  | Vegetables | v | 134 2.6 24.8 2.7 1.5 | serving=73; heart=40; US cup=145; 100 g=100
+Parsnips, cooked |  | Vegetables | v | 92 1.3 16.5 2.8 3.5 | serving=80; whole=100; US cup=215
+Peppers, green, cooked |  | Vegetables | v | 47 0.7 4.8 2.8 0.9 | serving=78; regular=120; piece=10; US cup=155; 100 g=100
+Peppers, red, cooked |  | Vegetables | v | 55 0.9 6.7 2.8 1.2 | serving=78; regular=120; piece=10; US cup=155; 100 g=100
+Rutabaga, cooked |  | Vegetables | v | 63 1.1 9 2.9 2.4 | serving=88; US cup=245; whole=370; 100 g=100
+Salsify, cooked |  | Vegetables | v | 89 2.6 14.9 2.7 3 | serving=70; US cup=140; 100 g=100
+Spaghetti squash, cooked |  | Vegetables | v | 49 0.7 6.3 2.8 1.4 | serving=78; US cup=155; 100 g=100
+Turnip, cooked |  | Vegetables | v | 54 0.9 6.7 2.8 1.9 | serving=80; whole=120; US cup=235; 100 g=100
+Water chestnut |  | Vegetables | v | 78 1.4 19.2 0.1 3.9 | serving=79; whole=10; US cup=158; 100 g=100
+Winter melon, cooked |  | Vegetables | v | 36 0.4 3 2.7 1 | serving=88; US cup=175; 100 g=100
+Jai, Monk's Food |  | Vegetables | v | 60 4.2 7.7 1.9 1.7 | serving=94; US cup=188; 100 g=100
+Artichokes, stuffed |  | Vegetables | e | 160 5.3 22.3 5.9 3.9 | serving=250; US cup=60; 100 g=100
+Fried cauliflower |  | Vegetables | e | 218 4 21.9 12.9 1.6 | serving=43; floweret=25; US cup=85; 100 g=100
+Corn, scalloped or pudding |  | Vegetables | e | 116 4.5 15 5.1 1.5 | serving=107; US cup=214; 100 g=100
+Fried eggplant |  | Vegetables | e | 218 3.7 22.3 12.8 2 | serving=110; US cup=220; 100 g=100
+Eggplant with cheese and tomato sauce |  | Vegetables | v | 90 6.2 6.3 4.8 2.2 | serving=99; US cup=198; 100 g=100
+Mushrooms, stuffed |  | Vegetables | e | 288 10.7 27.7 15 3 | serving=95; stuffed cap=25; US cup=190; 100 g=100
+Fried mushrooms |  | Vegetables | e | 222 4.6 21.9 12.9 1.6 | serving=70; whole=20; US cup=135; 100 g=100
+Fried okra |  | Vegetables | e | 219 3.9 22.4 12.8 1.6 | serving=45; piece=8; US cup=90; 100 g=100
+Fried onion rings |  | Vegetables | e | 352 4.2 39.9 19.8 2.6 | serving=120; US cup=50; ring=10; 100 g=100
+Pea salad |  | Vegetables | e | 180 3 10.6 14 2.7 | serving=107; US cup=214; 100 g=100
+Pea salad with cheese |  | Vegetables | e | 203 5 9.8 16 2.4 | serving=107; US cup=214; 100 g=100
+Fried summer squash, yellow or green |  | Vegetables | e | 216 3.8 21.5 12.9 1.2 | serving=110; stick=20; US cup=220; 100 g=100
+Vegetable stew |  | Vegetables | v | 47 1.4 10.1 0.2 2.1 | serving=255; 100 g=100
+Vegetable curry |  | Vegetables | v | 86 1.6 8.8 5.3 1.8 | serving=240; 100 g=100
+Vegetable curry with rice |  | Vegetables | v | 103 2 16.5 3.3 1.3 | serving=200; 100 g=100
+Peppers, jalapenos |  | Vegetables | v | 26 0.9 5.5 0.4 2.7 | serving=30; whole=15; slice=2; US cup=150; 100 g=100
+Pickles, fried |  | Vegetables | e | 213 3.4 20.7 12.9 1.2 | serving=60; spear=80; slice=14; US cup=155; 100 g=100
+## Soups
+Meatball soup |  | Soups | n | 52 2.6 5.5 2.2 0.9 | serving=245; 100 g=100
+Pepperpot soup |  | Soups | n | 91 3.1 6.8 5.8 0.9 | serving=245; 100 g=100
+Caldo de res (Mexican soup) |  | Soups | n | 71 5.9 4 3.4 0.8 | serving=245; 100 g=100
+Italian wedding soup |  | Soups | n | 66 3.6 7.4 2.4 0.9 | serving=245; individual container=440; can=525; 100 g=100
+Pork or ham soup |  | Soups | n | 48 3.1 4 2.2 0.8 | serving=245; individual container=440; can=525; 100 g=100
+Chicken soup |  | Soups | n | 40 3.4 4 1.1 0.8 | serving=245; 100 g=100
+Caldo de pollo (Mexican soup) |  | Soups | n | 55 6.2 4 1.6 0.8 | serving=245; 100 g=100
+Cream of chicken soup |  | Soups | n | 91 4 6.8 5.4 0.9 | serving=255; individual container=440; can=525; 100 g=100
+Manhattan clam chowder soup |  | Soups | n | 35 2.5 5.3 0.5 0.8 | serving=245; individual container=440; can=525; 100 g=100
+Bisque soup |  | Soups | n | 75 2.3 5.9 4.8 0.9 | serving=255; 100 g=100
+Fish or shrimp soup |  | Soups | n | 30 2.6 4 0.5 0.8 | serving=245; 100 g=100
+Bean soup |  | Soups | v | 67 3.8 11.6 0.8 4 | serving=255; 100 g=100
+Bean soup with meat |  | Soups | n | 84 5.9 10 2.4 3.5 | serving=255; 100 g=100
+Split pea soup with meat |  | Soups | n | 80 5.6 9.1 2.4 3.3 | serving=255; individual container=440; can=525; 100 g=100
+Split pea soup |  | Soups | v | 61 3.5 10.6 0.7 3.8 | serving=255; individual container=440; can=525; 100 g=100
+Lentil soup |  | Soups | v | 60 3.8 10.2 0.7 3.7 | serving=255; 100 g=100
+Lentil soup with meat |  | Soups | n | 78 5.9 8.8 2.3 3.2 | serving=255; individual container=440; can=525; 100 g=100
+Mulligatawny soup |  | Soups | n | 48 1.7 7 1.7 1.8 | serving=245; 100 g=100
+Peanut soup |  | Soups | v | 88 3.2 8.4 5.3 1.7 | serving=245; 100 g=100
+Rice soup |  | Soups | n | 51 3.5 6.8 1.1 0.5 | serving=245; 100 g=100
+Barley soup |  | Soups | n | 58 3.3 6.7 2.1 1.1 | serving=245; individual container=440; can=525; 100 g=100
+Chicken noodle soup |  | Soups | n | 53 3.8 6.2 1.4 0.7 | serving=245; 100 g=100
+Matzo ball soup |  | Soups | n | 73 3.1 10.7 2 0.9 | serving=245; 100 g=100
+Sopa de fideo (Mexican noodle soup) |  | Soups | n | 95 2.5 13.7 3.3 1.1 | serving=245; 100 g=100
+Tortilla soup |  | Soups | n | 102 4.2 12.6 4.2 1.3 | serving=245; individual container=440; can=525; 100 g=100
+Fruit soup |  | Soups | v | 30 0.5 7 0.1 0.8 | serving=245; 100 g=100
+Potato soup |  | Soups | v | 90 1.5 10.5 4.7 1.2 | serving=255; individual container=440; can=525; 100 g=100
+Potato soup with meat |  | Soups | n | 109 3.8 8.8 6.4 1 | serving=255; individual container=440; can=525; 100 g=100
+Broccoli cheese soup |  | Soups | v | 82 4.3 6.1 4.5 1.3 | serving=255; individual container=440; can=525; 100 g=100
+Pumpkin soup |  | Soups | v | 72 1.1 6.9 4.7 1.5 | serving=245; individual container=440; can=525; 100 g=100
+Cream of tomato soup |  | Soups | v | 70 1.2 6.4 4.7 1 | serving=255; individual container=440; can=525; 100 g=100
+Cream of mushroom soup |  | Soups | v | 74 2.1 5.7 4.8 1.2 | serving=255; individual container=440; can=525; 100 g=100
+Cream of vegetable soup |  | Soups | v | 78 1.4 7.8 4.7 1.1 | serving=255; individual container=440; can=525; 100 g=100
+Vegetable soup |  | Soups | v | 27 0.8 5.1 0.5 1 | serving=245; 100 g=100
+Beef soup |  | Soups | n | 47 3.3 4 2 0.8 | serving=245; 100 g=100
+Vegetable soup with meat |  | Soups | n | 44 3.4 4 1.6 0.8 | serving=245; individual container=440; can=525; 100 g=100
+## Egg
+Egg, whole, pickled |  | Egg | e | 154 12.5 1.1 10.5 0 | serving=50; 100 g=100
+Duck egg, cooked |  | Egg | n | 224 12 1.4 18.6 0 | serving=70; US cup=135; 100 g=100
+Goose egg, cooked |  | Egg | e | 224 12.9 1.3 18.1 0 | serving=144; 100 g=100
+Egg, Benedict |  | Egg | n | 288 13.8 8.5 22.1 0.6 | serving=155; 100 g=100
+Egg, deviled |  | Egg | e | 198 11.5 1.1 15.9 0 | serving=30; 100 g=100
+## Beans & tofu
+Black beans with meat |  | Beans & tofu | n | 177 10.6 19.1 6.8 7 | serving=130; US cup=260; 100 g=100
+Fava beans, cooked |  | Beans & tofu | v | 161 7.1 18.3 6.9 5 | serving=92; US cup=185; 100 g=100
+Pink beans, cooked |  | Beans & tofu | v | 197 8.4 25.9 7 4.9 | serving=92; US cup=185; 100 g=100
+Pinto beans with meat |  | Beans & tofu | n | 186 10.7 21.1 6.9 7.2 | serving=130; US cup=260; 100 g=100
+Kidney beans with meat |  | Beans & tofu | n | 173 10.5 18.3 6.8 5.9 | serving=130; US cup=260; 100 g=100
+Soybeans, cooked |  | Beans & tofu | v | 218 16.9 7.8 14.8 5.6 | serving=92; US cup=185; 100 g=100
+Mung beans, cooked |  | Beans & tofu | v | 156 6.5 17.8 6.9 7.1 | serving=92; US cup=185; 100 g=100
+Baked beans |  | Beans & tofu | n | 105 4.5 21.6 0.9 4.4 | serving=130; US cup=260; 100 g=100
+Baked beans, vegetarian |  | Beans & tofu | v | 94 4.8 21.1 0.4 4.1 | serving=130; US cup=260; 100 g=100
+Black bean salad |  | Beans & tofu | v | 94 3.1 12.6 3.9 3.4 | serving=116; US cup=231; 100 g=100
+Refried beans with meat |  | Beans & tofu | n | 99 7.8 11.8 2.5 3.2 | serving=130; US cup=260; 100 g=100
+Beans and franks |  | Beans & tofu | n | 138 6.7 17.3 5.2 3.3 | serving=130; US cup=260; 100 g=100
+Pork and beans |  | Beans & tofu | n | 105 4.5 21.6 0.9 4.4 | serving=130; US cup=260; 100 g=100
+Bean cake |  | Beans & tofu | v | 414 5.8 49.9 21.4 3 | serving=32; 100 g=100
+Chili, vegetarian |  | Beans & tofu | v | 119 6.3 18.9 2.4 6 | serving=255; 100 g=100
+Wasabi peas |  | Beans & tofu | v | 432 14.1 62.2 14.1 3.8 | serving=30; US cup=120; 100 g=100
+Lentil curry |  | Beans & tofu | v | 111 3.7 12.3 5.7 3.4 | serving=240; 100 g=100
+Lentil curry with rice |  | Beans & tofu | v | 118 3.3 18.6 3.5 2.2 | serving=200; 100 g=100
+Soy nuts |  | Beans & tofu | v | 469 38.6 30.2 25.4 17.7 | serving=28; medium single serving bag=57; large single serving bag=85; US cup=95; 100 g=100
+Fermented tofu |  | Beans & tofu | v | 151 12.5 6.9 8.1 0 | serving=56; slice=18; US cup=225; 100 g=100
+Tofu, deep fried |  | Beans & tofu | v | 270 18.8 8.9 20.2 3.9 | serving=39; 100 g=100
+Vermicelli, made from soybeans |  | Beans & tofu | v | 126 0 31.4 0 1.5 | serving=140; 100 g=100
+Soya chunks / TVP (dry) |  | Beans & tofu | v | 366 51.1 32.9 3.3 17.5 | serving=17; US cup=68; 100 g=100
+Bacon strip, meatless |  | Beans & tofu | v | 309 11.7 5.3 29.5 2.6 | serving=16; strip=5; 100 g=100
+Breakfast link, pattie, or slice, meatless |  | Beans & tofu | e | 255 20.3 8.1 18.2 2.8 | serving=57; patty=38; slice=28; link=25; 100 g=100
+Hot dog, vegetarian |  | Beans & tofu | v | 233 19.6 7.7 13.7 3.9 | serving=70; US cup=140; 100 g=100
+Meatless luncheon slices |  | Beans & tofu | e | 189 17.8 4.4 11.1 1.1 | serving=56; thin slice=14; 100 g=100
+Meatball, meatless |  | Beans & tofu | e | 197 21 8 9 4.6 | serving=57; meatball=18; US cup=144; 100 g=100
+Pot pie (no meat) |  | Beans & tofu | v | 242 5.4 28 12.2 3.5 | serving=250; slice=210; US cup=200; pie=1260; 100 g=100
+Vegetarian, fillet |  | Beans & tofu | v | 290 23 9 18 6.1 | serving=85; 100 g=100
+Vegetarian stroganoff |  | Beans & tofu | v | 167 7.7 11.8 10 2.6 | serving=94; US cup=125; 100 g=100
+Soy nut butter |  | Beans & tofu | v | 613 23 23 50 10.6 | serving=32; tablespoon=16; 100 g=100
+Beans and white rice |  | Beans & tofu | v | 164 6.5 25.2 4.2 3.7 | serving=170; 100 g=100
+Kidney beans and white rice |  | Beans & tofu | v | 158 5.9 23.9 4.3 4.3 | serving=170; 100 g=100
+Black beans and white rice |  | Beans & tofu | v | 160 6 24.4 4.3 5 | serving=170; 100 g=100
+Meat substitute, cereal- and vegetable protein-based, fried |  | Beans & tofu | v | 359 12.8 61.2 7.2 8.9 | serving=73; piece=19; US cup=146; 100 g=100
+## Packaged snacks
+Bean chips |  | Packaged snacks | v | 448 14.6 53.1 21.6 9.7 | serving=30; small single serving bag=28; medium single serving bag=57; chip=3; 100 g=100
+Soy chips |  | Packaged snacks | v | 385 26.5 53.2 7.3 3.5 | serving=28; US cup=30; 100 calorie package=26; chip=2; 100 g=100
+Croutons |  | Packaged snacks | v | 465 10.8 63.5 18.3 5 | serving=5; fast food package=12; US cup=40; 100 g=100
+Melba toast |  | Packaged snacks | v | 390 12.1 76.6 3.2 6.3 | serving=18; melba toast=5; 100 g=100
+Zwieback toast |  | Packaged snacks | v | 426 10.1 74.2 9.7 2.5 | serving=18; rusk=10; gerber zwieback toast=5; 100 g=100
+Breakfast biscuit crackers |  | Packaged snacks | v | 427 7.1 71 15.1 7.3 | serving=18; biscuit=50; 100 g=100
+Butter crackers |  | Packaged snacks | v | 510 6.6 61.3 26.4 2.3 | serving=18; cracker=3; small=45; US cup=70; 100 g=100
+Cheese crackers |  | Packaged snacks | v | 489 10.9 59.4 22.7 2.3 | serving=18; 100 calorie package=21; cheese nip=1; small=45; 100 g=100
+Crispbread crackers |  | Packaged snacks | v | 366 7.9 82.2 1.3 16.5 | serving=18; crispbread=10; 100 g=100
+Flatbread crackers |  | Packaged snacks | v | 412 9.8 75.2 8.2 10.2 | serving=18; flatbread=10; town house cracker=2; 100 g=100
+Matzo crackers |  | Packaged snacks | v | 395 10 83.7 1.4 3 | serving=18; matzo=28; 100 g=100
+Milk crackers |  | Packaged snacks | v | 446 7.6 71.7 13.8 3.4 | serving=18; cracker=10; 100 g=100
+Oyster crackers |  | Packaged snacks | n | 418 9.5 74 8.6 2.8 | serving=18; cracker=1; 100 g=100
+Chips, rice |  | Packaged snacks | v | 384 8.2 81.5 2.8 4.2 | serving=30; small single serving bag=28; medium single serving bag=57; chip=1; 100 g=100
+Rice cake |  | Packaged snacks | v | 392 7.1 81.1 4.3 4.2 | serving=18; cake=3; small=45; large single serving bag=85; 100 g=100
+Rice crackers |  | Packaged snacks | v | 416 10 82.6 5 0 | serving=18; cracker=3; 100 g=100
+Rice and nuts crackers |  | Packaged snacks | v | 430 10.8 77.4 8.8 0.8 | serving=18; cracker=3; 100 g=100
+Popcorn cake |  | Packaged snacks | v | 384 9.7 80.1 3.1 2.9 | serving=18; caramel cake=15; plain cake=10; small cake=2; 100 g=100
+Rice paper |  | Packaged snacks | v | 323 5.9 72.3 1.1 0.5 | serving=18; large paper=20; medium paper=15; small paper=5; 100 g=100
+Saltine crackers |  | Packaged snacks | v | 418 9.5 74 8.6 2.8 | serving=18; cracker=3; sleeve=115; 100 g=100
+Water crackers |  | Packaged snacks | v | 384 7.1 72.8 7.1 7.1 | serving=18; cracker=3; 100 g=100
+Wonton crackers |  | Packaged snacks | v | 521 10.3 51.9 31.7 1.9 | serving=18; cracker=3; 100 g=100
+Woven wheat crackers |  | Packaged snacks | v | 441 8.9 70.1 15.3 8.6 | serving=18; cracker=5; small=45; large single serving bag=85; 100 g=100
+Wheat crackers |  | Packaged snacks | v | 441 8.9 70.1 15.3 8.6 | serving=18; cracker=3; wheatable=2; small=45; 100 g=100
+Corn nuts |  | Packaged snacks | v | 446 8.5 71.9 15.6 6.9 | serving=95; large single serving bag=85; medium single serving bag=57; small single serving bag=28; 100 g=100
+Corn chips, plain |  | Packaged snacks | v | 535 6.1 56.8 33.1 4 | serving=45; medium single serving bag=57; small single serving bag=28; 100 calorie package=20; 100 g=100
+Corn chips, flavored |  | Packaged snacks | v | 543 6.1 56.7 34 4 | serving=45; medium single serving bag=57; small single serving bag=28; 100 calorie package=20; 100 g=100
+Cheese flavored corn snacks |  | Packaged snacks | v | 567 5.5 54.5 36.5 0.8 | serving=35; small single serving bag=28; 100 calorie package=20; medium single serving bag=57; 100 g=100
+Tortilla chips, plain |  | Packaged snacks | v | 472 7.1 67.8 20.7 5.4 | serving=30; small single serving bag=28; 100 calorie package=20; medium single serving bag=57; 100 g=100
+Tortilla chips, flavored |  | Packaged snacks | v | 519 7.4 60.8 27.4 5.1 | serving=30; small single serving bag=28; 100 calorie package=20; chip=3; 100 g=100
+Pita chips |  | Packaged snacks | v | 457 11.8 68.3 15.2 3.8 | serving=60; medium single serving bag=57; large single serving bag=85; small single serving bag=28; 100 g=100
+Popcorn, air-popped, no butter added |  | Packaged snacks | v | 385 12.9 77.5 4.5 14.4 | serving=20; US cup=8; 100 g=100
+Onion flavored rings |  | Packaged snacks | v | 499 7.7 65.1 22.6 3.9 | serving=15; piece=2; small single serving bag=28; medium single serving bag=57; 100 g=100
+Shrimp chips |  | Packaged snacks | n | 426 7.1 59.1 17.9 5.6 | serving=40; chip=6; 100 g=100
+Bagel chips |  | Packaged snacks | v | 451 12.3 66.4 15.1 4.1 | serving=18; bagel chip=5; small=45; US cup=60; 100 g=100
+Cracker chips |  | Packaged snacks | v | 491 8 67.3 21.1 8.8 | serving=18; cracker chip=3; 100 g=100
+Noodles, chow mein |  | Packaged snacks | e | 521 10.3 51.9 31.7 1.9 | serving=56; 100 g=100
+Potato chips, barbecue flavored |  | Packaged snacks | v | 487 6.5 55.9 31.1 3.8 | serving=28; US cup=25; 100 calorie package=18; chip=2; 100 g=100
+Potato chips, sour cream and onion flavored |  | Packaged snacks | v | 487 6.5 55.9 31.1 3.8 | serving=28; US cup=25; 100 calorie package=18; chip=2; 100 g=100
+Potato chips, cheese flavored |  | Packaged snacks | v | 487 6.5 55.9 31.1 3.8 | serving=28; US cup=25; 100 calorie package=18; chip=2; 100 g=100
+Potato chips, baked, plain |  | Packaged snacks | v | 469 5 71.4 18.2 4.8 | serving=28; US cup=25; 100 calorie package=18; chip=2; 100 g=100
+Potato chips, baked, flavored |  | Packaged snacks | v | 467 5 71 18.1 4.8 | serving=28; US cup=25; 100 calorie package=18; chip=2; 100 g=100
+Vegetable chips |  | Packaged snacks | v | 495 4.7 59.2 26.6 7.8 | serving=30; small single serving bag=28; 100 calorie package=20; medium single serving bag=57; 100 g=100
+Plantain chips |  | Packaged snacks | v | 531 2.3 63.8 29.6 3.5 | serving=38; 100 g=100
+Taro chips |  | Packaged snacks | v | 498 2.3 68.1 24.9 7.2 | serving=28; 100 g=100
+Sweet potato chips |  | Packaged snacks | v | 529 2.9 56.5 32.2 8.8 | serving=28; US cup=25; 100 calorie package=18; chip=2; 100 g=100
+## Nuts & seeds
+Almonds, salted |  | Nuts & seeds | v | 601 20.1 20.2 53.4 10.5 | serving=28; 100 calorie package=18; package=50; nut=1; 100 g=100
+Almonds, flavored |  | Nuts & seeds | v | 599 20.1 20.1 53.3 10.4 | serving=28; 100 calorie package=18; package=50; nut=1; 100 g=100
+Brazil nuts |  | Nuts & seeds | v | 659 14.3 11.7 67.1 7.5 | serving=28; nut=5; US cup=133; 100 g=100
+Cashews, salted |  | Nuts & seeds | v | 578 14.7 31.4 47.5 2.9 | serving=28; package=50; nut=2; US cup=130; 100 g=100
+Chestnuts |  | Nuts & seeds | v | 245 3.2 53 2.2 5.1 | serving=28; nut=8; US cup=143; 100 g=100
+Coconut, fresh |  | Nuts & seeds | v | 354 3.3 15.2 33.5 9 | serving=28; US cup=85; 100 g=100
+Hazelnuts |  | Nuts & seeds | v | 628 15 16.7 60.8 9.7 | serving=28; package=50; nut=2; US cup=135; 100 g=100
+Macadamia nuts |  | Nuts & seeds | v | 716 7.8 12.8 76.1 8 | serving=28; package=50; nut=2; US cup=132; 100 g=100
+Peanuts, boiled |  | Nuts & seeds | v | 318 13.5 21.3 22 8.8 | serving=28; package=50; nut=2; US cup=146; 100 g=100
+Peanuts, roasted, salted |  | Nuts & seeds | v | 599 28 15.3 52.5 9.4 | serving=28; package=50; peanut in shell=2; peanut=1; 100 g=100
+Peanuts, roasted, unsalted |  | Nuts & seeds | v | 599 28 15.3 52.5 9.4 | serving=28; package=50; US cup=51; peanut in shell=2; 100 g=100
+Pecans, salted |  | Nuts & seeds | v | 747 9.6 12.2 73.4 5.6 | serving=28; package=50; nut=2; US cup=100
+Pine nuts |  | Nuts & seeds | v | 673 13.7 13.1 68.4 3.7 | serving=28; US cup=135; 100 g=100
+Pistachio nuts, salted |  | Nuts & seeds | v | 576 20.2 27.2 47 9.9 | serving=28; package=50; US cup=128; 100 g=100
+Almond butter |  | Nuts & seeds | v | 641 20.7 21.1 52.7 9.6 | serving=32; tablespoon=16; 100 g=100
+Almond paste |  | Nuts & seeds | v | 458 9 47.8 27.7 4.8 | serving=14; US cup=227; 100 g=100
+Cashew butter |  | Nuts & seeds | v | 609 12.1 30.3 53 3 | serving=32; tablespoon=16; 100 g=100
+Peanut butter and jelly |  | Nuts & seeds | v | 432 11.2 46.1 25.7 3 | serving=32; tablespoon=16; 100 g=100
+Peanut butter and chocolate spread |  | Nuts & seeds | v | 498 11.7 42.8 34.5 3 | serving=32; tablespoon=16; 100 g=100
+Trail mix with nuts |  | Nuts & seeds | v | 604 20.1 21.1 53 7.9 | serving=28; package=50; US cup=140; 100 g=100
+Trail mix with nuts and fruit |  | Nuts & seeds | v | 454 10.9 51.1 26.8 6.4 | serving=28; package=50; US cup=140; 100 g=100
+Pumpkin seeds, salted |  | Nuts & seeds | v | 567 29.5 14.5 48.5 6.4 | serving=28; package=50; US cup=144; 100 g=100
+Sunflower seeds, plain, salted |  | Nuts & seeds | v | 575 19.1 23.8 49.2 11 | serving=28; US cup=46; package=50; 100 g=100
+Sunflower seeds, flavored |  | Nuts & seeds | v | 567 18.4 25.9 47.6 10.6 | serving=28; package=50; US cup=144; 100 g=100
+Sesame seeds |  | Nuts & seeds | v | 631 20.4 11.7 61.2 11.6 | serving=28; US cup=128; 100 g=100
+Tahini |  | Nuts & seeds | v | 697 19.7 14.2 62.4 8.4 | serving=28; tablespoon=15; 100 g=100
+Mixed seeds |  | Nuts & seeds | v | 580 22 21.7 49.6 10 | serving=28; US cup=145; 100 g=100
+## Bread & grains
+Cuban bread |  | Bread & grains | n | 272 10.8 51.9 2.4 2.2 | serving=20; small=10; large=30; slice=9; 100 g=100
+Italian bread |  | Bread & grains | v | 259 9.5 48.1 2.7 2.1 | serving=31; small=24; large=43; slice=14; 100 g=100
+Cheese bread |  | Bread & grains | v | 408 10.4 44.8 20.8 2.1 | serving=28; small=24; large=43; slice=13; 100 g=100
+Challah bread |  | Bread & grains | e | 287 9.5 47.8 6 2.3 | serving=31; small=24; large=43; slice=14; 100 g=100
+Onion bread |  | Bread & grains | v | 238 8.8 44.3 3 1.7 | serving=31; small=24; large=43; slice=10; 100 g=100
+Potato bread |  | Bread & grains | v | 266 12.5 47.1 3.1 6.3 | serving=34; small=26; large=43; slice=16; 100 g=100
+Raisin bread |  | Bread & grains | v | 270 8.8 52.2 3.3 2.5 | serving=28; small=24; large=43; slice=10; 100 g=100
+Sourdough bread |  | Bread & grains | v | 272 10.8 51.9 2.4 2.2 | serving=31; small=24; large=43; slice=10; 100 g=100
+Sweet potato bread |  | Bread & grains | v | 241 8.6 45.4 2.9 1.7 | serving=28; small=24; slice=13; large=43; 100 g=100
+Soft white bread roll |  | Bread & grains | v | 279 9.8 50.1 3.9 1.8 | serving=43; large roll=52; extra large roll=68; 100 g=100
+Hard white bread roll |  | Bread & grains | v | 293 9.9 52.7 4.3 2.3 | serving=56; large=62; 100 g=100
+White, hamburger bun bread roll |  | Bread & grains | n | 267 9.4 49.2 3.6 2.3 | serving=52; 100 g=100
+Egg bread roll |  | Bread & grains | e | 287 9.5 47.8 6 2.3 | serving=28; 100 g=100
+Cheese bread roll |  | Bread & grains | v | 315 11.5 49.6 7.8 1.9 | serving=41; 100 g=100
+French or Vienna bread roll |  | Bread & grains | v | 272 10.8 51.9 2.4 2.2 | serving=45; 100 g=100
+Garlic bread roll |  | Bread & grains | v | 309 10.8 51.9 6.4 2 | serving=43; medium/regular/sandwich size roll=35; 100 g=100
+Bolillo (Mexican bread roll) |  | Bread & grains | v | 318 10.6 55.8 5.8 2.2 | serving=117; large roll=162; 100 g=100
+Sourdough bread roll |  | Bread & grains | v | 272 10.8 51.9 2.4 2.2 | serving=45; large roll=57; 100 g=100
+Bread stuffing |  | Bread & grains | n | 177 3.1 21.7 8.5 0.9 | serving=100; US cup=228
+Breadsticks, soft, stuffed or topped with melted cheese |  | Bread & grains | v | 333 14.5 36.4 14.4 1.9 | serving=76; large stick=77; medium stick=61; small stick=40; 100 g=100
+Sprouted wheat bread |  | Bread & grains | v | 188 13.2 33.9 0 5.3 | serving=26; 100 g=100
+Wheat or cracked wheat bread |  | Bread & grains | v | 274 10.7 47.5 4.5 4 | serving=28; small=24; slice=13; large=43; 100 g=100
+Pita, wheat or cracked wheat bread |  | Bread & grains | v | 262 9.8 55.9 1.7 6.1 | serving=57; large pita=85; small pita=28; extra large pita=114; 100 g=100
+Rye bread |  | Bread & grains | v | 259 8.5 48.3 3.3 5.8 | serving=32; small=25; large=43; slice=15; 100 g=100
+Marble rye and pumpernickel bread |  | Bread & grains | v | 259 8.5 48.3 3.3 5.8 | serving=32; small=25; large=43; slice=10; 100 g=100
+Pumpernickel bread |  | Bread & grains | v | 250 8.7 47.5 3.1 6.5 | serving=32; small=25; large=43; slice=15; 100 g=100
+Black bread |  | Bread & grains | v | 250 8.7 47.5 3.1 6.5 | serving=28; small=24; large=43; slice=13; 100 g=100
+Oatmeal bread |  | Bread & grains | v | 269 8.4 48.5 4.4 4 | serving=28; small=25; slice=13; large=43; 100 g=100
+Rice bread |  | Bread & grains | v | 248 4.3 45.8 5.2 4.3 | serving=28; small=24; large=43; slice=10; 100 g=100
+Cornbread stuffing |  | Bread & grains | n | 179 2.9 21.9 8.8 2.9 | serving=100
+Pasta, vegetable, cooked |  | Bread & grains | v | 128 4.5 26.6 0.1 4.3 | serving=140; 100 g=100
+Noodles, cooked |  | Bread & grains | e | 137 4.5 25 2.1 1.2 | serving=160; 100 g=100
+Glass noodles (mung bean), cooked |  | Bread & grains | v | 84 0 20.7 0 0.1 | serving=190; 100 g=100
+Rice noodles, cooked |  | Bread & grains | v | 107 1.8 23.9 0.2 1 | serving=175; 100 g=100
+Pasta, cooked |  | Bread & grains | e | 157 5.8 30.7 0.9 1.8 | serving=140; 100 g=100
+Barley |  | Bread & grains | v | 139 2.2 27.2 2.7 3.7 | serving=170; 100 g=100
+Buckwheat groats |  | Bread & grains | v | 118 3.2 19 4 2.6 | serving=170; US cup=500; 100 g=100
+Millet |  | Bread & grains | v | 118 3.5 23.6 1 1.3 | serving=170; US cup=760; 100 g=100
+Rice, cooked, with milk |  | Bread & grains | v | 144 5.1 25 2.3 0.3 | serving=150; US cup=200; 100 g=100
+Rice, sweet, cooked with honey |  | Bread & grains | v | 139 2.5 31.1 0.3 0.4 | serving=131; US cup=175; 100 g=100
+Glutinous white rice, cooked |  | Bread & grains | v | 96 2 21 0.2 1 | serving=130; US cup=174; 100 g=100
+Empanada, beef |  | Bread & grains | n | 333 12.1 27.4 19.2 1.6 | serving=105; regular/large=130; small/individual=35; 100 g=100
+Empanada, beef, with vegetables |  | Bread & grains | n | 291 7.2 29.9 16 2 | serving=105; regular/large=130; small/individual=35; 100 g=100
+Empanada, chicken |  | Bread & grains | n | 309 12.6 27.4 16.5 1.6 | serving=105; regular/large=130; small/individual=35; 100 g=100
+Empanada, chicken, with vegetables |  | Bread & grains | n | 283 7.3 29.9 15.1 2 | serving=105; regular/large=130; small/individual=35; 100 g=100
+Crepe, with meat |  | Bread & grains | n | 173 12.9 7.7 10.1 0.3 | serving=155; 100 g=100
+Knish |  | Bread & grains | n | 345 10.5 31.9 19.7 1.1 | serving=60; 100 g=100
+Pastry, egg and cheese filled |  | Bread & grains | e | 349 8.4 43.8 15.7 1.6 | serving=100; kolache=142
+Pastry, meat / poultry-filled |  | Bread & grains | n | 341 11.5 30.9 19.2 1.1 | serving=100; kolache=85
+Quiche with meat, poultry or fish |  | Bread & grains | n | 387 15.5 12.1 30.6 0.7 | serving=113; US cup=160; piece=192; quiche=1896; 100 g=100
+Spinach quiche, meatless |  | Bread & grains | e | 299 10.3 11.7 23.5 1 | serving=113; piece=143; US cup=160; quiche=901; 100 g=100
+Cheese quiche, meatless |  | Bread & grains | e | 365 11.9 13.7 29.2 0.8 | serving=113; US cup=160; piece=192; quiche=1212; 100 g=100
+Turnover, seafood |  | Bread & grains | n | 207 9.4 24.6 7.9 1.3 | serving=105; regular/large=130; small/individual=35; 100 g=100
+Cornmeal dressing with chicken and vegetables |  | Bread & grains | n | 237 7.6 19.3 14.4 1.2 | serving=80; US cup=161; 100 g=100
+Congee, with vegetables |  | Bread & grains | v | 38 1.1 7.9 0.1 0.4 | serving=255; 100 g=100
+Congee, with egg |  | Bread & grains | e | 60 3.1 6.9 2.1 0.1 | serving=255; 100 g=100
+Rice, cooked with coconut milk |  | Bread & grains | v | 267 3.6 26.6 17.2 1.9 | serving=150; US cup=200; 100 g=100
+Rice croquette |  | Bread & grains | n | 154 3.4 20.1 6.6 0.9 | serving=62; 100 g=100
+Rice pilaf |  | Bread & grains | v | 137 3.3 24.1 3 0.4 | serving=155; US cup=206; 100 g=100
+Dirty rice |  | Bread & grains | n | 112 5.1 17.2 2.2 0.6 | serving=148; US cup=198; 100 g=100
+Spanish rice with ground beef |  | Bread & grains | n | 163 9.7 14.8 6.9 0.8 | serving=173; US cup=230; 100 g=100
+Rice dressing |  | Bread & grains | n | 110 2 17.6 3.3 0.6 | serving=125; US cup=167; 100 g=100
+Rice dessert or salad with fruit |  | Bread & grains | v | 154 1.4 20.8 7.3 0.6 | serving=116; US cup=155; 100 g=100
+Stuffed jalapeno pepper |  | Bread & grains | n | 241 8.8 16.5 15.9 2.5 | serving=100; jalapeno pepper=25
+## Fruit
+Clementine (raw) |  | Fruit | v | 53 0.8 13.3 0.3 1.8 | serving=85; section/slice=8; US cup=200; 100 g=100
+Grapefruit (raw) |  | Fruit | v | 42 0.8 10.7 0.1 1.6 | serving=154; US cup=180; section/slice=25; fruit=308; 100 g=100
+Kumquat (raw) |  | Fruit | v | 71 1.9 15.9 0.9 6.5 | serving=19; US cup=185; 100 g=100
+Lemon (raw) |  | Fruit | v | 29 1.1 9.3 0.3 2.8 | serving=15; slice=8; fruit=65; US cup=200; 100 g=100
+Lime (raw) |  | Fruit | v | 30 0.7 10.5 0.2 2.8 | serving=15; slice=8; fruit=65; US cup=200; 100 g=100
+Tangerine (raw) |  | Fruit | v | 53 0.8 13.3 0.3 1.8 | serving=109; US cup=195; section/slice=11; 100 g=100
+Apple, dried |  | Fruit | v | 243 0.9 65.9 0.3 8.7 | serving=40; slice/chunk=8; US cup=90; 100 g=100
+Apricot, dried |  | Fruit | v | 241 3.4 62.6 0.5 7.3 | serving=40; slice/chunk=8; US cup=160; 100 g=100
+Blueberries, dried |  | Fruit | v | 317 2.5 80 2.5 7.5 | serving=40; US cup=160; 100 g=100
+Cherries, dried |  | Fruit | v | 333 1.2 80.4 0.7 2.5 | serving=40; cherry=1; US cup=160; 100 g=100
+Currants, dried |  | Fruit | v | 290 3.4 77 0.2 4.4 | serving=40; US cup=160; 100 g=100
+Cranberries, dried |  | Fruit | v | 308 0.2 82.8 1.1 5.3 | serving=40; US cup=160; 100 g=100
+Mango, dried |  | Fruit | v | 319 2.5 78.6 1.2 2.4 | serving=40; slice/chunk=8; US cup=160; 100 g=100
+Papaya, dried |  | Fruit | v | 302 1.2 75.4 0.8 4.5 | serving=40; slice/chunk=8; US cup=160; 100 g=100
+Peach, dried |  | Fruit | v | 239 3.6 61.3 0.8 8.2 | serving=40; half=15; US cup=160; 100 g=100
+Pear, dried |  | Fruit | v | 262 1.9 69.7 0.6 7.5 | serving=40; half=15; US cup=160; 100 g=100
+Persimmon, dried |  | Fruit | v | 374 1.5 96.1 0.7 9.6 | serving=40; slice/chunk=8; US cup=160; 100 g=100
+Pineapple, dried |  | Fruit | v | 347 1.2 84.1 0.7 2.4 | serving=40; slice/chunk=8; US cup=160; 100 g=100
+Prune, dried |  | Fruit | v | 240 2.2 63.9 0.4 7.1 | serving=40; prune=8; US cup=160; 100 g=100
+Fruit, pickled |  | Fruit | v | 63 0.6 15.3 0.2 1.4 | slice/chunk=30; US cup=240; 100 g=100
+Applesauce, regular |  | Fruit | v | 75 0.2 18 0.2 1 | serving=125; snack size container=113; pouch=90; US cup=250; 100 g=100
+Applesauce, flavored |  | Fruit | v | 75 0.2 18 0.2 1 | serving=125; snack size container=113; pouch=90; US cup=250; 100 g=100
+Apple, baked |  | Fruit | v | 113 0.3 22.7 3.1 2.5 | serving=210; US cup=190; 100 g=100
+Apricot (raw) |  | Fruit | v | 48 1.4 11.1 0.4 2 | serving=35; slice/chunk=10; US cup=155; 100 g=100
+Banana, baked |  | Fruit | v | 161 0.8 32.4 3.2 1.8 | serving=140; 100 g=100
+Cantaloupe (raw) |  | Fruit | v | 38 0.8 8.2 0.2 0.8 | serving=78; medium wedge/slice=70; large wedge/slice=105; small wedge/slice=35; 100 g=100
+Starfruit (raw) |  | Fruit | v | 31 1 6.7 0.3 2.8 | serving=50; fruit=90; slice=8; US cup=100
+Cherries, maraschino |  | Fruit | v | 165 0.2 42 0.2 3.2 | serving=5; US cup=160; 100 g=100
+Cherries (raw) |  | Fruit | v | 71 1 16.2 0.2 2.1 | serving=75; cherry=7; US cup=150; 100 g=100
+Dragon fruit |  | Fruit | v | 68 0.7 16.2 0.2 1.8 | serving=75; slice=7; US cup=180; 100 g=100
+Fig (raw) |  | Fruit | v | 74 0.8 19.2 0.3 2.9 | serving=50; 100 g=100
+Honeydew melon (raw) |  | Fruit | v | 36 0.5 9.1 0.1 0.8 | serving=78; small wedge/slice=65; medium wedge/slice=125; ball=15; 100 g=100
+Nectarine (raw) |  | Fruit | v | 43 1.1 9.2 0.3 1.5 | serving=140; US cup=155; slice/chunk=20; 100 g=100
+Passion fruit (raw) |  | Fruit | v | 97 2.2 23.4 0.7 10.4 | serving=118; fruit=18; US cup=236; 100 g=100
+Peach (raw) |  | Fruit | v | 46 0.9 10.1 0.3 1.5 | serving=150; US cup=155; slice/chunk=20; 100 g=100
+Pear, Asian (raw) |  | Fruit | v | 42 0.5 10.6 0.2 3.6 | serving=275; US cup=125; 100 g=100
+Persimmon (raw) |  | Fruit | v | 70 0.6 18.6 0.2 3.6 | serving=170; slice=20; 100 g=100
+Plum (raw) |  | Fruit | v | 46 0.7 11.4 0.3 1.4 | serving=75; US cup=155; 100 g=100
+Rhubarb |  | Fruit | v | 73 0.8 17.4 0.2 1.6 | serving=120; US cup=240; 100 g=100
+Tamarind |  | Fruit | v | 239 2.8 62.5 0.6 5.1 | serving=2; 100 g=100
+Blackberries (raw) |  | Fruit | v | 43 1.4 9.6 0.5 5.3 | serving=75; blackberry=5; US cup=150; 100 g=100
+Blueberries (raw) |  | Fruit | v | 64 0.7 14.6 0.3 2.4 | serving=75; berry=2; US cup=150; 100 g=100
+Cranberries (raw) |  | Fruit | v | 46 0.5 12 0.1 3.6 | serving=50; berry=2; US cup=100
+Cranberry sauce |  | Fruit | v | 159 0.9 40.4 0.1 1.1 | serving=70; slice=50; US cup=280; 100 g=100
+Raspberries (raw) |  | Fruit | v | 57 1 12.9 0.2 6.5 | serving=75; berry=2; US cup=150; 100 g=100
+Ambrosia |  | Fruit | n | 75 0.8 16.4 1 2 | serving=97; US cup=193; 100 g=100
+Apple salad with dressing |  | Fruit | e | 180 1.4 12.2 14.2 2 | serving=69; US cup=137; 100 g=100
+Apple, candied |  | Fruit | v | 134 1.3 29.6 2.1 1.8 | serving=320; 100 g=100
+Fruit, chocolate covered |  | Fruit | v | 133 1.4 20.1 6.7 2.7 | serving=40; 100 g=100
+Pineapple salad with dressing |  | Fruit | e | 105 0.5 12.8 5.8 0.8 | serving=184; 100 g=100
+## Drinks
+Grapefruit juice |  | Drinks | v | 39 0.5 9.2 0.1 0.1 | serving=248; 100 g=100
+Tangerine juice |  | Drinks | v | 43 0.5 10.1 0.2 0.2 | serving=248; 100 g=100
+Mixed citrus juice |  | Drinks | v | 47 0.8 10.2 0.3 0.3 | serving=248; capri sun pouch=186; 100 g=100
+Mixed fruit juice |  | Drinks | v | 50 0.2 12.5 0.1 0.2 | serving=248; 100 g=100
+Apple cider |  | Drinks | v | 46 0.1 11.3 0.1 0.2 | serving=248; 100 g=100
+Apple juice |  | Drinks | v | 48 0.1 11.3 0.2 0.2 | serving=248; 100 g=100
+Blackberry juice |  | Drinks | v | 38 0.3 7.8 0.6 0.1 | serving=248; 100 g=100
+Blueberry juice |  | Drinks | v | 42 0.5 9.5 0.2 1.6 | serving=248; 100 g=100
+Cranberry juice |  | Drinks | v | 32 0 7.3 0.3 0.1 | serving=248; 100 g=100
+Grape juice |  | Drinks | v | 66 0.2 15.7 0.3 0.2 | serving=248; 100 g=100
+Papaya juice |  | Drinks | v | 57 0.2 14.5 0.1 0.6 | serving=248; 100 g=100
+Passion fruit juice |  | Drinks | v | 51 0.4 13.6 0.1 0.2 | serving=248; 100 g=100
+Pineapple juice |  | Drinks | v | 53 0.4 12.9 0.1 0.2 | serving=248; 100 g=100
+Pomegranate juice |  | Drinks | v | 54 0.1 13.1 0.3 0.1 | serving=248; 100 g=100
+Prune juice |  | Drinks | v | 71 0.6 17.4 0 1 | serving=248; 100 g=100
+Strawberry juice |  | Drinks | v | 23 0.4 5.2 0.1 1.2 | serving=240; 100 g=100
+Watermelon juice |  | Drinks | v | 30 0.6 7.5 0.1 0.4 | serving=240; 100 g=100
+Beet juice |  | Drinks | v | 25 0.7 5.9 0.1 1.1 | serving=248; 100 g=100
+Carrot juice |  | Drinks | v | 40 0.9 9.3 0.1 0.8 | serving=240; 100 g=100
+Tomato juice |  | Drinks | v | 23 0.9 4.3 0.3 0.4 | serving=248; 100 g=100
+Tomato juice cocktail |  | Drinks | v | 22 0.9 3.9 0.3 0.5 | serving=248; 100 g=100
+Tomato and vegetable juice |  | Drinks | v | 22 0.9 3.9 0.3 0.5 | serving=248; 100 g=100
+Mixed vegetable juice |  | Drinks | v | 28 0.7 6.3 0.2 1.2 | serving=123; US cup=246; 100 g=100
+Celery juice |  | Drinks | v | 17 0.5 3.3 0.2 1.6 | serving=118; US cup=236; 100 g=100
+Aloe vera juice drink |  | Drinks | v | 15 0 3.8 0 0 | serving=128; 100 g=100
+Hard cider |  | Drinks | v | 56 0 5.9 0 0 | serving=360; 100 g=100
+Hard seltzer |  | Drinks | v | 24 0.1 0.6 0 0 | serving=360; 100 g=100
+Mimosa |  | Drinks | v | 64 0.4 6.5 0.2 0.2 | serving=180; 100 g=100
+Sparkling wine |  | Drinks | v | 75 0.1 2.3 0 0 | serving=180; 100 g=100
+White wine |  | Drinks | v | 82 0.1 2.6 0 0 | serving=180; 100 g=100
+Rose wine |  | Drinks | v | 83 0.4 3.8 0 0 | serving=180; 100 g=100
+Rice wine |  | Drinks | v | 134 0.5 5 0 0 | serving=180; 100 g=100
+Dessert wine |  | Drinks | v | 160 0.2 13.7 0 0 | serving=105; 100 g=100
+Sangria, red |  | Drinks | v | 85 0 7.2 0 0 | serving=228; 100 g=100
+Sangria, white |  | Drinks | v | 83 0 7.2 0 0 | serving=228; 100 g=100

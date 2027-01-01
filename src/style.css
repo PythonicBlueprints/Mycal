@@ -132,6 +132,7 @@ main { max-width: 560px; margin: 0 auto; padding: max(16px, env(safe-area-inset-
 .chips [aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
 .chips [aria-pressed=true] small { color: inherit; opacity: .8; }
 .chips.scroll { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px; padding: 4px 16px; scrollbar-width: none; }
+.section + .chips.scroll { margin-top: 4px; }
 .empty { color: var(--muted); padding: 12px 0; }
 
 /* Portion */

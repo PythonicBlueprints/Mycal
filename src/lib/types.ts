@@ -29,6 +29,8 @@ export interface Food {
   servings: Serving[]
   /** builtin = curated estimate, custom = typed by the user, off = Open Food Facts */
   source: 'builtin' | 'custom' | 'off'
+  /** built-in food whose numbers are published by the US Department of Agriculture */
+  usda?: boolean
   brand?: string
   barcode?: string
 }
